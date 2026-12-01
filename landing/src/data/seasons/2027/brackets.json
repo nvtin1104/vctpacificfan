@@ -537,10 +537,10 @@
     "type": "double-elimination",
     "confirmed": false,
     "note": {
-      "vi": "Lịch playoffs/finals theo công bố khu vực (Korea, Japan, SEA, Kickoff LCQ). Cặp đấu TBA đến khi hết vòng loại mở / bốc thăm.",
-      "en": "Playoffs/finals windows follow regional announcements (Korea, Japan, SEA, Kickoff LCQ). Pairings TBA until open qualifiers / draws complete.",
-      "ko": "지역별 발표에 따른 플레이오프/결승 일정(한국·일본·SEA·킥오프 LCQ). 오픈 예선/추첨 전까지 대진 TBA.",
-      "ja": "地域発表に基づくプレイオフ/決勝日程（韓国・日本・SEA・Kickoff LCQ）。オープン予選/抽選まで組み合わせはTBA。"
+      "vi": "Korea / Japan / SEA đã chốt 8 đội playoffs; SA & OCE đã gửi đội vào LCQ (Revenant XSpark, Kryon Esports, MeatZn). Cặp UBF/LBF/GF vẫn TBA đến khi hết vòng sớm.",
+      "en": "Korea / Japan / SEA playoff fields of 8 are set; SA & OCE have locked LCQ teams (Revenant XSpark, Kryon Esports, MeatZn). UBF/LBF/GF pairings stay TBA until earlier rounds finish.",
+      "ko": "한국·일본·SEA 플레이오프 8팀 확정; SA·OCE는 LCQ 팀 확정(Revenant XSpark, Kryon Esports, MeatZn). UBF/LBF/GF 대진은 앞 라운드 종료 전까지 TBA.",
+      "ja": "韓国・日本・SEAのプレイオフ8チーム確定；SA・OCEはLCQ進出確定（Revenant XSpark、Kryon Esports、MeatZn）。UBF/LBF/GFの組み合わせは前ラウンド終了までTBA。"
     },
     "sections": [
       {

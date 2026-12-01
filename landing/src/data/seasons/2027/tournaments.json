@@ -366,10 +366,10 @@
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "VLCC Kickoff (SA / OCE / #2 SEA)",
-          "en": "Kickoff LCQ (SA / OCE / #2 SEA)",
-          "ko": "킥오프 LCQ (남아시아·오세아니아·동남아 2위)",
-          "ja": "Kickoff LCQ（南アジア・オセアニア・東南アジア2位）"
+          "vi": "Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
+          "en": "Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
+          "ko": "킥오프 LCQ (RX·Kryon·MeatZn·SEA 2위)",
+          "ja": "Kickoff LCQ（RX・Kryon・MeatZn・SEA 2位）"
         }
       }
     ],
@@ -802,10 +802,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Chuỗi vòng loại Kickoff đang diễn ra: South Asia (17-29/11), Japan Open Qualifier (22-29/11) rồi Playoffs/Finals (2-12/12, Theatre G Rosso), Korea Playoffs (30/11-6/12, WDG Studio Hongdae), SEA Playoffs (7-13/12), Kickoff LCQ 4 đội (17-20/12).",
-        "en": "Kickoff qualifier circuit underway: South Asia (17-29 Nov), Japan Open Qualifier (22-29 Nov) then Playoffs/Finals (2-12 Dec, Theatre G Rosso), Korea Playoffs (30 Nov-6 Dec, WDG Studio Hongdae), SEA Playoffs (7-13 Dec), and a 4-team Kickoff LCQ (17-20 Dec).",
-        "ko": "킥오프 예선 진행 중: 남아시아(11/17-29), 일본 오픈 예선(11/22-29) 후 플레이오프/결승(12/2-12, Theatre G Rosso), 한국 플레이오프(11/30-12/6, WDG Studio Hongdae), SEA 플레이오프(12/7-13), 4팀 킥오프 LCQ(12/17-20).",
-        "ja": "Kickoff予選進行中：南アジア（11/17-29）、日本オープン予選（11/22-29）後プレイオフ/決勝（12/2-12、Theatre G Rosso）、韓国プレイオフ（11/30-12/6、WDG Studio Hongdae）、SEAプレイオフ（12/7-13）、4チームKickoff LCQ（12/17-20）。"
+        "vi": "Trạng thái 01/12/2026: South Asia xong (Revenant XSpark #1, Kryon Esports #2 → LCQ). Oceania xong (MeatZn → LCQ). Korea Playoffs đang diễn ra (30/11-6/12, WDG Hongdae): seed KIWOOM DRX / NS RedForce / VARREL / ToBe Gaming + OQ Not Outdone Anywhere / 30 Attack / For You / Dplus. Japan Playoffs 2-6/12 rồi Finals 11-12/12 (Theatre G Rosso): seed DFM / QT DIG + REJECT / FENNEL / MURASH / SCARZ / lft (tennn) / Ame nochi Hare. SEA Playoffs 7-13/12 (invite Secret x BOOM, Sharper; Fancy United VN, Xipto TH1, Oasis RoSEA). Kickoff LCQ 4 đội offline Jakarta 17-20/12.",
+        "en": "As of 1 Dec 2026: South Asia done (Revenant XSpark #1, Kryon Esports #2 → LCQ). Oceania done (MeatZn → LCQ). Korea Playoffs live (30 Nov-6 Dec, WDG Hongdae): seeds KIWOOM DRX / NS RedForce / VARREL / ToBe Gaming + OQ Not Outdone Anywhere / 30 Attack / For You / Dplus. Japan Playoffs 2-6 Dec then Finals 11-12 Dec (Theatre G Rosso): seeds DFM / QT DIG + REJECT / FENNEL / MURASH / SCARZ / lft (tennn) / Ame nochi Hare. SEA Playoffs 7-13 Dec (invites Secret x BOOM, Sharper; Fancy United VN, Xipto TH1, Oasis RoSEA). Kickoff LCQ 4 teams offline Jakarta 17-20 Dec.",
+        "ko": "2026-12-01 기준: 남아시아 종료(Revenant XSpark 1위, Kryon Esports 2위 → LCQ). 오세아니아 종료(MeatZn → LCQ). 한국 플레이오프 진행 중(11/30-12/6, WDG 홍대): 시드 KIWOOM DRX / NS RedForce / VARREL / ToBe Gaming + OQ Not Outdone Anywhere / 30 Attack / For You / Dplus. 일본 플레이오프 12/2-6 후 결승 12/11-12(Theatre G Rosso): 시드 DFM / QT DIG + REJECT / FENNEL / MURASH / SCARZ / lft(tennn) / 雨のち晴れ. SEA 플레이오프 12/7-13(초대 Secret x BOOM, Sharper; Fancy United VN, Xipto TH1, Oasis RoSEA). Kickoff LCQ 4팀 자카르타 오프라인 12/17-20.",
+        "ja": "2026-12-01時点：南アジア終了（Revenant XSpark 1位、Kryon Esports 2位 → LCQ）。オセアニア終了（MeatZn → LCQ）。韓国プレイオフ進行中（11/30-12/6、WDG Hongdae）：シード KIWOOM DRX / NS RedForce / VARREL / ToBe Gaming + OQ Not Outdone Anywhere / 30 Attack / For You / Dplus。日本プレイオフ 12/2-6、決勝 12/11-12（Theatre G Rosso）：シード DFM / QT DIG + REJECT / FENNEL / MURASH / SCARZ / lft（tennn）/ 雨のち晴れ。SEAプレイオフ 12/7-13（招待 Secret x BOOM、Sharper；Fancy United VN、Xipto TH1、Oasis RoSEA）。Kickoff LCQ 4チーム ジャカルタオフライン 12/17-20。"
       },
       "teams": null,
       "confirmed": true
@@ -816,20 +816,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Korea Qualifier Playoffs",
-          "en": "Korea Qualifier Playoffs winner",
-          "ko": "한국 예선 플레이오프 우승",
-          "ja": "韓国予選プレイオフ優勝"
+          "vi": "Hạng 1 Korea Qualifier Playoffs (đang diễn ra)",
+          "en": "Korea Qualifier Playoffs winner (ongoing)",
+          "ko": "한국 예선 플레이오프 우승 (진행 중)",
+          "ja": "韓国予選プレイオフ優勝（進行中）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Japan Qualifier (Finals offline)",
-          "en": "Japan Qualifier winner (offline finals)",
-          "ko": "일본 예선 우승 (오프라인 결승)",
-          "ja": "日本予選優勝（オフライン決勝）"
+          "vi": "Hạng 1 Japan Qualifier Finals (Theatre G Rosso)",
+          "en": "Japan Qualifier Finals winner (Theatre G Rosso)",
+          "ko": "일본 예선 결승 우승 (Theatre G Rosso)",
+          "ja": "日本予選決勝優勝（Theatre G Rosso）"
         }
       },
       {
@@ -846,10 +846,10 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Kickoff LCQ (SA / OCE / #2 SEA)",
-          "en": "Kickoff LCQ winner (SA / OCE / #2 SEA)",
-          "ko": "킥오프 LCQ 우승 (남아시아·오세아니아·동남아 2위)",
-          "ja": "Kickoff LCQ優勝（南アジア・オセアニア・東南アジア2位）"
+          "vi": "Hạng 1 Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
+          "en": "Kickoff LCQ winner (RX / Kryon / MeatZn / #2 SEA)",
+          "ko": "킥오프 LCQ 우승 (RX·Kryon·MeatZn·SEA 2위)",
+          "ja": "Kickoff LCQ優勝（RX・Kryon・MeatZn・SEA 2位）"
         }
       }
     ],
@@ -866,10 +866,10 @@
       }
     ],
     "description": {
-      "vi": "Hệ thống vòng loại Kickoff Pacific 2027 (cuối 2026): Korea, Japan, SEA và Kickoff LCQ tranh 4 suất Open tới Bangkok.",
-      "en": "VCT Pacific 2027 Kickoff Qualifier circuit (late 2026): Korea, Japan, SEA and Kickoff LCQ for 4 Open berths to Bangkok.",
-      "ko": "VCT 퍼시픽 2027 킥오프 예선(2026년 말): 한국·일본·SEA·킥오프 LCQ에서 방콕 오픈 4장을 결정.",
-      "ja": "VCT Pacific 2027 Kickoff予選（2026年末）：韓国・日本・SEA・Kickoff LCQでバンコクのオープン4枠を決定。"
+      "vi": "Chuỗi vòng loại Kickoff Pacific 2027: Korea / Japan / SEA mỗi khu 1 suất trực tiếp; Kickoff LCQ (Jakarta) gộp SA #1-2, OCE #1 và á quân SEA cho suất thứ 4 tới Bangkok.",
+      "en": "VCT Pacific 2027 Kickoff Qualifier circuit: Korea / Japan / SEA each send 1 direct berth; Kickoff LCQ (Jakarta) pools SA #1-2, OCE #1 and SEA runner-up for the 4th Bangkok berth.",
+      "ko": "VCT 퍼시픽 2027 킥오프 예선: 한국·일본·SEA 각 1장 직행; Kickoff LCQ(자카르타)는 SA 1-2위·OCE 1위·SEA 준우승으로 방콕 4번째 출전권을 결정.",
+      "ja": "VCT Pacific 2027 Kickoff予選：韓国・日本・SEAが各1枠直行；Kickoff LCQ（ジャカルタ）はSA 1-2位・OCE 1位・SEA準優勝でバンコク4枠目を決定。"
     },
     "sources": [
       {
@@ -877,12 +877,16 @@
         "url": "https://valorantesports.com/vi-VN/news/vct-pacific-2027-primer"
       },
       {
-        "label": "Sports Kyunghyang - VCT Pacific 2027 format (2026-10-28)",
-        "url": "https://sports.khan.co.kr/en/article/202610281645007/"
+        "label": "vctkrqualifier.com - Korea Qualifier playoffs field",
+        "url": "https://vctkrqualifier.com/"
       },
       {
-        "label": "Inquirer - Riot outlines VCT 2027 qualification paths",
-        "url": "https://technology.inquirer.net/147531/riot-outlines-vct-2027-qualification-paths-funding-tournaments"
+        "label": "Xports News - Korea Qualifier Finals at WDG Hongdae (2026-11-30)",
+        "url": "https://www.xportsnews.com/article/2224476"
+      },
+      {
+        "label": "VALORANT Esports - SEA Kickoff Qualifier",
+        "url": "https://valorantesports.com/en-SG/news/introducing-vct-pacific-kickoff-southeast-asia-qualifier"
       },
       {
         "label": "Liquipedia - VCT 2027 Pacific Kickoff Korea",
@@ -895,6 +899,14 @@
       {
         "label": "Liquipedia - VCT 2027 Pacific Kickoff Southeast Asia",
         "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Southeast_Asia"
+      },
+      {
+        "label": "Liquipedia - VCT 2027 Pacific Kickoff South Asia",
+        "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia"
+      },
+      {
+        "label": "Liquipedia - VCT 2027 Pacific Kickoff Oceania",
+        "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Oceania"
       },
       {
         "label": "Liquipedia - VCT 2027 Pacific Kickoff LCQ",

@@ -40,42 +40,47 @@
         "role": null,
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "akame",
         "role": "Initiator",
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "clz",
         "role": null,
-        "igl": true,
+        "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "sugarz3ro",
         "role": null,
-        "igl": false,
+        "igl": true,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "aace",
         "role": null,
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       }
     ],
     "staff": [
       {
         "handle": "Vorz",
         "position": "head-coach",
-        "status": "reported"
+        "status": "official"
+      },
+      {
+        "handle": "NorthernLights",
+        "position": "coach",
+        "status": "official"
       }
     ],
     "history": [
@@ -116,10 +121,10 @@
       }
     ],
     "source": {
-      "label": "Sheep Esports / vct.today reported (no CR X roster post yet) & Liquipedia",
-      "url": "https://x.com/crazyraccoon406"
+      "label": "Strafe - Crazy Raccoon unveils VCT Pacific 2027 roster (2026-11-30)",
+      "url": "https://www.strafe.com/news/read/crazy-raccoon-unveils-valorant-roster-for-vct-pacific-2027/"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-01"
   },
   {
     "id": "paper-rex-2027",
@@ -526,40 +531,50 @@
         "role": "Flex",
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "yatsuka",
         "role": "Duelist",
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "eko",
         "role": null,
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "absol",
         "role": null,
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "syouta",
         "role": null,
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       }
     ],
     "staff": [
       {
+        "handle": "Astell",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
         "handle": "XQQ",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "JUNiOR",
         "position": "coach",
         "status": "official"
       },
@@ -630,10 +645,10 @@
       }
     ],
     "source": {
-      "label": "Sheep Esports - ZETA 2027 reported five (KEN/yatsuka/eKo/Absol/SyouTa); not official yet",
-      "url": "https://www.sheepesports.com/en/articles/sources-yatsuka-set-to-join-zeta-division-for-the-2027-vct-season/en"
+      "label": "Valorant News Japan - ZETA DIVISION 2027 roster (2026-11-27)",
+      "url": "https://valorantnews.jp/archives/169910"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-01"
   },
   {
     "id": "rex-regum-qeon-2027",
