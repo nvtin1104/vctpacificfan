@@ -1290,6 +1290,522 @@
     "vodUrl": null
   },
   {
+    "id": "koq27-kr-ubqf1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-qf",
+    "order": 10,
+    "stage": {
+      "vi": "Korea Qualifier - Tứ kết nhánh trên #1",
+      "en": "Korea Qualifier - Upper Bracket QF #1",
+      "ko": "한국 예선 - 상위 브래킷 8강 #1",
+      "ja": "韓国予選 - アッパーQF #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-11-30T17:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "NS RedForce",
+          "en": "NS RedForce",
+          "ko": "NS RedForce",
+          "ja": "NS RedForce"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "For You",
+          "en": "For You",
+          "ko": "For You",
+          "ja": "For You"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-ubqf2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-qf",
+    "order": 11,
+    "stage": {
+      "vi": "Korea Qualifier - Tứ kết nhánh trên #2",
+      "en": "Korea Qualifier - Upper Bracket QF #2",
+      "ko": "한국 예선 - 상위 브래킷 8강 #2",
+      "ja": "韓国予選 - アッパーQF #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-11-30T20:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "ToBe Gaming",
+          "en": "ToBe Gaming",
+          "ko": "ToBe Gaming",
+          "ja": "ToBe Gaming"
+        },
+        "score": 0
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Not Outdone Anywhere",
+          "en": "Not Outdone Anywhere",
+          "ko": "Not Outdone Anywhere",
+          "ja": "Not Outdone Anywhere"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-ubqf3",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-qf",
+    "order": 12,
+    "stage": {
+      "vi": "Korea Qualifier - Tứ kết nhánh trên #3",
+      "en": "Korea Qualifier - Upper Bracket QF #3",
+      "ko": "한국 예선 - 상위 브래킷 8강 #3",
+      "ja": "韓国予選 - アッパーQF #3"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-01T15:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "VARREL",
+          "en": "VARREL",
+          "ko": "VARREL",
+          "ja": "VARREL"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Dplus",
+          "en": "Dplus",
+          "ko": "Dplus",
+          "ja": "Dplus"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-ubqf4",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-qf",
+    "order": 13,
+    "stage": {
+      "vi": "Korea Qualifier - Tứ kết nhánh trên #4",
+      "en": "Korea Qualifier - Upper Bracket QF #4",
+      "ko": "한국 예선 - 상위 브래킷 8강 #4",
+      "ja": "韓国予選 - アッパーQF #4"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-01T18:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Kiwoom DRX",
+          "en": "Kiwoom DRX",
+          "ko": "Kiwoom DRX",
+          "ja": "Kiwoom DRX"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "30 Attack",
+          "en": "30 Attack",
+          "ko": "30 Attack",
+          "ja": "30 Attack"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-ubsf1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-sf",
+    "order": 14,
+    "stage": {
+      "vi": "Korea Qualifier - Bán kết nhánh trên #1",
+      "en": "Korea Qualifier - Upper Bracket SF #1",
+      "ko": "한국 예선 - 상위 브래킷 준결승 #1",
+      "ja": "韓国予選 - アッパーSF #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-01T20:30:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "NS RedForce",
+          "en": "NS RedForce",
+          "ko": "NS RedForce",
+          "ja": "NS RedForce"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Not Outdone Anywhere",
+          "en": "Not Outdone Anywhere",
+          "ko": "Not Outdone Anywhere",
+          "ja": "Not Outdone Anywhere"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-ubsf2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-ub-sf",
+    "order": 15,
+    "stage": {
+      "vi": "Korea Qualifier - Bán kết nhánh trên #2 (live)",
+      "en": "Korea Qualifier - Upper Bracket SF #2 (live)",
+      "ko": "한국 예선 - 상위 브래킷 준결승 #2 (라이브)",
+      "ja": "韓国予選 - アッパーSF #2（ライブ）"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-02T15:00:00+09:00",
+    "status": "live",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "VARREL",
+          "en": "VARREL",
+          "ko": "VARREL",
+          "ja": "VARREL"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Kiwoom DRX",
+          "en": "Kiwoom DRX",
+          "ko": "Kiwoom DRX",
+          "ja": "Kiwoom DRX"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-lbr1-1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-lb-r1",
+    "order": 16,
+    "stage": {
+      "vi": "Korea Qualifier - Nhánh dưới R1 #1",
+      "en": "Korea Qualifier - Lower Bracket R1 #1",
+      "ko": "한국 예선 - 하위 브래킷 R1 #1",
+      "ja": "韓国予選 - ロワーR1 #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-02T17:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "For You",
+          "en": "For You",
+          "ko": "For You",
+          "ja": "For You"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "ToBe Gaming",
+          "en": "ToBe Gaming",
+          "ko": "ToBe Gaming",
+          "ja": "ToBe Gaming"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-kr-lbr1-2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "korea-lb-r1",
+    "order": 17,
+    "stage": {
+      "vi": "Korea Qualifier - Nhánh dưới R1 #2",
+      "en": "Korea Qualifier - Lower Bracket R1 #2",
+      "ko": "한국 예선 - 하위 브래킷 R1 #2",
+      "ja": "韓国予選 - ロワーR1 #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-02T19:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Dplus",
+          "en": "Dplus",
+          "ko": "Dplus",
+          "ja": "Dplus"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "30 Attack",
+          "en": "30 Attack",
+          "ko": "30 Attack",
+          "ja": "30 Attack"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-jp-ubqf1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "japan-ub-qf",
+    "order": 18,
+    "stage": {
+      "vi": "Japan Qualifier - Tứ kết nhánh trên #1 (Day 1)",
+      "en": "Japan Qualifier - Upper Bracket QF #1 (Day 1)",
+      "ko": "일본 예선 - 상위 브래킷 8강 #1 (Day 1)",
+      "ja": "日本予選 - アッパーQF #1（Day 1）"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-02T16:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Ame nochi Hare",
+          "en": "Ame nochi Hare",
+          "ko": "雨のち晴れ",
+          "ja": "雨のち晴れ"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "REJECT",
+          "en": "REJECT",
+          "ko": "REJECT",
+          "ja": "REJECT"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-jp-ubqf2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "japan-ub-qf",
+    "order": 19,
+    "stage": {
+      "vi": "Japan Qualifier - Tứ kết nhánh trên #2 (Day 1)",
+      "en": "Japan Qualifier - Upper Bracket QF #2 (Day 1)",
+      "ko": "일본 예선 - 상위 브래킷 8강 #2 (Day 1)",
+      "ja": "日本予選 - アッパーQF #2（Day 1）"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-02T19:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "DetonatioN FocusMe",
+          "en": "DetonatioN FocusMe",
+          "ko": "DetonatioN FocusMe",
+          "ja": "DetonatioN FocusMe"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "MURASH GAMING",
+          "en": "MURASH GAMING",
+          "ko": "MURASH GAMING",
+          "ja": "MURASH GAMING"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-jp-ubqf3",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "japan-ub-qf",
+    "order": 20,
+    "stage": {
+      "vi": "Japan Qualifier - Tứ kết nhánh trên #3 (Day 2)",
+      "en": "Japan Qualifier - Upper Bracket QF #3 (Day 2)",
+      "ko": "일본 예선 - 상위 브래킷 8강 #3 (Day 2)",
+      "ja": "日本予選 - アッパーQF #3（Day 2）"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-03T16:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "QT DIG",
+          "en": "QT DIG",
+          "ko": "QT DIG",
+          "ja": "QT DIG"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "LFT",
+          "en": "LFT",
+          "ko": "LFT",
+          "ja": "LFT"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-jp-ubqf4",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "japan-ub-qf",
+    "order": 21,
+    "stage": {
+      "vi": "Japan Qualifier - Tứ kết nhánh trên #4 (Day 2)",
+      "en": "Japan Qualifier - Upper Bracket QF #4 (Day 2)",
+      "ko": "일본 예선 - 상위 브래킷 8강 #4 (Day 2)",
+      "ja": "日本予選 - アッパーQF #4（Day 2）"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-03T19:00:00+09:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "FENNEL",
+          "en": "FENNEL",
+          "ko": "FENNEL",
+          "ja": "FENNEL"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "SCARZ",
+          "en": "SCARZ",
+          "ko": "SCARZ",
+          "ja": "SCARZ"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
     "id": "koq27-kr-ubf",
     "tournament": "vct-pacific-2027-kickoff-qualifier",
     "section": "playoffs",
@@ -1308,20 +1824,20 @@
       {
         "team": null,
         "placeholder": {
-          "vi": "Korea UBF A",
-          "en": "Korea UBF A",
-          "ko": "Korea UBF A",
-          "ja": "Korea UBF A"
+          "vi": "NS RedForce",
+          "en": "NS RedForce",
+          "ko": "NS RedForce",
+          "ja": "NS RedForce"
         },
         "score": null
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Korea UBF B",
-          "en": "Korea UBF B",
-          "ko": "Korea UBF B",
-          "ja": "Korea UBF B"
+          "vi": "Thắng VARREL vs Kiwoom DRX",
+          "en": "Winner VARREL vs Kiwoom DRX",
+          "ko": "VARREL vs Kiwoom DRX 승자",
+          "ja": "VARREL vs Kiwoom DRX 勝者"
         },
         "score": null
       }
