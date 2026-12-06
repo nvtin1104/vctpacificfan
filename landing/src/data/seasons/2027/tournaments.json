@@ -336,10 +336,10 @@
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Vòng loại Kickoff Hàn Quốc",
-          "en": "Kickoff Korea Qualifier",
-          "ko": "킥오프 한국 예선",
-          "ja": "Kickoff 韓国予選"
+          "vi": "VARREL (Vòng loại Kickoff Hàn Quốc)",
+          "en": "VARREL (Kickoff Korea Qualifier)",
+          "ko": "VARREL (킥오프 한국 예선)",
+          "ja": "VARREL（Kickoff 韓国予選）"
         }
       },
       {
@@ -802,10 +802,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Trạng thái 02/12/2026: SA xong (Revenant XSpark #1, Kryon #2 → LCQ). OCE xong (MeatZn → LCQ). Korea Playoffs: UBQF xong (NS 2-1 For You, NOA 2-0 ToBe, VARREL 2-1 Dplus, DRX 2-0 30 Attack); UBSF NS 2-1 NOA → NS vào UBF; VARREL vs Kiwoom DRX đang live; LB R1 hôm nay (For You-ToBe, Dplus-30 Attack); offline 4-6/12 WDG Hongdae. Japan Playoffs mở 2/12 (雨のち晴れ-REJECT, DFM-MURASH) rồi 3/12 (QT DIG-LFT, FENNEL-SCARZ); Finals 11-12/12 Theatre G Rosso. SEA: OQ2 1-5/12; Playoffs 7-13/12 với invite Secret x BOOM / Sharper + Fancy United (VN) / Oasis (RoSEA) / Xipto (TH1); còn ID / TH2 / RoSEA2. Kickoff LCQ Jakarta 17-20/12.",
-        "en": "As of 2 Dec 2026: SA done (Revenant XSpark #1, Kryon #2 → LCQ). OCE done (MeatZn → LCQ). Korea Playoffs: UBQF done (NS 2-1 For You, NOA 2-0 ToBe, VARREL 2-1 Dplus, DRX 2-0 30 Attack); UBSF NS 2-1 NOA locks NS into UBF; VARREL vs Kiwoom DRX live; LB R1 today (For You-ToBe, Dplus-30 Attack); offline 4-6 Dec at WDG Hongdae. Japan Playoffs open 2 Dec (Ame nochi Hare-REJECT, DFM-MURASH) then 3 Dec (QT DIG-LFT, FENNEL-SCARZ); Finals 11-12 Dec at Theatre G Rosso. SEA: OQ2 1-5 Dec; Playoffs 7-13 Dec with invites Secret x BOOM / Sharper + Fancy United (VN) / Oasis (RoSEA) / Xipto (TH1); ID / TH2 / RoSEA2 still TBD. Kickoff LCQ Jakarta 17-20 Dec.",
-        "ko": "2026-12-02 기준: SA 종료(Revenant XSpark 1위, Kryon 2위 → LCQ). OCE 종료(MeatZn → LCQ). 한국 플레이오프: UBQF 종료(NS 2-1 For You, NOA 2-0 ToBe, VARREL 2-1 Dplus, DRX 2-0 30 Attack); UBSF NS 2-1 NOA로 NS UBF 확정; VARREL vs Kiwoom DRX 라이브; 오늘 LB R1(For You-ToBe, Dplus-30 Attack); 오프라인 12/4-6 WDG 홍대. 일본 플레이오프 12/2 개막(雨のち晴れ-REJECT, DFM-MURASH) 후 12/3(QT DIG-LFT, FENNEL-SCARZ); 결승 12/11-12 Theatre G Rosso. SEA: OQ2 12/1-5; 플레이오프 12/7-13 초대 Secret x BOOM / Sharper + Fancy United(VN) / Oasis(RoSEA) / Xipto(TH1); ID·TH2·RoSEA2 미정. Kickoff LCQ 자카르타 12/17-20.",
-        "ja": "2026-12-02時点：SA終了（Revenant XSpark 1位、Kryon 2位 → LCQ）。OCE終了（MeatZn → LCQ）。韓国プレイオフ：UBQF終了（NS 2-1 For You、NOA 2-0 ToBe、VARREL 2-1 Dplus、DRX 2-0 30 Attack）；UBSF NS 2-1 NOAでNSがUBF確定；VARREL vs Kiwoom DRXライブ；本日LB R1（For You-ToBe、Dplus-30 Attack）；オフライン12/4-6 WDG Hongdae。日本プレイオフ12/2開幕（雨のち晴れ-REJECT、DFM-MURASH）→12/3（QT DIG-LFT、FENNEL-SCARZ）；決勝12/11-12 Theatre G Rosso。SEA：OQ2 12/1-5；プレイオフ12/7-13 招待 Secret x BOOM / Sharper + Fancy United（VN）/ Oasis（RoSEA）/ Xipto（TH1）；ID・TH2・RoSEA2は未定。Kickoff LCQ ジャカルタ12/17-20。"
+        "vi": "Trạng thái 06/12/2026: SA xong (Revenant XSpark #1, Kryon #2 → LCQ). OCE xong (MeatZn → LCQ). Korea Qualifier xong: VARREL vô địch 3-1 NS RedForce (GF Bo5), lấy suất Kickoff; NS #2, NOA #3, Kiwoom DRX #4. Japan Playoffs: UBQF/UBSF/LB R1-R3 xong; UBF 11/12 MURASH vs QT DIG; LBF SCARZ chờ thua UBF; GF 12/12 Theatre G Rosso. SEA Playoffs 7-13/12; Kickoff LCQ Jakarta 17-20/12.",
+        "en": "As of 6 Dec 2026: SA done (Revenant XSpark #1, Kryon #2 → LCQ). OCE done (MeatZn → LCQ). Korea Qualifier finished: VARREL crowned 3-1 over NS RedForce (GF Bo5) for the Kickoff berth; NS #2, NOA #3, Kiwoom DRX #4. Japan Playoffs: UBQF/UBSF/LB R1-R3 done; UBF 11 Dec MURASH vs QT DIG; LBF SCARZ awaits UBF loser; GF 12 Dec at Theatre G Rosso. SEA Playoffs 7-13 Dec; Kickoff LCQ Jakarta 17-20 Dec.",
+        "ko": "2026-12-06 기준: SA 종료(Revenant XSpark 1위, Kryon 2위 → LCQ). OCE 종료(MeatZn → LCQ). 한국 예선 종료: VARREL이 GF Bo5에서 NS RedForce를 3-1로 꺾고 킥오프 출전권 확보; NS 2위, NOA 3위, Kiwoom DRX 4위. 일본 플레이오프: UBQF/UBSF/LB R1-R3 종료; UBF 12/11 MURASH vs QT DIG; LBF는 SCARZ가 UBF 패자 대기; GF 12/12 Theatre G Rosso. SEA 플레이오프 12/7-13; Kickoff LCQ 자카르타 12/17-20.",
+        "ja": "2026-12-06時点：SA終了（Revenant XSpark 1位、Kryon 2位 → LCQ）。OCE終了（MeatZn → LCQ）。韓国予選終了：VARRELがGF Bo5でNS RedForceに3-1しKickoff出場権を獲得；NS 2位、NOA 3位、Kiwoom DRX 4位。日本プレイオフ：UBQF/UBSF/LB R1-R3終了；UBF 12/11 MURASH vs QT DIG；LBFはSCARZがUBF敗者待ち；GF 12/12 Theatre G Rosso。SEAプレイオフ12/7-13；Kickoff LCQ ジャカルタ12/17-20。"
       },
       "teams": null,
       "confirmed": true
@@ -816,20 +816,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Korea Qualifier (NS đã vào UBF; VARREL/DRX UBSF live)",
-          "en": "Korea Qualifier winner (NS locked into UBF; VARREL/DRX UBSF live)",
-          "ko": "한국 예선 우승 (NS UBF 확정; VARREL/DRX UBSF 라이브)",
-          "ja": "韓国予選優勝（NSはUBF確定；VARREL/DRX UBSFライブ）"
+          "vi": "VARREL (Hạng 1 Korea Qualifier)",
+          "en": "VARREL (Korea Qualifier winner)",
+          "ko": "VARREL (한국 예선 우승)",
+          "ja": "VARREL（韓国予選優勝）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Japan Qualifier Finals (Theatre G Rosso)",
-          "en": "Japan Qualifier Finals winner (Theatre G Rosso)",
-          "ko": "일본 예선 결승 우승 (Theatre G Rosso)",
-          "ja": "日本予選決勝優勝（Theatre G Rosso）"
+          "vi": "Hạng 1 Japan Qualifier (UBF: MURASH vs QT DIG; LBF: SCARZ)",
+          "en": "Japan Qualifier winner (UBF: MURASH vs QT DIG; LBF: SCARZ)",
+          "ko": "일본 예선 우승 (UBF: MURASH vs QT DIG; LBF: SCARZ)",
+          "ja": "日本予選優勝（UBF: MURASH vs QT DIG；LBF: SCARZ）"
         }
       },
       {
