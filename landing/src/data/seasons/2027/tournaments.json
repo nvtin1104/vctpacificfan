@@ -802,10 +802,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Trạng thái 06/12/2026: SA xong (Revenant XSpark #1, Kryon #2 → LCQ). OCE xong (MeatZn → LCQ). Korea Qualifier xong: VARREL vô địch 3-1 NS RedForce (GF Bo5), lấy suất Kickoff; NS #2, NOA #3, Kiwoom DRX #4. Japan Playoffs: UBQF/UBSF/LB R1-R3 xong; UBF 11/12 MURASH vs QT DIG; LBF SCARZ chờ thua UBF; GF 12/12 Theatre G Rosso. SEA Playoffs 7-13/12; Kickoff LCQ Jakarta 17-20/12.",
-        "en": "As of 6 Dec 2026: SA done (Revenant XSpark #1, Kryon #2 → LCQ). OCE done (MeatZn → LCQ). Korea Qualifier finished: VARREL crowned 3-1 over NS RedForce (GF Bo5) for the Kickoff berth; NS #2, NOA #3, Kiwoom DRX #4. Japan Playoffs: UBQF/UBSF/LB R1-R3 done; UBF 11 Dec MURASH vs QT DIG; LBF SCARZ awaits UBF loser; GF 12 Dec at Theatre G Rosso. SEA Playoffs 7-13 Dec; Kickoff LCQ Jakarta 17-20 Dec.",
-        "ko": "2026-12-06 기준: SA 종료(Revenant XSpark 1위, Kryon 2위 → LCQ). OCE 종료(MeatZn → LCQ). 한국 예선 종료: VARREL이 GF Bo5에서 NS RedForce를 3-1로 꺾고 킥오프 출전권 확보; NS 2위, NOA 3위, Kiwoom DRX 4위. 일본 플레이오프: UBQF/UBSF/LB R1-R3 종료; UBF 12/11 MURASH vs QT DIG; LBF는 SCARZ가 UBF 패자 대기; GF 12/12 Theatre G Rosso. SEA 플레이오프 12/7-13; Kickoff LCQ 자카르타 12/17-20.",
-        "ja": "2026-12-06時点：SA終了（Revenant XSpark 1位、Kryon 2位 → LCQ）。OCE終了（MeatZn → LCQ）。韓国予選終了：VARRELがGF Bo5でNS RedForceに3-1しKickoff出場権を獲得；NS 2位、NOA 3位、Kiwoom DRX 4位。日本プレイオフ：UBQF/UBSF/LB R1-R3終了；UBF 12/11 MURASH vs QT DIG；LBFはSCARZがUBF敗者待ち；GF 12/12 Theatre G Rosso。SEAプレイオフ12/7-13；Kickoff LCQ ジャカルタ12/17-20。"
+        "vi": "Trạng thái 09/12/2026: Korea xong - VARREL vô địch 3-1 NS RedForce, suất Kickoff (NS #2, NOA #3, Kiwoom DRX #4). Japan Finals 11-12/12 tại Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 thua UBF vs SCARZ, GF 14:00 Bo5. SEA Playoffs: Xipto 2-1 Oasis vào chung kết nhánh trên (11/12); Fancy United vs Jade Lions 09/12 13:00 ICT; nhánh dưới cùng ngày Secret x BOOM vs GODX và M&M vs Sharper; chung kết 13/12. SA/OCE vào LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ Jakarta 17-20/12.",
+        "en": "As of 9 Dec 2026: Korea done - VARREL champions 3-1 over NS RedForce, Kickoff berth locked (NS #2, NOA #3, Kiwoom DRX #4). Japan Finals 11-12 Dec at Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF loser vs SCARZ, GF 14:00 Bo5. SEA Playoffs: Xipto beat Oasis 2-1 to reach the upper final (11 Dec); Fancy United vs Jade Lions 9 Dec 13:00 ICT; lower bracket the same day is Secret x BOOM vs GODX and M&M vs Sharper; grand final 13 Dec. SA/OCE into LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ Jakarta 17-20 Dec.",
+        "ko": "2026-12-09 기준: 한국 종료 - VARREL이 NS RedForce를 3-1로 꺾고 킥오프 출전권 확보 (NS 2위, NOA 3위, Kiwoom DRX 4위). 일본 결승 12/11-12 Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF 패자 vs SCARZ, GF 14:00 Bo5. SEA 플레이오프: Xipto가 Oasis를 2-1로 꺾고 상위 결승(12/11) 진출; Fancy United vs Jade Lions 12/9 13:00 ICT; 같은 날 하위 브래킷은 Secret x BOOM vs GODX, M&M vs Sharper; 결승 12/13. SA/OCE LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ 자카르타 12/17-20.",
+        "ja": "2026-12-09時点：韓国終了 - VARRELがNS RedForceに3-1で優勝しKickoff出場権を獲得（NS 2位、NOA 3位、Kiwoom DRX 4位）。日本決勝12/11-12 Theatre G Rosso：UBF 13:00 MURASH vs QT DIG、LBF 17:00 UBF敗者 vs SCARZ、GF 14:00 Bo5。SEAプレイオフ：XiptoがOasisに2-1でアッパー決勝（12/11）へ；Fancy United vs Jade Lions 12/9 13:00 ICT；同日ロワーはSecret x BOOM vs GODXとM&M vs Sharper；決勝12/13。SA/OCEはLCQ：Revenant XSpark、Kryon、MeatZn。Kickoff LCQジャカルタ12/17-20。"
       },
       "teams": null,
       "confirmed": true
@@ -826,20 +826,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Japan Qualifier (UBF: MURASH vs QT DIG; LBF: SCARZ)",
-          "en": "Japan Qualifier winner (UBF: MURASH vs QT DIG; LBF: SCARZ)",
-          "ko": "일본 예선 우승 (UBF: MURASH vs QT DIG; LBF: SCARZ)",
-          "ja": "日本予選優勝（UBF: MURASH vs QT DIG；LBF: SCARZ）"
+          "vi": "Hạng 1 Japan Qualifier (UBF 11/12 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
+          "en": "Japan Qualifier winner (UBF 11 Dec 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
+          "ko": "일본 예선 우승 (UBF 12/11 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
+          "ja": "日本予選優勝（UBF 12/11 13:00 MURASH vs QT DIG；LBF 17:00 vs SCARZ）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 SEA Qualifier Playoffs",
-          "en": "SEA Qualifier Playoffs winner",
-          "ko": "동남아 예선 플레이오프 우승",
-          "ja": "東南アジア予選プレイオフ優勝"
+          "vi": "Hạng 1 SEA Playoffs (Xipto vào chung kết nhánh trên)",
+          "en": "SEA Playoffs winner (Xipto in the upper final)",
+          "ko": "SEA 플레이오프 우승 (Xipto 상위 결승 진출)",
+          "ja": "SEAプレイオフ優勝（Xiptoがアッパー決勝へ）"
         }
       },
       {
@@ -911,6 +911,10 @@
       {
         "label": "Liquipedia - VCT 2027 Pacific Kickoff LCQ",
         "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier"
+      },
+      {
+        "label": "VLR.gg - VCT 2027 Pacific Kickoff SEA Qualifier Playoffs",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
       }
     ]
   },
@@ -1513,10 +1517,10 @@
     "status": "upcoming",
     "format": {
       "summary": {
-        "vi": "Giải mời OFF//SEASON tại Los Angeles (Shrine Auditorium): Group Stage 10-11/12, Bracket R1 & bán kết 12/12, chung kết 13/12. T1 và ZETA DIVISION đại diện Pacific; 2 suất NA Qualifier còn trống. Bốc thăm Kickoff 2027 diễn ra trong sự kiện.",
-        "en": "Global OFF//SEASON invitational in Los Angeles (Shrine Auditorium): Group Stage Dec 10-11, Bracket R1 & semis Dec 12, Final Dec 13. T1 and ZETA DIVISION represent Pacific; 2 NA Qualifier slots still TBD. The 2027 VCT Kickoff live draw is part of the event.",
-        "ko": "로스앤젤레스(Shrine Auditorium) OFF//SEASON 초청전: 조별리그 12/10-11, 브래킷 1라운드·준결승 12/12, 결승 12/13. T1·ZETA DIVISION이 퍼시픽 대표. NA 예선 2자리는 미정. 2027 VCT 킥오프 공개 추첨도 진행.",
-        "ja": "ロサンゼルス（Shrine Auditorium）のOFF//SEASON招待大会：グループステージ12/10-11、ブラケット1回戦・準決勝12/12、決勝12/13。T1とZETA DIVISIONがPacific代表。NA予選2枠は未定。2027 VCTキックオフ公開抽選も実施。"
+        "vi": "OFF//SEASON tại Los Angeles: Group Stage 10-11/12 từ 10:00 PT (WePlay Studios), bracket 12/12 từ 14:00 PT và chung kết 13/12 lúc 17:00 PT (Shrine Auditorium). T1 và ZETA DIVISION đại diện Pacific. Shopify Rebellion Black và YFP Gaming đã lấy 2 suất NA. Cặp đấu bảng chưa công bố. Bốc thăm Kickoff 2027 diễn ra ngày 12 và 13/12.",
+        "en": "OFF//SEASON in Los Angeles: Group Stage Dec 10-11 from 10:00 PT (WePlay Studios), bracket Dec 12 from 14:00 PT and the final Dec 13 at 17:00 PT (Shrine Auditorium). T1 and ZETA DIVISION represent Pacific. Shopify Rebellion Black and YFP Gaming took the two NA spots. Group pairings are not published yet. The 2027 Kickoff draw is on Dec 12 and 13.",
+        "ko": "로스앤젤레스 OFF//SEASON: 조별리그 12/10-11 10:00 PT (WePlay Studios), 브래킷 12/12 14:00 PT, 결승 12/13 17:00 PT (Shrine Auditorium). T1과 ZETA DIVISION이 퍼시픽 대표. Shopify Rebellion Black과 YFP Gaming이 NA 2자리를 확정. 조 대진은 미발표. 2027 킥오프 추첨은 12/12와 12/13.",
+        "ja": "ロサンゼルスのOFF//SEASON：グループステージ12/10-11 10:00 PT（WePlay Studios）、ブラケット12/12 14:00 PT、決勝12/13 17:00 PT（Shrine Auditorium）。T1とZETA DIVISIONがPacific代表。Shopify Rebellion BlackとYFP GamingがNA2枠を確定。グループ組み合わせは未発表。2027キックオフ抽選は12/12と12/13。"
       },
       "teams": 10,
       "confirmed": true
@@ -1607,20 +1611,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "VCT Americas: NA Qualifier (Hạng 1)",
-          "en": "VCT Americas: NA Qualifier (1st)",
-          "ko": "VCT Americas: NA Qualifier (1위)",
-          "ja": "VCT Americas: NA Qualifier (1位)"
+          "vi": "Shopify Rebellion Black (NA Qualifier hạng 1)",
+          "en": "Shopify Rebellion Black (NA Qualifier 1st)",
+          "ko": "Shopify Rebellion Black (NA Qualifier 1위)",
+          "ja": "Shopify Rebellion Black（NA Qualifier 1位）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "VCT Americas: NA Qualifier (Hạng 2)",
-          "en": "VCT Americas: NA Qualifier (2nd)",
-          "ko": "VCT Americas: NA Qualifier (2위)",
-          "ja": "VCT Americas: NA Qualifier (2位)"
+          "vi": "YFP Gaming (NA Qualifier hạng 2)",
+          "en": "YFP Gaming (NA Qualifier 2nd)",
+          "ko": "YFP Gaming (NA Qualifier 2위)",
+          "ja": "YFP Gaming（NA Qualifier 2位）"
         }
       }
     ],

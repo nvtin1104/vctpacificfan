@@ -2420,19 +2420,9 @@
       "ja": "日本予選決勝 - ロワーブラケット決勝（Theatre G Rosso）"
     },
     "format": "Bo3",
-    "startTime": "2026-12-11T18:00:00+09:00",
+    "startTime": "2026-12-11T17:00:00+09:00",
     "status": "upcoming",
     "teams": [
-      {
-        "team": null,
-        "placeholder": {
-          "vi": "SCARZ",
-          "en": "SCARZ",
-          "ko": "SCARZ",
-          "ja": "SCARZ"
-        },
-        "score": null
-      },
       {
         "team": null,
         "placeholder": {
@@ -2440,6 +2430,16 @@
           "en": "Loser MURASH vs QT DIG",
           "ko": "MURASH vs QT DIG 패자",
           "ja": "MURASH vs QT DIG 敗者"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "SCARZ",
+          "en": "SCARZ",
+          "ko": "SCARZ",
+          "ja": "SCARZ"
         },
         "score": null
       }
@@ -2494,38 +2494,597 @@
     "vodUrl": null
   },
   {
-    "id": "koq27-sea-gf",
+    "id": "koq27-sea-ubqf1",
     "tournament": "vct-pacific-2027-kickoff-qualifier",
     "section": "playoffs",
-    "round": "sea-grand-final",
-    "order": 6,
+    "round": "sea-ub-qf",
+    "order": 20,
     "stage": {
-      "vi": "SEA Qualifier - Chung kết (suất Kickoff; á quân vào LCQ)",
-      "en": "SEA Qualifier - Grand Final (Kickoff berth; runner-up to LCQ)",
-      "ko": "SEA 예선 - 그랜드 파이널 (킥오프 출전권; 준우승은 LCQ)",
-      "ja": "SEA予選 - グランドファイナル（Kickoff出場権；準優勝はLCQ）"
+      "vi": "SEA Playoffs - Tứ kết nhánh trên #1",
+      "en": "SEA Playoffs - Upper Bracket QF #1",
+      "ko": "SEA 플레이오프 - 상위 8강 #1",
+      "ja": "SEAプレイオフ - アッパーQF #1"
     },
-    "format": "Bo5",
-    "startTime": "2026-12-13T14:00:00+07:00",
+    "format": "Bo3",
+    "startTime": "2026-12-07T15:00:00+07:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Team Secret x BOOM Esports",
+          "en": "Team Secret x BOOM Esports",
+          "ko": "Team Secret x BOOM Esports",
+          "ja": "Team Secret x BOOM Esports"
+        },
+        "score": 0
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Xipto Esports",
+          "en": "Xipto Esports",
+          "ko": "Xipto Esports",
+          "ja": "Xipto Esports"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubqf2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-qf",
+    "order": 21,
+    "stage": {
+      "vi": "SEA Playoffs - Tứ kết nhánh trên #2",
+      "en": "SEA Playoffs - Upper Bracket QF #2",
+      "ko": "SEA 플레이오프 - 상위 8강 #2",
+      "ja": "SEAプレイオフ - アッパーQF #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-07T17:00:00+07:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "GODX",
+          "en": "GODX",
+          "ko": "GODX",
+          "ja": "GODX"
+        },
+        "score": 0
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Oasis Gaming",
+          "en": "Oasis Gaming",
+          "ko": "Oasis Gaming",
+          "ja": "Oasis Gaming"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubqf3",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-qf",
+    "order": 22,
+    "stage": {
+      "vi": "SEA Playoffs - Tứ kết nhánh trên #3",
+      "en": "SEA Playoffs - Upper Bracket QF #3",
+      "ko": "SEA 플레이오프 - 상위 8강 #3",
+      "ja": "SEAプレイオフ - アッパーQF #3"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-08T13:00:00+07:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Fancy United Esports",
+          "en": "Fancy United Esports",
+          "ko": "Fancy United Esports",
+          "ja": "Fancy United Esports"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "M&M",
+          "en": "M&M",
+          "ko": "M&M",
+          "ja": "M&M"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubqf4",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-qf",
+    "order": 23,
+    "stage": {
+      "vi": "SEA Playoffs - Tứ kết nhánh trên #4",
+      "en": "SEA Playoffs - Upper Bracket QF #4",
+      "ko": "SEA 플레이오프 - 상위 8강 #4",
+      "ja": "SEAプレイオフ - アッパーQF #4"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-08T16:00:00+07:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Jade Lions",
+          "en": "Jade Lions",
+          "ko": "Jade Lions",
+          "ja": "Jade Lions"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubsf1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-sf",
+    "order": 24,
+    "stage": {
+      "vi": "SEA Playoffs - Bán kết nhánh trên #1",
+      "en": "SEA Playoffs - Upper Bracket SF #1",
+      "ko": "SEA 플레이오프 - 상위 준결승 #1",
+      "ja": "SEAプレイオフ - アッパー準決勝 #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-08T19:10:00+07:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Xipto Esports",
+          "en": "Xipto Esports",
+          "ko": "Xipto Esports",
+          "ja": "Xipto Esports"
+        },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Oasis Gaming",
+          "en": "Oasis Gaming",
+          "ko": "Oasis Gaming",
+          "ja": "Oasis Gaming"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubsf2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-sf",
+    "order": 25,
+    "stage": {
+      "vi": "SEA Playoffs - Bán kết nhánh trên #2",
+      "en": "SEA Playoffs - Upper Bracket SF #2",
+      "ko": "SEA 플레이오프 - 상위 준결승 #2",
+      "ja": "SEAプレイオフ - アッパー準決勝 #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-09T13:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "SEA GF A",
-          "en": "SEA GF A",
-          "ko": "SEA GF A",
-          "ja": "SEA GF A"
+          "vi": "Fancy United Esports",
+          "en": "Fancy United Esports",
+          "ko": "Fancy United Esports",
+          "ja": "Fancy United Esports"
         },
         "score": null
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "SEA GF B",
-          "en": "SEA GF B",
-          "ko": "SEA GF B",
-          "ja": "SEA GF B"
+          "vi": "Jade Lions",
+          "en": "Jade Lions",
+          "ko": "Jade Lions",
+          "ja": "Jade Lions"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbr1-1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-r1",
+    "order": 26,
+    "stage": {
+      "vi": "SEA Playoffs - Vòng 1 nhánh dưới #1",
+      "en": "SEA Playoffs - Lower Bracket R1 #1",
+      "ko": "SEA 플레이오프 - 하위 1라운드 #1",
+      "ja": "SEAプレイオフ - ロワーR1 #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-09T15:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Team Secret x BOOM Esports",
+          "en": "Team Secret x BOOM Esports",
+          "ko": "Team Secret x BOOM Esports",
+          "ja": "Team Secret x BOOM Esports"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "GODX",
+          "en": "GODX",
+          "ko": "GODX",
+          "ja": "GODX"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbr1-2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-r1",
+    "order": 27,
+    "stage": {
+      "vi": "SEA Playoffs - Vòng 1 nhánh dưới #2",
+      "en": "SEA Playoffs - Lower Bracket R1 #2",
+      "ko": "SEA 플레이오프 - 하위 1라운드 #2",
+      "ja": "SEAプレイオフ - ロワーR1 #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-09T17:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "M&M",
+          "en": "M&M",
+          "ko": "M&M",
+          "ja": "M&M"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbr2-1",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-r2",
+    "order": 28,
+    "stage": {
+      "vi": "SEA Playoffs - Vòng 2 nhánh dưới #1",
+      "en": "SEA Playoffs - Lower Bracket R2 #1",
+      "ko": "SEA 플레이오프 - 하위 2라운드 #1",
+      "ja": "SEAプレイオフ - ロワーR2 #1"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T15:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thua FCY/Jade",
+          "en": "Loser FCY/Jade",
+          "ko": "FCY/Jade 패자",
+          "ja": "FCY/Jade 敗者"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng TSB/GODX",
+          "en": "Winner TSB/GODX",
+          "ko": "TSB/GODX 승자",
+          "ja": "TSB/GODX 勝者"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbr2-2",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-r2",
+    "order": 29,
+    "stage": {
+      "vi": "SEA Playoffs - Vòng 2 nhánh dưới #2",
+      "en": "SEA Playoffs - Lower Bracket R2 #2",
+      "ko": "SEA 플레이오프 - 하위 2라운드 #2",
+      "ja": "SEAプレイオフ - ロワーR2 #2"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T17:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Oasis Gaming",
+          "en": "Oasis Gaming",
+          "ko": "Oasis Gaming",
+          "ja": "Oasis Gaming"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng M&M / Sharper",
+          "en": "Winner M&M / Sharper",
+          "ko": "M&M / Sharper 승자",
+          "ja": "M&M / Sharper 勝者"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-ubf",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-ub-final",
+    "order": 30,
+    "stage": {
+      "vi": "SEA Playoffs - Chung kết nhánh trên",
+      "en": "SEA Playoffs - Upper Bracket Final",
+      "ko": "SEA 플레이오프 - 상위 결승",
+      "ja": "SEAプレイオフ - アッパー決勝"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T15:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Xipto Esports",
+          "en": "Xipto Esports",
+          "ko": "Xipto Esports",
+          "ja": "Xipto Esports"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng FCY/Jade",
+          "en": "Winner FCY/Jade",
+          "ko": "FCY/Jade 승자",
+          "ja": "FCY/Jade 勝者"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbsf",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-sf",
+    "order": 31,
+    "stage": {
+      "vi": "SEA Playoffs - Bán kết nhánh dưới",
+      "en": "SEA Playoffs - Lower Bracket Semifinal",
+      "ko": "SEA 플레이오프 - 하위 준결승",
+      "ja": "SEAプレイオフ - ロワー準決勝"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T17:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng LB #1",
+          "en": "LB R2 #1",
+          "ko": "하위 R2 #1",
+          "ja": "ロワーR2 #1"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng LB #2",
+          "en": "LB R2 #2",
+          "ko": "하위 R2 #2",
+          "ja": "ロワーR2 #2"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-lbf",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-lb-final",
+    "order": 32,
+    "stage": {
+      "vi": "SEA Playoffs - Chung kết nhánh dưới",
+      "en": "SEA Playoffs - Lower Bracket Final",
+      "ko": "SEA 플레이오프 - 하위 결승",
+      "ja": "SEAプレイオフ - ロワー決勝"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-12T15:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thua nhánh trên",
+          "en": "Upper loser",
+          "ko": "상위 패자",
+          "ja": "アッパー敗者"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng nhánh dưới",
+          "en": "Lower winner",
+          "ko": "하위 승자",
+          "ja": "ロワー勝者"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "koq27-sea-gf",
+    "tournament": "vct-pacific-2027-kickoff-qualifier",
+    "section": "playoffs",
+    "round": "sea-finals",
+    "order": 33,
+    "stage": {
+      "vi": "SEA Playoffs - Chung kết Bo5 (suất Kickoff; á quân vào LCQ)",
+      "en": "SEA Playoffs - Grand Final Bo5 (Kickoff berth; runner-up to LCQ)",
+      "ko": "SEA 플레이오프 - 그랜드 파이널 Bo5 (킥오프 출전권; 준우승은 LCQ)",
+      "ja": "SEAプレイオフ - グランドファイナル Bo5（Kickoff出場権；準優勝はLCQ）"
+    },
+    "format": "Bo5",
+    "startTime": "2026-12-13T15:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng nhánh trên",
+          "en": "Upper winner",
+          "ko": "상위 승자",
+          "ja": "アッパー勝者"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng nhánh dưới",
+          "en": "Lower winner",
+          "ko": "하위 승자",
+          "ja": "ロワー勝者"
         },
         "score": null
       }
@@ -2672,13 +3231,13 @@
     "round": "group-stage",
     "order": 0,
     "stage": {
-      "vi": "Group Stage - T1 (lịch chi tiết TBA)",
-      "en": "Group Stage - T1 (detailed slate TBA)",
-      "ko": "조별리그 - T1 (상세 일정 TBA)",
-      "ja": "グループステージ - T1（詳細スケジュール TBA）"
+      "vi": "Group Stage - T1 (từ 10:00 PT, đối thủ bảng chưa công bố)",
+      "en": "Group Stage - T1 (from 10:00 PT, group opponent TBA)",
+      "ko": "조별리그 - T1 (10:00 PT부터, 조 상대 미정)",
+      "ja": "グループステージ - T1（10:00 PT開始、グループ対戦相手未定）"
     },
     "format": "Bo3",
-    "startTime": "2026-12-10T18:00:00-08:00",
+    "startTime": "2026-12-10T10:00:00-08:00",
     "status": "upcoming",
     "teams": [
       {
@@ -2694,10 +3253,10 @@
       {
         "team": null,
         "placeholder": {
-          "vi": "Đối thủ bảng TBA",
+          "vi": "Đối thủ bảng chưa công bố",
           "en": "Group opponent TBA",
-          "ko": "조 상대 TBA",
-          "ja": "グループ対戦相手 TBA"
+          "ko": "조 상대 미정",
+          "ja": "グループ対戦相手未定"
         },
         "score": null
       }
@@ -2715,13 +3274,13 @@
     "round": "group-stage",
     "order": 1,
     "stage": {
-      "vi": "Group Stage - ZETA DIVISION (lịch chi tiết TBA)",
-      "en": "Group Stage - ZETA DIVISION (detailed slate TBA)",
-      "ko": "조별리그 - ZETA DIVISION (상세 일정 TBA)",
-      "ja": "グループステージ - ZETA DIVISION（詳細スケジュール TBA）"
+      "vi": "Group Stage - ZETA DIVISION (từ 10:00 PT, đối thủ bảng chưa công bố)",
+      "en": "Group Stage - ZETA DIVISION (from 10:00 PT, group opponent TBA)",
+      "ko": "조별리그 - ZETA DIVISION (10:00 PT부터, 조 상대 미정)",
+      "ja": "グループステージ - ZETA DIVISION（10:00 PT開始、グループ対戦相手未定）"
     },
     "format": "Bo3",
-    "startTime": "2026-12-10T20:00:00-08:00",
+    "startTime": "2026-12-10T10:00:00-08:00",
     "status": "upcoming",
     "teams": [
       {
@@ -2737,10 +3296,10 @@
       {
         "team": null,
         "placeholder": {
-          "vi": "Đối thủ bảng TBA",
+          "vi": "Đối thủ bảng chưa công bố",
           "en": "Group opponent TBA",
-          "ko": "조 상대 TBA",
-          "ja": "グループ対戦相手 TBA"
+          "ko": "조 상대 미정",
+          "ja": "グループ対戦相手未定"
         },
         "score": null
       }

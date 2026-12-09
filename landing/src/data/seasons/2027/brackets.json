@@ -537,10 +537,10 @@
     "type": "double-elimination",
     "confirmed": false,
     "note": {
-      "vi": "06/12: Korea xong - VARREL vô địch (3-1 NS GF), suất Kickoff. Japan: UBF 11/12 MURASH vs QT DIG; LBF SCARZ chờ; GF 12/12. SEA Playoffs 7-13/12. SA/OCE → LCQ: RX, Kryon, MeatZn.",
-      "en": "6 Dec: Korea done - VARREL champions (3-1 NS GF), Kickoff berth locked. Japan: UBF 11 Dec MURASH vs QT DIG; LBF SCARZ waiting; GF 12 Dec. SEA Playoffs 7-13 Dec. SA/OCE → LCQ: RX, Kryon, MeatZn.",
-      "ko": "12/6: 한국 종료 - VARREL 우승(GF 3-1 NS), 킥오프 출전권 확정. 일본: UBF 12/11 MURASH vs QT DIG; LBF SCARZ 대기; GF 12/12. SEA 플레이오프 12/7-13. SA/OCE → LCQ: RX, Kryon, MeatZn.",
-      "ja": "12/6：韓国終了 - VARREL優勝（GF 3-1 NS）、Kickoff出場権確定。日本：UBF 12/11 MURASH vs QT DIG；LBFはSCARZ待機；GF 12/12。SEAプレイオフ12/7-13。SA/OCE → LCQ：RX、Kryon、MeatZn。"
+      "vi": "09/12: Korea xong - VARREL vô địch (3-1 NS). Japan Finals 11-12/12: UBF 13:00 MURASH vs QT DIG, LBF 17:00 thua UBF vs SCARZ, GF 14:00. SEA: Xipto 2-1 Oasis vào chung kết nhánh trên; Fancy United vs Jade Lions 09/12 13:00. LCQ: RX, Kryon, MeatZn.",
+      "en": "9 Dec: Korea done - VARREL champions (3-1 NS). Japan Finals 11-12 Dec: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF loser vs SCARZ, GF 14:00. SEA: Xipto beat Oasis 2-1 into the upper final; Fancy United vs Jade Lions 9 Dec 13:00. LCQ: RX, Kryon, MeatZn.",
+      "ko": "12/9: 한국 종료 - VARREL 우승(3-1 NS). 일본 결승 12/11-12: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF 패자 vs SCARZ, GF 14:00. SEA: Xipto가 Oasis를 2-1로 꺾고 상위 결승행; Fancy United vs Jade Lions 12/9 13:00. LCQ: RX, Kryon, MeatZn.",
+      "ja": "12/9：韓国終了 - VARREL優勝（3-1 NS）。日本決勝12/11-12：UBF 13:00 MURASH vs QT DIG、LBF 17:00 UBF敗者 vs SCARZ、GF 14:00。SEA：XiptoがOasisに2-1でアッパー決勝へ；Fancy United vs Jade Lions 12/9 13:00。LCQ：RX、Kryon、MeatZn。"
     },
     "sections": [
       {
@@ -581,12 +581,102 @@
             ]
           },
           {
+            "id": "sea-ub-qf",
+            "title": {
+              "vi": "SEA - Tứ kết nhánh trên",
+              "en": "SEA - Upper QF",
+              "ko": "SEA - 상위 8강",
+              "ja": "SEA - アッパーQF"
+            },
+            "matches": [
+              "koq27-sea-ubqf1",
+              "koq27-sea-ubqf2",
+              "koq27-sea-ubqf3",
+              "koq27-sea-ubqf4"
+            ]
+          },
+          {
+            "id": "sea-ub-sf",
+            "title": {
+              "vi": "SEA - Bán kết nhánh trên",
+              "en": "SEA - Upper SF",
+              "ko": "SEA - 상위 준결승",
+              "ja": "SEA - アッパー準決勝"
+            },
+            "matches": [
+              "koq27-sea-ubsf1",
+              "koq27-sea-ubsf2"
+            ]
+          },
+          {
+            "id": "sea-lb-r1",
+            "title": {
+              "vi": "SEA - Vòng 1 nhánh dưới",
+              "en": "SEA - Lower R1",
+              "ko": "SEA - 하위 1라운드",
+              "ja": "SEA - ロワーR1"
+            },
+            "matches": [
+              "koq27-sea-lbr1-1",
+              "koq27-sea-lbr1-2"
+            ]
+          },
+          {
+            "id": "sea-lb-r2",
+            "title": {
+              "vi": "SEA - Vòng 2 nhánh dưới",
+              "en": "SEA - Lower R2",
+              "ko": "SEA - 하위 2라운드",
+              "ja": "SEA - ロワーR2"
+            },
+            "matches": [
+              "koq27-sea-lbr2-1",
+              "koq27-sea-lbr2-2"
+            ]
+          },
+          {
+            "id": "sea-ub-final",
+            "title": {
+              "vi": "SEA - Chung kết nhánh trên",
+              "en": "SEA - Upper Final",
+              "ko": "SEA - 상위 결승",
+              "ja": "SEA - アッパー決勝"
+            },
+            "matches": [
+              "koq27-sea-ubf"
+            ]
+          },
+          {
+            "id": "sea-lb-sf",
+            "title": {
+              "vi": "SEA - Bán kết nhánh dưới",
+              "en": "SEA - Lower SF",
+              "ko": "SEA - 하위 준결승",
+              "ja": "SEA - ロワー準決勝"
+            },
+            "matches": [
+              "koq27-sea-lbsf"
+            ]
+          },
+          {
+            "id": "sea-lb-final",
+            "title": {
+              "vi": "SEA - Chung kết nhánh dưới",
+              "en": "SEA - Lower Final",
+              "ko": "SEA - 하위 결승",
+              "ja": "SEA - ロワー決勝"
+            },
+            "matches": [
+              "koq27-sea-lbf"
+            ]
+          },
+          {
             "id": "sea-finals",
             "title": {
-              "vi": "SEA Finals",
-              "en": "SEA Finals",
-              "ko": "SEA 결승",
-              "ja": "SEA決勝"
+              "vi": "SEA - Chung kết",
+              "en": "SEA - Grand Final",
+              "ko": "SEA - 결승",
+              "ja": "SEA - 決勝"
             },
             "matches": [
               "koq27-sea-gf"
@@ -698,6 +788,130 @@
         "loser": {
           "eliminated": true
         }
+      },
+      "koq27-sea-ubqf1": {
+        "winner": {
+          "match": "koq27-sea-ubsf1",
+          "slot": 0
+        },
+        "loser": {
+          "match": "koq27-sea-lbr1-1",
+          "slot": 0
+        }
+      },
+      "koq27-sea-ubqf2": {
+        "winner": {
+          "match": "koq27-sea-ubsf1",
+          "slot": 1
+        },
+        "loser": {
+          "match": "koq27-sea-lbr1-1",
+          "slot": 1
+        }
+      },
+      "koq27-sea-ubqf3": {
+        "winner": {
+          "match": "koq27-sea-ubsf2",
+          "slot": 0
+        },
+        "loser": {
+          "match": "koq27-sea-lbr1-2",
+          "slot": 0
+        }
+      },
+      "koq27-sea-ubqf4": {
+        "winner": {
+          "match": "koq27-sea-ubsf2",
+          "slot": 1
+        },
+        "loser": {
+          "match": "koq27-sea-lbr1-2",
+          "slot": 1
+        }
+      },
+      "koq27-sea-ubsf1": {
+        "winner": {
+          "match": "koq27-sea-ubf",
+          "slot": 0
+        },
+        "loser": {
+          "match": "koq27-sea-lbr2-2",
+          "slot": 0
+        }
+      },
+      "koq27-sea-ubsf2": {
+        "winner": {
+          "match": "koq27-sea-ubf",
+          "slot": 1
+        },
+        "loser": {
+          "match": "koq27-sea-lbr2-1",
+          "slot": 0
+        }
+      },
+      "koq27-sea-lbr1-1": {
+        "winner": {
+          "match": "koq27-sea-lbr2-1",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-sea-lbr1-2": {
+        "winner": {
+          "match": "koq27-sea-lbr2-2",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-sea-lbr2-1": {
+        "winner": {
+          "match": "koq27-sea-lbsf",
+          "slot": 0
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-sea-lbr2-2": {
+        "winner": {
+          "match": "koq27-sea-lbsf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-sea-ubf": {
+        "winner": {
+          "match": "koq27-sea-gf",
+          "slot": 0
+        },
+        "loser": {
+          "match": "koq27-sea-lbf",
+          "slot": 0
+        }
+      },
+      "koq27-sea-lbsf": {
+        "winner": {
+          "match": "koq27-sea-lbf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-sea-lbf": {
+        "winner": {
+          "match": "koq27-sea-gf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
       }
     }
   },
@@ -707,10 +921,10 @@
     "type": "single-elimination",
     "confirmed": false,
     "note": {
-      "vi": "Group Stage 10-11/12; bracket 12-13/12. Cặp Group Stage của T1/ZETA chưa công bố - placeholder theo ngày Group Stage.",
-      "en": "Group Stage Dec 10-11; bracket Dec 12-13. T1/ZETA group pairings not published yet - placeholders on Group Stage dates.",
-      "ko": "조별리그 12/10-11, 브래킷 12/12-13. T1/ZETA 조 대진 미발표 - 조별리그 날짜 placeholder.",
-      "ja": "グループステージ12/10-11、ブラケット12/12-13。T1/ZETAのグループ組み合わせは未発表 - グループ日程のプレースホルダー。"
+      "vi": "Group Stage 10-11/12 từ 10:00 PT. Shopify Rebellion Black và YFP Gaming đã có suất NA. Cặp bảng của T1/ZETA chưa công bố.",
+      "en": "Group Stage Dec 10-11 from 10:00 PT. Shopify Rebellion Black and YFP Gaming have the NA spots. T1/ZETA group pairings are not published yet.",
+      "ko": "조별리그 12/10-11, 10:00 PT부터. Shopify Rebellion Black과 YFP Gaming이 NA 자리 확정. T1/ZETA 조 대진은 미발표.",
+      "ja": "グループステージ12/10-11、10:00 PT開始。Shopify Rebellion BlackとYFP GamingがNA枠を確定。T1/ZETAのグループ組み合わせは未発表。"
     },
     "sections": [
       {
