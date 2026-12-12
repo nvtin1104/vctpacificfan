@@ -346,20 +346,20 @@
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Vòng loại Kickoff Nhật Bản",
-          "en": "Kickoff Japan Qualifier",
-          "ko": "킥오프 일본 예선",
-          "ja": "Kickoff 日本予選"
+          "vi": "QT DIG (Vòng loại Kickoff Nhật Bản)",
+          "en": "QT DIG (Kickoff Japan Qualifier)",
+          "ko": "QT DIG (킥오프 일본 예선)",
+          "ja": "QT DIG（Kickoff 日本予選）"
         }
       },
       {
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Vòng loại Kickoff Đông Nam Á",
-          "en": "Kickoff SEA Qualifier",
-          "ko": "킥오프 동남아 예선",
-          "ja": "Kickoff 東南アジア予選"
+          "vi": "Chung kết SEA 13/12: Xipto vs Sharper",
+          "en": "SEA final 13 Dec: Xipto vs Sharper",
+          "ko": "SEA 결승 12/13: Xipto vs Sharper",
+          "ja": "SEA決勝12/13：Xipto vs Sharper"
         }
       },
       {
@@ -802,10 +802,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Trạng thái 09/12/2026: Korea xong - VARREL vô địch 3-1 NS RedForce, suất Kickoff (NS #2, NOA #3, Kiwoom DRX #4). Japan Finals 11-12/12 tại Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 thua UBF vs SCARZ, GF 14:00 Bo5. SEA Playoffs: Xipto 2-1 Oasis vào chung kết nhánh trên (11/12); Fancy United vs Jade Lions 09/12 13:00 ICT; nhánh dưới cùng ngày Secret x BOOM vs GODX và M&M vs Sharper; chung kết 13/12. SA/OCE vào LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ Jakarta 17-20/12.",
-        "en": "As of 9 Dec 2026: Korea done - VARREL champions 3-1 over NS RedForce, Kickoff berth locked (NS #2, NOA #3, Kiwoom DRX #4). Japan Finals 11-12 Dec at Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF loser vs SCARZ, GF 14:00 Bo5. SEA Playoffs: Xipto beat Oasis 2-1 to reach the upper final (11 Dec); Fancy United vs Jade Lions 9 Dec 13:00 ICT; lower bracket the same day is Secret x BOOM vs GODX and M&M vs Sharper; grand final 13 Dec. SA/OCE into LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ Jakarta 17-20 Dec.",
-        "ko": "2026-12-09 기준: 한국 종료 - VARREL이 NS RedForce를 3-1로 꺾고 킥오프 출전권 확보 (NS 2위, NOA 3위, Kiwoom DRX 4위). 일본 결승 12/11-12 Theatre G Rosso: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF 패자 vs SCARZ, GF 14:00 Bo5. SEA 플레이오프: Xipto가 Oasis를 2-1로 꺾고 상위 결승(12/11) 진출; Fancy United vs Jade Lions 12/9 13:00 ICT; 같은 날 하위 브래킷은 Secret x BOOM vs GODX, M&M vs Sharper; 결승 12/13. SA/OCE LCQ: Revenant XSpark, Kryon, MeatZn. Kickoff LCQ 자카르타 12/17-20.",
-        "ja": "2026-12-09時点：韓国終了 - VARRELがNS RedForceに3-1で優勝しKickoff出場権を獲得（NS 2位、NOA 3位、Kiwoom DRX 4位）。日本決勝12/11-12 Theatre G Rosso：UBF 13:00 MURASH vs QT DIG、LBF 17:00 UBF敗者 vs SCARZ、GF 14:00 Bo5。SEAプレイオフ：XiptoがOasisに2-1でアッパー決勝（12/11）へ；Fancy United vs Jade Lions 12/9 13:00 ICT；同日ロワーはSecret x BOOM vs GODXとM&M vs Sharper；決勝12/13。SA/OCEはLCQ：Revenant XSpark、Kryon、MeatZn。Kickoff LCQジャカルタ12/17-20。"
+        "vi": "Trạng thái 12/12/2026: Korea xong - VARREL vô địch 3-1 NS RedForce. Japan xong - QT DIG vô địch 3-0 MURASH GAMING, suất Kickoff (MURASH hạng 2). SEA Playoffs: Xipto thắng nhánh trên 2-0 Fancy United; Sharper thắng nhánh dưới 3-0 Fancy United. Chung kết Bo5 Xipto vs Sharper 13/12 15:00 ICT. Kickoff LCQ Jakarta 17-20/12 (á quân SEA, Revenant XSpark, Kryon, MeatZn).",
+        "en": "As of 12 Dec 2026: Korea done - VARREL champions 3-1 over NS RedForce. Japan done - QT DIG champions 3-0 over MURASH GAMING, Kickoff berth locked (MURASH 2nd). SEA Playoffs: Xipto won the upper bracket 2-0 over Fancy United; Sharper won the lower bracket 3-0 over Fancy United. Grand final Bo5 is Xipto vs Sharper on 13 Dec at 15:00 ICT. Kickoff LCQ Jakarta 17-20 Dec (SEA runner-up, Revenant XSpark, Kryon, MeatZn).",
+        "ko": "2026-12-12 기준: 한국 종료 - VARREL이 NS RedForce를 3-1로 우승. 일본 종료 - QT DIG가 MURASH GAMING을 3-0으로 꺾고 킥오프 출전권 확보 (MURASH 2위). SEA 플레이오프: Xipto가 상위 결승에서 Fancy United를 2-0, Sharper가 하위 결승에서 Fancy United를 3-0. 그랜드 파이널 Bo5는 Xipto vs Sharper, 12/13 15:00 ICT. Kickoff LCQ 자카르타 12/17-20 (SEA 준우승, Revenant XSpark, Kryon, MeatZn).",
+        "ja": "2026-12-12時点：韓国終了 - VARRELがNS RedForceに3-1で優勝。日本終了 - QT DIGがMURASH GAMINGに3-0で優勝しKickoff出場権を獲得（MURASH 2位）。SEAプレイオフ：Xiptoがアッパー決勝でFancy Unitedに2-0、Sharperがロワー決勝でFancy Unitedに3-0。グランドファイナルBo5はXipto vs Sharper、12/13 15:00 ICT。Kickoff LCQジャカルタ12/17-20（SEA準優勝、Revenant XSpark、Kryon、MeatZn）。"
       },
       "teams": null,
       "confirmed": true
@@ -826,20 +826,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Japan Qualifier (UBF 11/12 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
-          "en": "Japan Qualifier winner (UBF 11 Dec 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
-          "ko": "일본 예선 우승 (UBF 12/11 13:00 MURASH vs QT DIG; LBF 17:00 vs SCARZ)",
-          "ja": "日本予選優勝（UBF 12/11 13:00 MURASH vs QT DIG；LBF 17:00 vs SCARZ）"
+          "vi": "QT DIG (Hạng 1 Japan Qualifier)",
+          "en": "QT DIG (Japan Qualifier winner)",
+          "ko": "QT DIG (일본 예선 우승)",
+          "ja": "QT DIG（日本予選優勝）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 SEA Playoffs (Xipto vào chung kết nhánh trên)",
-          "en": "SEA Playoffs winner (Xipto in the upper final)",
-          "ko": "SEA 플레이오프 우승 (Xipto 상위 결승 진출)",
-          "ja": "SEAプレイオフ優勝（Xiptoがアッパー決勝へ）"
+          "vi": "Hạng 1 SEA Playoffs (chung kết 13/12: Xipto vs Sharper)",
+          "en": "SEA Playoffs winner (final 13 Dec: Xipto vs Sharper)",
+          "ko": "SEA 플레이오프 우승 (결승 12/13: Xipto vs Sharper)",
+          "ja": "SEAプレイオフ優勝（決勝12/13：Xipto vs Sharper）"
         }
       },
       {
@@ -1514,13 +1514,13 @@
     "startDate": "2026-12-10",
     "endDate": "2026-12-13",
     "datesConfirmed": true,
-    "status": "upcoming",
+    "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "OFF//SEASON tại Los Angeles: Group Stage 10-11/12 từ 10:00 PT (WePlay Studios), bracket 12/12 từ 14:00 PT và chung kết 13/12 lúc 17:00 PT (Shrine Auditorium). T1 và ZETA DIVISION đại diện Pacific. Shopify Rebellion Black và YFP Gaming đã lấy 2 suất NA. Cặp đấu bảng chưa công bố. Bốc thăm Kickoff 2027 diễn ra ngày 12 và 13/12.",
-        "en": "OFF//SEASON in Los Angeles: Group Stage Dec 10-11 from 10:00 PT (WePlay Studios), bracket Dec 12 from 14:00 PT and the final Dec 13 at 17:00 PT (Shrine Auditorium). T1 and ZETA DIVISION represent Pacific. Shopify Rebellion Black and YFP Gaming took the two NA spots. Group pairings are not published yet. The 2027 Kickoff draw is on Dec 12 and 13.",
-        "ko": "로스앤젤레스 OFF//SEASON: 조별리그 12/10-11 10:00 PT (WePlay Studios), 브래킷 12/12 14:00 PT, 결승 12/13 17:00 PT (Shrine Auditorium). T1과 ZETA DIVISION이 퍼시픽 대표. Shopify Rebellion Black과 YFP Gaming이 NA 2자리를 확정. 조 대진은 미발표. 2027 킥오프 추첨은 12/12와 12/13.",
-        "ja": "ロサンゼルスのOFF//SEASON：グループステージ12/10-11 10:00 PT（WePlay Studios）、ブラケット12/12 14:00 PT、決勝12/13 17:00 PT（Shrine Auditorium）。T1とZETA DIVISIONがPacific代表。Shopify Rebellion BlackとYFP GamingがNA2枠を確定。グループ組み合わせは未発表。2027キックオフ抽選は12/12と12/13。"
+        "vi": "OFF//SEASON tại Los Angeles, 10-13/12. Group Stage đã xong: T1 bảng Brimstone 1-3 (thua G2 1-2, ENVY 0-2, FNATIC 0-2, thắng YFP 2-1), hết giải. ZETA DIVISION bảng Sage 2-2 (thắng Sentinels 2-0 và 100 Thieves 2-1, thua Shopify Rebellion Black 0-2 và LOUD 0-2), vào tứ kết gặp G2 Bo1 lúc 15:00 PT 12/12. Chung kết 13/12 17:00 PT.",
+        "en": "OFF//SEASON in Los Angeles, Dec 10-13. Group stage is complete: T1 went 1-3 in Group Brimstone (lost 1-2 to G2, 0-2 to ENVY and 0-2 to FNATIC, beat YFP 2-1) and are eliminated. ZETA DIVISION went 2-2 in Group Sage (beat Sentinels 2-0 and 100 Thieves 2-1, lost 0-2 to Shopify Rebellion Black and 0-2 to LOUD) and play G2 in a Bo1 quarterfinal at 15:00 PT on Dec 12. The final is 17:00 PT on Dec 13.",
+        "ko": "로스앤젤레스 OFF//SEASON, 12/10-13. 조별리그 종료: T1은 브림스톤 조 1-3 (G2에 1-2, ENVY에 0-2, FNATIC에 0-2, YFP에 2-1)으로 탈락. ZETA DIVISION은 세이지 조 2-2 (Sentinels 2-0, 100 Thieves 2-1, Shopify Rebellion Black 0-2, LOUD 0-2)로 12/12 15:00 PT G2와 Bo1 8강. 결승은 12/13 17:00 PT.",
+        "ja": "ロサンゼルスのOFF//SEASON、12/10-13。グループステージ終了：T1はグループBrimstone 1-3（G2に1-2、ENVYに0-2、FNATICに0-2、YFPに2-1）で敗退。ZETA DIVISIONはグループSage 2-2（Sentinelsに2-0、100 Thievesに2-1、Shopify Rebellion Blackに0-2、LOUDに0-2）で、12/12 15:00 PTにG2とBo1準々決勝。決勝は12/13 17:00 PT。"
       },
       "teams": 10,
       "confirmed": true
@@ -1568,13 +1568,13 @@
         }
       },
       {
-        "team": "nrg",
+        "team": null,
         "from": null,
         "label": {
-          "vi": "Khách mời Americas",
-          "en": "Americas Invite",
-          "ko": "아메리카스 초청",
-          "ja": "Americas招待"
+          "vi": "ENVY (khách mời Americas)",
+          "en": "ENVY (Americas invite)",
+          "ko": "ENVY (아메리카스 초청)",
+          "ja": "ENVY（Americas招待）"
         }
       },
       {

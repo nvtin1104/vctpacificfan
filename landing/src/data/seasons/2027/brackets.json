@@ -921,54 +921,78 @@
     "type": "single-elimination",
     "confirmed": false,
     "note": {
-      "vi": "Group Stage 10-11/12 từ 10:00 PT. Shopify Rebellion Black và YFP Gaming đã có suất NA. Cặp bảng của T1/ZETA chưa công bố.",
-      "en": "Group Stage Dec 10-11 from 10:00 PT. Shopify Rebellion Black and YFP Gaming have the NA spots. T1/ZETA group pairings are not published yet.",
-      "ko": "조별리그 12/10-11, 10:00 PT부터. Shopify Rebellion Black과 YFP Gaming이 NA 자리 확정. T1/ZETA 조 대진은 미발표.",
-      "ja": "グループステージ12/10-11、10:00 PT開始。Shopify Rebellion BlackとYFP GamingがNA枠を確定。T1/ZETAのグループ組み合わせは未発表。"
+      "vi": "Group Stage 10-11/12 (PT). T1 bảng Brimstone 1-3, hết giải. ZETA bảng Sage 2-2, tứ kết Bo1 gặp G2 lúc 15:00 PT 12/12.",
+      "en": "Group stage Dec 10-11 (PT). T1 went 1-3 in Group Brimstone and are eliminated. ZETA went 2-2 in Group Sage and play G2 in a Bo1 quarterfinal at 15:00 PT on Dec 12.",
+      "ko": "조별리그 12/10-11 (PT). T1은 브림스톤 조 1-3으로 탈락. ZETA는 세이지 조 2-2로 12/12 15:00 PT G2와 Bo1 8강.",
+      "ja": "グループステージ12/10-11（PT）。T1はグループBrimstone 1-3で敗退。ZETAはグループSage 2-2で、12/12 15:00 PTにG2とBo1準々決勝。"
     },
     "sections": [
       {
         "id": "playoffs",
         "title": {
-          "vi": "Group Stage (Pacific)",
-          "en": "Group Stage (Pacific)",
-          "ko": "조별리그 (퍼시픽)",
-          "ja": "グループステージ（Pacific）"
+          "vi": "T1 và ZETA DIVISION",
+          "en": "T1 and ZETA DIVISION",
+          "ko": "T1과 ZETA DIVISION",
+          "ja": "T1とZETA DIVISION"
         },
         "rounds": [
           {
             "id": "group-stage",
             "title": {
-              "vi": "Ngày 1 Group Stage",
-              "en": "Group Stage Day 1",
-              "ko": "조별리그 1일차",
-              "ja": "グループステージ1日目"
+              "vi": "Group Stage",
+              "en": "Group Stage",
+              "ko": "조별리그",
+              "ja": "グループステージ"
             },
             "matches": [
-              "rbhg26-t1-g1",
-              "rbhg26-zeta-g1"
+              "rbhg26-t1-g2",
+              "rbhg26-t1-envy",
+              "rbhg26-t1-fnc",
+              "rbhg26-t1-yfp",
+              "rbhg26-zeta-sen",
+              "rbhg26-zeta-srb",
+              "rbhg26-zeta-loud",
+              "rbhg26-zeta-100t"
+            ]
+          },
+          {
+            "id": "quarterfinal",
+            "title": {
+              "vi": "Tứ kết",
+              "en": "Quarterfinal",
+              "ko": "8강",
+              "ja": "準々決勝"
+            },
+            "matches": [
+              "rbhg26-zeta-g2"
+            ]
+          },
+          {
+            "id": "semifinal",
+            "title": {
+              "vi": "Bán kết",
+              "en": "Semifinal",
+              "ko": "4강",
+              "ja": "準決勝"
+            },
+            "matches": [
+              "rbhg26-sen-sf"
             ]
           }
         ]
       }
     ],
     "progression": {
-      "rbhg26-t1-g1": {
-        "winner": {
-          "eliminated": true
-        },
-        "loser": {
-          "eliminated": true
-        }
-      },
-      "rbhg26-zeta-g1": {
-        "winner": {
-          "eliminated": true
-        },
-        "loser": {
-          "eliminated": true
-        }
-      }
+      "rbhg26-t1-g2": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-t1-envy": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-t1-fnc": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-t1-yfp": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-zeta-sen": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-zeta-srb": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-zeta-loud": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-zeta-100t": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
+      "rbhg26-zeta-g2": { "winner": { "match": "rbhg26-sen-sf", "slot": 0 }, "loser": { "eliminated": true } },
+      "rbhg26-sen-sf": { "winner": { "eliminated": true }, "loser": { "eliminated": true } }
     }
   }
 ]

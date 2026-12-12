@@ -2377,8 +2377,8 @@
       "ja": "日本予選決勝 - アッパーブラケット決勝（Theatre G Rosso）"
     },
     "format": "Bo3",
-    "startTime": "2026-12-11T15:00:00+09:00",
-    "status": "upcoming",
+    "startTime": "2026-12-11T13:00:00+09:00",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2388,7 +2388,7 @@
           "ko": "MURASH GAMING",
           "ja": "MURASH GAMING"
         },
-        "score": null
+        "score": 0
       },
       {
         "team": null,
@@ -2398,10 +2398,10 @@
           "ko": "QT DIG",
           "ja": "QT DIG"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2421,17 +2421,17 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-11T17:00:00+09:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Thua MURASH vs QT DIG",
-          "en": "Loser MURASH vs QT DIG",
-          "ko": "MURASH vs QT DIG 패자",
-          "ja": "MURASH vs QT DIG 敗者"
+          "vi": "MURASH GAMING",
+          "en": "MURASH GAMING",
+          "ko": "MURASH GAMING",
+          "ja": "MURASH GAMING"
         },
-        "score": null
+        "score": 2
       },
       {
         "team": null,
@@ -2441,10 +2441,10 @@
           "ko": "SCARZ",
           "ja": "SCARZ"
         },
-        "score": null
+        "score": 0
       }
     ],
-    "winner": null,
+    "winner": 0,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2464,30 +2464,30 @@
     },
     "format": "Bo5",
     "startTime": "2026-12-12T14:00:00+09:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Japan GF A",
-          "en": "Japan GF A",
-          "ko": "Japan GF A",
-          "ja": "Japan GF A"
+          "vi": "QT DIG",
+          "en": "QT DIG",
+          "ko": "QT DIG",
+          "ja": "QT DIG"
         },
-        "score": null
+        "score": 3
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Japan GF B",
-          "en": "Japan GF B",
-          "ko": "Japan GF B",
-          "ja": "Japan GF B"
+          "vi": "MURASH GAMING",
+          "en": "MURASH GAMING",
+          "ko": "MURASH GAMING",
+          "ja": "MURASH GAMING"
         },
-        "score": null
+        "score": 0
       }
     ],
-    "winner": null,
+    "winner": 0,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2722,7 +2722,7 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-09T13:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2732,7 +2732,7 @@
           "ko": "Fancy United Esports",
           "ja": "Fancy United Esports"
         },
-        "score": null
+        "score": 2
       },
       {
         "team": null,
@@ -2742,10 +2742,10 @@
           "ko": "Jade Lions",
           "ja": "Jade Lions"
         },
-        "score": null
+        "score": 1
       }
     ],
-    "winner": null,
+    "winner": 0,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2765,7 +2765,7 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-09T15:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2775,7 +2775,7 @@
           "ko": "Team Secret x BOOM Esports",
           "ja": "Team Secret x BOOM Esports"
         },
-        "score": null
+        "score": 0
       },
       {
         "team": null,
@@ -2785,10 +2785,10 @@
           "ko": "GODX",
           "ja": "GODX"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2808,7 +2808,7 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-09T17:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2818,7 +2818,7 @@
           "ko": "M&M",
           "ja": "M&M"
         },
-        "score": null
+        "score": 1
       },
       {
         "team": null,
@@ -2828,10 +2828,10 @@
           "ko": "Sharper Esports",
           "ja": "Sharper Esports"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2851,30 +2851,30 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-10T15:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Thua FCY/Jade",
-          "en": "Loser FCY/Jade",
-          "ko": "FCY/Jade 패자",
-          "ja": "FCY/Jade 敗者"
+          "vi": "Jade Lions",
+          "en": "Jade Lions",
+          "ko": "Jade Lions",
+          "ja": "Jade Lions"
         },
-        "score": null
+        "score": 1
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng TSB/GODX",
-          "en": "Winner TSB/GODX",
-          "ko": "TSB/GODX 승자",
-          "ja": "TSB/GODX 勝者"
+          "vi": "GODX",
+          "en": "GODX",
+          "ko": "GODX",
+          "ja": "GODX"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2894,7 +2894,7 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-10T17:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2904,20 +2904,20 @@
           "ko": "Oasis Gaming",
           "ja": "Oasis Gaming"
         },
-        "score": null
+        "score": 1
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng M&M / Sharper",
-          "en": "Winner M&M / Sharper",
-          "ko": "M&M / Sharper 승자",
-          "ja": "M&M / Sharper 勝者"
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2937,7 +2937,7 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-11T15:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -2947,20 +2947,20 @@
           "ko": "Xipto Esports",
           "ja": "Xipto Esports"
         },
-        "score": null
+        "score": 2
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng FCY/Jade",
-          "en": "Winner FCY/Jade",
-          "ko": "FCY/Jade 승자",
-          "ja": "FCY/Jade 勝者"
+          "vi": "Fancy United Esports",
+          "en": "Fancy United Esports",
+          "ko": "Fancy United Esports",
+          "ja": "Fancy United Esports"
         },
-        "score": null
+        "score": 0
       }
     ],
-    "winner": null,
+    "winner": 0,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -2980,30 +2980,30 @@
     },
     "format": "Bo3",
     "startTime": "2026-12-11T17:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng LB #1",
-          "en": "LB R2 #1",
-          "ko": "하위 R2 #1",
-          "ja": "ロワーR2 #1"
+          "vi": "GODX",
+          "en": "GODX",
+          "ko": "GODX",
+          "ja": "GODX"
         },
-        "score": null
+        "score": 1
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng LB #2",
-          "en": "LB R2 #2",
-          "ko": "하위 R2 #2",
-          "ja": "ロワーR2 #2"
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
         },
-        "score": null
+        "score": 2
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -3021,32 +3021,32 @@
       "ko": "SEA 플레이오프 - 하위 결승",
       "ja": "SEAプレイオフ - ロワー決勝"
     },
-    "format": "Bo3",
+    "format": "Bo5",
     "startTime": "2026-12-12T15:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Thua nhánh trên",
-          "en": "Upper loser",
-          "ko": "상위 패자",
-          "ja": "アッパー敗者"
+          "vi": "Fancy United Esports",
+          "en": "Fancy United Esports",
+          "ko": "Fancy United Esports",
+          "ja": "Fancy United Esports"
         },
-        "score": null
+        "score": 0
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng nhánh dưới",
-          "en": "Lower winner",
-          "ko": "하위 승자",
-          "ja": "ロワー勝者"
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
         },
-        "score": null
+        "score": 3
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -3071,20 +3071,20 @@
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng nhánh trên",
-          "en": "Upper winner",
-          "ko": "상위 승자",
-          "ja": "アッパー勝者"
+          "vi": "Xipto Esports",
+          "en": "Xipto Esports",
+          "ko": "Xipto Esports",
+          "ja": "Xipto Esports"
         },
         "score": null
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Thắng nhánh dưới",
-          "en": "Lower winner",
-          "ko": "하위 승자",
-          "ja": "ロワー勝者"
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
         },
         "score": null
       }
@@ -3225,39 +3225,293 @@
     "vodUrl": null
   },
   {
-    "id": "rbhg26-t1-g1",
+    "id": "rbhg26-t1-g2",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
     "round": "group-stage",
     "order": 0,
     "stage": {
-      "vi": "Group Stage - T1 (từ 10:00 PT, đối thủ bảng chưa công bố)",
-      "en": "Group Stage - T1 (from 10:00 PT, group opponent TBA)",
-      "ko": "조별리그 - T1 (10:00 PT부터, 조 상대 미정)",
-      "ja": "グループステージ - T1（10:00 PT開始、グループ対戦相手未定）"
+      "vi": "Group Brimstone - T1 vs G2 Esports",
+      "en": "Group Brimstone - T1 vs G2 Esports",
+      "ko": "브림스톤 조 - T1 vs G2 Esports",
+      "ja": "グループBrimstone - T1 vs G2 Esports"
     },
     "format": "Bo3",
-    "startTime": "2026-12-10T10:00:00-08:00",
-    "status": "upcoming",
+    "startTime": "2026-12-10T16:00:00-08:00",
+    "status": "completed",
     "teams": [
       {
         "team": "t1",
-        "placeholder": {
-          "vi": "T1",
-          "en": "T1",
-          "ko": "T1",
-          "ja": "T1"
-        },
-        "score": null
+        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "score": 1
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-t1-envy",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 1,
+    "stage": {
+      "vi": "Group Brimstone - T1 vs ENVY",
+      "en": "Group Brimstone - T1 vs ENVY",
+      "ko": "브림스톤 조 - T1 vs ENVY",
+      "ja": "グループBrimstone - T1 vs ENVY"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T19:30:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "t1",
+        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "score": 0
       },
       {
         "team": null,
-        "placeholder": {
-          "vi": "Đối thủ bảng chưa công bố",
-          "en": "Group opponent TBA",
-          "ko": "조 상대 미정",
-          "ja": "グループ対戦相手未定"
-        },
+        "placeholder": { "vi": "ENVY", "en": "ENVY", "ko": "ENVY", "ja": "ENVY" },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-t1-fnc",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 2,
+    "stage": {
+      "vi": "Group Brimstone - T1 vs Fnatic",
+      "en": "Group Brimstone - T1 vs Fnatic",
+      "ko": "브림스톤 조 - T1 vs Fnatic",
+      "ja": "グループBrimstone - T1 vs Fnatic"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T13:10:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "t1",
+        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "score": 0
+      },
+      {
+        "team": "fnatic",
+        "placeholder": { "vi": "Fnatic", "en": "Fnatic", "ko": "Fnatic", "ja": "Fnatic" },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-t1-yfp",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 3,
+    "stage": {
+      "vi": "Group Brimstone - T1 vs YFP Gaming",
+      "en": "Group Brimstone - T1 vs YFP Gaming",
+      "ko": "브림스톤 조 - T1 vs YFP Gaming",
+      "ja": "グループBrimstone - T1 vs YFP Gaming"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T16:20:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "t1",
+        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "score": 2
+      },
+      {
+        "team": null,
+        "placeholder": { "vi": "YFP Gaming", "en": "YFP Gaming", "ko": "YFP Gaming", "ja": "YFP Gaming" },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-zeta-sen",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 4,
+    "stage": {
+      "vi": "Group Sage - ZETA DIVISION vs Sentinels",
+      "en": "Group Sage - ZETA DIVISION vs Sentinels",
+      "ko": "세이지 조 - ZETA DIVISION vs Sentinels",
+      "ja": "グループSage - ZETA DIVISION vs Sentinels"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T13:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "zeta-division",
+        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "score": 2
+      },
+      {
+        "team": "sentinels",
+        "placeholder": { "vi": "Sentinels", "en": "Sentinels", "ko": "Sentinels", "ja": "Sentinels" },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-zeta-srb",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 5,
+    "stage": {
+      "vi": "Group Sage - ZETA DIVISION vs Shopify Rebellion Black",
+      "en": "Group Sage - ZETA DIVISION vs Shopify Rebellion Black",
+      "ko": "세이지 조 - ZETA DIVISION vs Shopify Rebellion Black",
+      "ja": "グループSage - ZETA DIVISION vs Shopify Rebellion Black"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T19:15:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "zeta-division",
+        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "score": 0
+      },
+      {
+        "team": null,
+        "placeholder": { "vi": "Shopify Rebellion Black", "en": "Shopify Rebellion Black", "ko": "Shopify Rebellion Black", "ja": "Shopify Rebellion Black" },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-zeta-loud",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 6,
+    "stage": {
+      "vi": "Group Sage - ZETA DIVISION vs LOUD",
+      "en": "Group Sage - ZETA DIVISION vs LOUD",
+      "ko": "세이지 조 - ZETA DIVISION vs LOUD",
+      "ja": "グループSage - ZETA DIVISION vs LOUD"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T14:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "zeta-division",
+        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "score": 0
+      },
+      {
+        "team": "loud",
+        "placeholder": { "vi": "LOUD", "en": "LOUD", "ko": "LOUD", "ja": "LOUD" },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-zeta-100t",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-stage",
+    "order": 7,
+    "stage": {
+      "vi": "Group Sage - ZETA DIVISION vs 100 Thieves",
+      "en": "Group Sage - ZETA DIVISION vs 100 Thieves",
+      "ko": "세이지 조 - ZETA DIVISION vs 100 Thieves",
+      "ja": "グループSage - ZETA DIVISION vs 100 Thieves"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T17:10:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "zeta-division",
+        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "score": 2
+      },
+      {
+        "team": "100-thieves",
+        "placeholder": { "vi": "100 Thieves", "en": "100 Thieves", "ko": "100 Thieves", "ja": "100 Thieves" },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-zeta-g2",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "playoffs",
+    "round": "quarterfinal",
+    "order": 8,
+    "stage": {
+      "vi": "Tứ kết Bo1 - ZETA DIVISION vs G2 Esports",
+      "en": "Quarterfinal Bo1 - ZETA DIVISION vs G2 Esports",
+      "ko": "8강 Bo1 - ZETA DIVISION vs G2 Esports",
+      "ja": "準々決勝 Bo1 - ZETA DIVISION vs G2 Esports"
+    },
+    "format": "Bo1",
+    "startTime": "2026-12-12T15:00:00-08:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": "zeta-division",
+        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "score": null
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
         "score": null
       }
     ],
@@ -3268,39 +3522,29 @@
     "vodUrl": null
   },
   {
-    "id": "rbhg26-zeta-g1",
+    "id": "rbhg26-sen-sf",
     "tournament": "red-bull-home-ground-2026",
-    "section": "group",
-    "round": "group-stage",
-    "order": 1,
+    "section": "playoffs",
+    "round": "semifinal",
+    "order": 9,
     "stage": {
-      "vi": "Group Stage - ZETA DIVISION (từ 10:00 PT, đối thủ bảng chưa công bố)",
-      "en": "Group Stage - ZETA DIVISION (from 10:00 PT, group opponent TBA)",
-      "ko": "조별리그 - ZETA DIVISION (10:00 PT부터, 조 상대 미정)",
-      "ja": "グループステージ - ZETA DIVISION（10:00 PT開始、グループ対戦相手未定）"
+      "vi": "Bán kết Bo3 - thắng ZETA/G2 vs Sentinels",
+      "en": "Semifinal Bo3 - ZETA/G2 winner vs Sentinels",
+      "ko": "4강 Bo3 - ZETA/G2 승자 vs Sentinels",
+      "ja": "準決勝 Bo3 - ZETA/G2勝者 vs Sentinels"
     },
     "format": "Bo3",
-    "startTime": "2026-12-10T10:00:00-08:00",
+    "startTime": "2026-12-12T19:00:00-08:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": "zeta-division",
-        "placeholder": {
-          "vi": "ZETA DIVISION",
-          "en": "ZETA DIVISION",
-          "ko": "ZETA DIVISION",
-          "ja": "ZETA DIVISION"
-        },
+        "team": null,
+        "placeholder": { "vi": "Thắng ZETA/G2", "en": "ZETA/G2 winner", "ko": "ZETA/G2 승자", "ja": "ZETA/G2勝者" },
         "score": null
       },
       {
-        "team": null,
-        "placeholder": {
-          "vi": "Đối thủ bảng chưa công bố",
-          "en": "Group opponent TBA",
-          "ko": "조 상대 미정",
-          "ja": "グループ対戦相手未定"
-        },
+        "team": "sentinels",
+        "placeholder": { "vi": "Sentinels", "en": "Sentinels", "ko": "Sentinels", "ja": "Sentinels" },
         "score": null
       }
     ],
