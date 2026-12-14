@@ -24,6 +24,14 @@ const m = matches.get(Astro.params.matchId!)!;
 const t = useT(lang, { year: m.data.season });
 const event = tournament.get(refId(m.data.tournament)!)!;
 const names = m.data.teams.map(s => sideName(s, teams, lang)) as [string, string];
+const pairKey = m.data.teams.map(s => refId(s.team) ?? s.placeholder.en).sort().join('|');
+const rematch = [...matches.values()].some(
+  x =>
+    x.id !== m.id &&
+    refId(x.data.tournament) === event.id &&
+    x.data.teams.map(s => refId(s.team) ?? s.placeholder.en).sort().join('|') === pairKey,
+);
+const rematchEventLabel = rematch ? `${event.data.shortName} ${m.data.format}` : event.data.shortName;
 const title = t('match.title', { a: names[0], b: names[1] });
 const p = progression.get(m.id);
 const linked = (target: { match: string } | object | undefined) => (target && 'match' in target ? (target as { match: string }).match : null);
@@ -44,7 +52,7 @@ const metaDescription = t('seo.matchDescription', {
 <BaseLayout
   lang={lang}
   path={`/matches/${m.id}`}
-  title={t('seo.matchTitle', { a: names[0], b: names[1], event: event.data.shortName })}
+  title={t('seo.matchTitle', { a: names[0], b: names[1], event: rematchEventLabel })}
   description={metaDescription}
   ogImage={ogImagePath('match', m.id)}
   ogImageAlt={`${title} - ${event.data.name}`}
