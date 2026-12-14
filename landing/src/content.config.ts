@@ -202,7 +202,7 @@ const brackets = defineCollection({
     note: localized,
     sections: z.array(
       z.object({
-        id: z.enum(['upper', 'middle', 'lower', 'playoffs']),
+        id: z.string().min(1),
         title: localized,
         rounds: z.array(z.object({ id: z.string(), title: localized, matches: z.array(reference('matches')) })),
       }),

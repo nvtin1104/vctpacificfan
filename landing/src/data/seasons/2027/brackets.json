@@ -577,49 +577,93 @@
     },
     "sections": [
       {
-        "id": "playoffs",
+        "id": "korea",
         "title": {
-          "vi": "Playoffs / Finals",
-          "en": "Playoffs / Finals",
-          "ko": "플레이오프 / 결승",
-          "ja": "プレイオフ / 決勝"
+          "vi": "Korea Qualifier",
+          "en": "Korea Qualifier",
+          "ko": "한국 예선",
+          "ja": "韓国予選"
         },
         "rounds": [
           {
-            "id": "korea-finals",
+            "id": "kr-finals-branch",
             "title": {
-              "vi": "Korea Finals",
-              "en": "Korea Finals",
-              "ko": "한국 결승",
-              "ja": "韓国決勝"
+              "vi": "Nhánh chung kết",
+              "en": "Finals bracket",
+              "ko": "결승 브래킷",
+              "ja": "決勝ブラケット"
             },
             "matches": [
               "koq27-kr-ubf",
-              "koq27-kr-lbf",
-              "koq27-kr-gf"
+              "koq27-kr-lbf"
             ]
           },
           {
-            "id": "japan-finals",
+            "id": "kr-gf",
             "title": {
-              "vi": "Japan Finals",
-              "en": "Japan Finals",
-              "ko": "일본 결승",
-              "ja": "日本決勝"
+              "vi": "Chung kết",
+              "en": "Grand Final",
+              "ko": "그랜드 파이널",
+              "ja": "グランドファイナル"
+            },
+            "matches": [
+              "koq27-kr-gf"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "japan",
+        "title": {
+          "vi": "Japan Qualifier",
+          "en": "Japan Qualifier",
+          "ko": "일본 예선",
+          "ja": "日本予選"
+        },
+        "rounds": [
+          {
+            "id": "jp-finals-branch",
+            "title": {
+              "vi": "Nhánh chung kết",
+              "en": "Finals bracket",
+              "ko": "결승 브래킷",
+              "ja": "決勝ブラケット"
             },
             "matches": [
               "koq27-jp-ubf",
-              "koq27-jp-lbf",
-              "koq27-jp-gf"
+              "koq27-jp-lbf"
             ]
           },
           {
+            "id": "jp-gf",
+            "title": {
+              "vi": "Chung kết",
+              "en": "Grand Final",
+              "ko": "그랜드 파이널",
+              "ja": "グランドファイナル"
+            },
+            "matches": [
+              "koq27-jp-gf"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sea",
+        "title": {
+          "vi": "SEA Playoffs",
+          "en": "SEA Playoffs",
+          "ko": "SEA 플레이오프",
+          "ja": "SEAプレイオフ"
+        },
+        "rounds": [
+          {
             "id": "sea-ub-qf",
             "title": {
-              "vi": "SEA - Tứ kết nhánh trên",
-              "en": "SEA - Upper QF",
-              "ko": "SEA - 상위 8강",
-              "ja": "SEA - アッパーQF"
+              "vi": "Tứ kết nhánh trên",
+              "en": "Upper QF",
+              "ko": "상위 8강",
+              "ja": "アッパーQF"
             },
             "matches": [
               "koq27-sea-ubqf1",
@@ -631,10 +675,10 @@
           {
             "id": "sea-ub-sf",
             "title": {
-              "vi": "SEA - Bán kết nhánh trên",
-              "en": "SEA - Upper SF",
-              "ko": "SEA - 상위 준결승",
-              "ja": "SEA - アッパー準決勝"
+              "vi": "Bán kết nhánh trên",
+              "en": "Upper SF",
+              "ko": "상위 준결승",
+              "ja": "アッパー準決勝"
             },
             "matches": [
               "koq27-sea-ubsf1",
@@ -644,10 +688,10 @@
           {
             "id": "sea-lb-r1",
             "title": {
-              "vi": "SEA - Vòng 1 nhánh dưới",
-              "en": "SEA - Lower R1",
-              "ko": "SEA - 하위 1라운드",
-              "ja": "SEA - ロワーR1"
+              "vi": "Vòng 1 nhánh dưới",
+              "en": "Lower R1",
+              "ko": "하위 1라운드",
+              "ja": "ロワーR1"
             },
             "matches": [
               "koq27-sea-lbr1-1",
@@ -657,10 +701,10 @@
           {
             "id": "sea-lb-r2",
             "title": {
-              "vi": "SEA - Vòng 2 nhánh dưới",
-              "en": "SEA - Lower R2",
-              "ko": "SEA - 하위 2라운드",
-              "ja": "SEA - ロワーR2"
+              "vi": "Vòng 2 nhánh dưới",
+              "en": "Lower R2",
+              "ko": "하위 2라운드",
+              "ja": "ロワーR2"
             },
             "matches": [
               "koq27-sea-lbr2-1",
@@ -670,10 +714,10 @@
           {
             "id": "sea-ub-final",
             "title": {
-              "vi": "SEA - Chung kết nhánh trên",
-              "en": "SEA - Upper Final",
-              "ko": "SEA - 상위 결승",
-              "ja": "SEA - アッパー決勝"
+              "vi": "Chung kết nhánh trên",
+              "en": "Upper Final",
+              "ko": "상위 결승",
+              "ja": "アッパー決勝"
             },
             "matches": [
               "koq27-sea-ubf"
@@ -682,10 +726,10 @@
           {
             "id": "sea-lb-sf",
             "title": {
-              "vi": "SEA - Bán kết nhánh dưới",
-              "en": "SEA - Lower SF",
-              "ko": "SEA - 하위 준결승",
-              "ja": "SEA - ロワー準決勝"
+              "vi": "Bán kết nhánh dưới",
+              "en": "Lower SF",
+              "ko": "하위 준결승",
+              "ja": "ロワー準決勝"
             },
             "matches": [
               "koq27-sea-lbsf"
@@ -694,10 +738,10 @@
           {
             "id": "sea-lb-final",
             "title": {
-              "vi": "SEA - Chung kết nhánh dưới",
-              "en": "SEA - Lower Final",
-              "ko": "SEA - 하위 결승",
-              "ja": "SEA - ロワー決勝"
+              "vi": "Chung kết nhánh dưới",
+              "en": "Lower Final",
+              "ko": "하위 결승",
+              "ja": "ロワー決勝"
             },
             "matches": [
               "koq27-sea-lbf"
@@ -706,26 +750,48 @@
           {
             "id": "sea-finals",
             "title": {
-              "vi": "SEA - Chung kết",
-              "en": "SEA - Grand Final",
-              "ko": "SEA - 결승",
-              "ja": "SEA - 決勝"
+              "vi": "Chung kết",
+              "en": "Grand Final",
+              "ko": "그랜드 파이널",
+              "ja": "グランドファイナル"
             },
             "matches": [
               "koq27-sea-gf"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "lcq",
+        "title": {
+          "vi": "Kickoff LCQ",
+          "en": "Kickoff LCQ",
+          "ko": "킥오프 LCQ",
+          "ja": "Kickoff LCQ"
+        },
+        "rounds": [
           {
-            "id": "kickoff-lcq",
+            "id": "lcq-ub-sf",
             "title": {
-              "vi": "Kickoff LCQ",
-              "en": "Kickoff LCQ",
-              "ko": "킥오프 LCQ",
-              "ja": "Kickoff LCQ"
+              "vi": "Bán kết nhánh trên",
+              "en": "Upper SF",
+              "ko": "상위 준결승",
+              "ja": "アッパー準決勝"
             },
             "matches": [
               "koq27-lcq-ubsf1",
-              "koq27-lcq-ubsf2",
+              "koq27-lcq-ubsf2"
+            ]
+          },
+          {
+            "id": "lcq-gf",
+            "title": {
+              "vi": "Chung kết",
+              "en": "Grand Final",
+              "ko": "그랜드 파이널",
+              "ja": "グランドファイナル"
+            },
+            "matches": [
               "koq27-lcq-gf"
             ]
           }

@@ -17,83 +17,147 @@ const sections = bracket.data.sections.map(s => ({ ...s, rounds: s.rounds.map(r 
 const layout = layoutBracket(sections, progression);
 const { nodeW, nodeH, colGap } = DEFAULT_LAYOUT;
 const HEAD = 36;
-const TAIL = 32; // room for the Masters-berth chip under a final
+const TAIL = 40; // room for the berth chip + winner badge under a final
 const targetMatch = (target: Target) => ('match' in target ? target.match : '');
+// Classic Kickoff-style brackets stack Upper/Middle/Lower; regional open quals get tabs.
+const useTabs = sections.length > 1 && !sections.some(s => s.id === 'upper' || s.id === 'middle' || s.id === 'lower');
+const defaultTab = (() => {
+  if (!useTabs) return 0;
+  const unfinished = sections.findIndex(section => {
+    const lastId = section.rounds.at(-1)?.matches.at(-1);
+    if (!lastId) return false;
+    return matches.get(lastId)?.data.status !== 'completed';
+  });
+  return unfinished >= 0 ? unfinished : 0;
+})();
 ---
 
-<div class="space-y-10" data-bracket>
+<div class="space-y-6" data-bracket data-tabs={useTabs ? 'true' : undefined}>
   <p class="text-sm text-muted">{t('bracket.hint')}</p>
+  {
+    useTabs && (
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label={t('tournaments.bracket')}>
+        {sections.map((section, si) => {
+          const lastId = section.rounds.at(-1)?.matches.at(-1);
+          const final = lastId ? matches.get(lastId) : undefined;
+          const champ =
+            final?.data.status === 'completed' && final.data.winner != null
+              ? final.data.teams[final.data.winner].team
+                ? teams.get(final.data.teams[final.data.winner].team!.id)
+                : undefined
+              : undefined;
+          const selected = si === defaultTab;
+          return (
+            <button
+              type="button"
+              role="tab"
+              id={`bracket-tab-${section.id}`}
+              aria-selected={selected ? 'true' : 'false'}
+              aria-controls={`bracket-panel-${section.id}`}
+              data-tab={section.id}
+              class:list={[
+                'inline-flex items-center gap-2 rounded border px-3 py-2 text-sm font-semibold transition-colors',
+                selected ? 'border-crimson bg-surface-2 text-bone' : 'border-line text-muted hover:border-line-strong hover:text-bone',
+              ]}
+            >
+              {champ ? <TeamBadge team={champ} size="sm" fallback="" /> : null}
+              <span>{loc(section.title, lang)}</span>
+            </button>
+          );
+        })}
+      </div>
+    )
+  }
   {
     sections.map((section, si) => {
       const box = layout[si];
+      const selected = !useTabs || si === defaultTab;
       return (
-        <section aria-labelledby={`bracket-${section.id}`}>
-          <h3 id={`bracket-${section.id}`} class="mb-3 text-base font-bold">
-            {loc(section.title, lang)}
-          </h3>
+        <section
+          id={useTabs ? `bracket-panel-${section.id}` : undefined}
+          role={useTabs ? 'tabpanel' : undefined}
+          aria-labelledby={useTabs ? `bracket-tab-${section.id}` : `bracket-${section.id}`}
+          data-panel={section.id}
+          hidden={useTabs && !selected ? true : undefined}
+        >
+          {!useTabs && (
+            <h3 id={`bracket-${section.id}`} class="mb-3 text-base font-bold">
+              {loc(section.title, lang)}
+            </h3>
+          )}
           <div class="bracket-scroll -mx-4 overflow-x-auto px-4 pb-3 md:mx-0 md:px-0" tabindex="0" aria-label={t('bracket.scrollHint')} data-fit>
             <div class="bracket-frame" style={`width:${box.width}px;height:${box.height + HEAD + TAIL}px`} data-w={box.width} data-h={box.height + HEAD + TAIL}>
-            <div class="bracket-canvas relative origin-top-left" style={`width:${box.width}px;height:${box.height + HEAD + TAIL}px`}>
-              {section.rounds.map((round, col) => (
-                <p class="absolute top-0 text-[0.6875rem] font-semibold uppercase text-muted" style={`left:${col * (nodeW + colGap)}px;width:${nodeW}px`}>
-                  {loc(round.title, lang)}
-                </p>
-              ))}
-              <svg class="absolute left-0 overflow-visible" style={`top:${HEAD}px`} width={box.width} height={box.height} aria-hidden="true">
-                {box.edges.map(edge => (
-                  <path d={edge.d} data-from={edge.from} data-to={edge.to} class="bracket-edge" />
+              <div class="bracket-canvas relative origin-top-left" style={`width:${box.width}px;height:${box.height + HEAD + TAIL}px`}>
+                {section.rounds.map((round, col) => (
+                  <p class="absolute top-0 text-[0.6875rem] font-semibold uppercase text-muted" style={`left:${col * (nodeW + colGap)}px;width:${nodeW}px`}>
+                    {loc(round.title, lang)}
+                  </p>
                 ))}
-              </svg>
-              {box.nodes.map(node => {
-                const m = matches.get(node.id)!;
-                const p = progression[node.id];
-                const qualifies = 'qualifies' in p.winner ? p.winner.qualifies : null;
-                const sideTeams = m.data.teams.map(s => refId(s.team));
-                return (
-                  <>
-                    <a
-                      id={`m-${m.id}`}
-                      href={localePath(lang, `/matches/${m.id}`)}
-                      class="bracket-node absolute flex flex-col overflow-hidden rounded bg-surface-2 text-sm"
-                      style={`left:${node.x}px;top:${node.y + HEAD}px;width:${nodeW}px;height:${nodeH}px`}
-                      data-match={m.id}
-                      data-winner-to={targetMatch(p.winner)}
-                      data-loser-to={targetMatch(p.loser)}
-                      data-teams={sideTeams.filter(Boolean).join(' ')}
-                      title={`${t('bracket.winnerTo', { target: targetLabel(p.winner, matches, lang, t) })} · ${t('bracket.loserTo', { target: targetLabel(p.loser, matches, lang, t) })}`}
-                    >
-                      {m.data.teams.map((side, i) => {
-                        const team = side.team ? teams.get(side.team.id) : undefined;
-                        const won = m.data.winner === i;
-                        return (
-                          <span class:list={['flex flex-1 items-center gap-2 px-2.5', i === 0 && 'border-b border-line', won && 'font-bold']} data-team={team?.id}>
-                            <TeamBadge team={team} size="sm" fallback="" />
-                            <span class:list={['min-w-0 flex-1 truncate', team ? 'font-semibold' : 'text-xs text-muted']}>{sideName(side, teams, lang)}</span>
-                            <span class="w-5 text-right tabular-nums" data-score>
-                              {side.score ?? ''}
+                <svg class="absolute left-0 overflow-visible" style={`top:${HEAD}px`} width={box.width} height={box.height} aria-hidden="true">
+                  {box.edges.map(edge => (
+                    <path d={edge.d} data-from={edge.from} data-to={edge.to} class="bracket-edge" />
+                  ))}
+                </svg>
+                {box.nodes.map(node => {
+                  const m = matches.get(node.id)!;
+                  const p = progression[node.id];
+                  const qualifies = 'qualifies' in p.winner ? p.winner.qualifies : null;
+                  const sideTeams = m.data.teams.map(s => refId(s.team));
+                  const champTeam =
+                    qualifies && m.data.status === 'completed' && m.data.winner != null
+                      ? m.data.teams[m.data.winner].team
+                        ? teams.get(m.data.teams[m.data.winner].team!.id)
+                        : undefined
+                      : undefined;
+                  return (
+                    <>
+                      <a
+                        id={`m-${m.id}`}
+                        href={localePath(lang, `/matches/${m.id}`)}
+                        class="bracket-node absolute flex flex-col overflow-hidden rounded bg-surface-2 text-sm"
+                        style={`left:${node.x}px;top:${node.y + HEAD}px;width:${nodeW}px;height:${nodeH}px`}
+                        data-match={m.id}
+                        data-winner-to={targetMatch(p.winner)}
+                        data-loser-to={targetMatch(p.loser)}
+                        data-teams={sideTeams.filter(Boolean).join(' ')}
+                        title={`${t('bracket.winnerTo', { target: targetLabel(p.winner, matches, lang, t) })} · ${t('bracket.loserTo', { target: targetLabel(p.loser, matches, lang, t) })}`}
+                      >
+                        {m.data.teams.map((side, i) => {
+                          const team = side.team ? teams.get(side.team.id) : undefined;
+                          const won = m.data.winner === i;
+                          return (
+                            <span
+                              class:list={['flex flex-1 items-center gap-2 px-2.5', i === 0 && 'border-b border-line', won && 'bg-crimson/10 font-bold text-bone']}
+                              data-team={team?.id}
+                            >
+                              <TeamBadge team={team} size="sm" fallback="" class={won ? 'ring-1 ring-crimson' : ''} />
+                              <span class:list={['min-w-0 flex-1 truncate', team ? 'font-semibold' : 'text-xs text-muted']}>{sideName(side, teams, lang)}</span>
+                              <span class="w-5 text-right tabular-nums" data-score>
+                                {side.score ?? ''}
+                              </span>
                             </span>
-                          </span>
-                        );
-                      })}
-                    </a>
-                    <span class="absolute text-right tabular-nums text-[0.6rem] text-muted" style={`left:${node.x}px;top:${node.y + HEAD - 16}px;width:${nodeW}px`}>
-                      {m.data.format}
-                      {m.data.startTime && (
-                        <>
-                          {' · '}
-                          <LocalTime iso={m.data.startTime} lang={lang} mode="date" />
-                        </>
-                      )}
-                    </span>
-                    {qualifies && (
-                      <span class="chip chip-red absolute" style={`left:${node.x}px;top:${node.y + HEAD + nodeH + 8}px`}>
-                                                {t('bracket.qualifies', { n: qualifies })}
+                          );
+                        })}
+                      </a>
+                      <span class="absolute text-right tabular-nums text-[0.6rem] text-muted" style={`left:${node.x}px;top:${node.y + HEAD - 16}px;width:${nodeW}px`}>
+                        {m.data.format}
+                        {m.data.startTime && (
+                          <>
+                            {' · '}
+                            <LocalTime iso={m.data.startTime} lang={lang} mode="date" />
+                          </>
+                        )}
                       </span>
-                    )}
-                  </>
-                );
-              })}
-            </div>
+                      {qualifies && (
+                        <span class="chip chip-red absolute inline-flex items-center gap-1.5" style={`left:${node.x}px;top:${node.y + HEAD + nodeH + 8}px`}>
+                          {champTeam && <TeamBadge team={champTeam} size="sm" fallback="" />}
+                          {champTeam ? champTeam.data.tag : t('bracket.qualifies', { n: qualifies })}
+                        </span>
+                      )}
+                    </>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </section>
@@ -153,31 +217,60 @@ const targetMatch = (target: Target) => ('match' in target ? target.match : '');
 </style>
 
 <script>
-  // Fit: shrink every section of a bracket by one shared factor so the widest section fits the container.
+  // Fit: shrink every visible section of a bracket by one shared factor so the widest section fits the container.
   // Below MIN_SCALE text would get too small, so the frame stays at that size and scrolls sideways instead.
   const MIN_SCALE = 0.68;
+  const fitRoot = (root: HTMLElement) => {
+    const scrollers = [...root.querySelectorAll<HTMLElement>('[data-fit]')].filter(el => {
+      const panel = el.closest('[data-panel]');
+      return !panel || !panel.hasAttribute('hidden');
+    });
+    if (!scrollers.length) return;
+    const avail = Math.min(
+      ...scrollers.map(el => {
+        const cs = getComputedStyle(el);
+        return el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      }),
+    );
+    const widest = Math.max(...scrollers.map(el => Number(el.querySelector<HTMLElement>('.bracket-frame')!.dataset.w)));
+    const scale = Math.min(1, Math.max(MIN_SCALE, avail / widest));
+    for (const el of scrollers) {
+      const frame = el.querySelector<HTMLElement>('.bracket-frame')!;
+      const canvas = frame.querySelector<HTMLElement>('.bracket-canvas')!;
+      canvas.style.transform = scale < 1 ? `scale(${scale})` : '';
+      frame.style.width = `${Number(frame.dataset.w) * scale}px`;
+      frame.style.height = `${Number(frame.dataset.h) * scale}px`;
+    }
+    root.dataset.scale = scale.toFixed(2);
+  };
+
   for (const root of document.querySelectorAll<HTMLElement>('[data-bracket]')) {
-    const scrollers = [...root.querySelectorAll<HTMLElement>('[data-fit]')];
-    const fit = () => {
-      const avail = Math.min(
-        ...scrollers.map(el => {
-          const cs = getComputedStyle(el);
-          return el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-        }),
-      );
-      const widest = Math.max(...scrollers.map(el => Number(el.querySelector<HTMLElement>('.bracket-frame')!.dataset.w)));
-      const scale = Math.min(1, Math.max(MIN_SCALE, avail / widest));
-      for (const el of scrollers) {
-        const frame = el.querySelector<HTMLElement>('.bracket-frame')!;
-        const canvas = frame.querySelector<HTMLElement>('.bracket-canvas')!;
-        canvas.style.transform = scale < 1 ? `scale(${scale})` : '';
-        frame.style.width = `${Number(frame.dataset.w) * scale}px`;
-        frame.style.height = `${Number(frame.dataset.h) * scale}px`;
+    fitRoot(root);
+    new ResizeObserver(() => fitRoot(root)).observe(root);
+
+    if (root.dataset.tabs === 'true') {
+      const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+      const panels = [...root.querySelectorAll<HTMLElement>('[data-panel]')];
+      const activate = (id: string) => {
+        for (const tab of tabs) {
+          const on = tab.dataset.tab === id;
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.classList.toggle('border-crimson', on);
+          tab.classList.toggle('bg-surface-2', on);
+          tab.classList.toggle('text-bone', on);
+          tab.classList.toggle('border-line', !on);
+          tab.classList.toggle('text-muted', !on);
+        }
+        for (const panel of panels) {
+          if (panel.dataset.panel === id) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        }
+        fitRoot(root);
+      };
+      for (const tab of tabs) {
+        tab.addEventListener('click', () => activate(tab.dataset.tab!));
       }
-      root.dataset.scale = scale.toFixed(2);
-    };
-    fit();
-    new ResizeObserver(fit).observe(root);
+    }
   }
 
   // Hover a match: light the projected route of its winner (red) and where its loser drops (grey).

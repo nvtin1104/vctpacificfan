@@ -183,9 +183,10 @@ const crumbs = [
             const from = slot.from ? tournament.get(slot.from.id) : undefined;
             const href = team ? localePath(lang, `/teams/${team.id}`) : from ? localePath(lang, `/tournaments/${from.id}`) : undefined;
             const handles = team ? slotRosters.get(team.id) ?? [] : [];
+            const winnerIcon = !!(team && /winner|vô địch|우승|優勝|hạng 1/i.test(`${slot.label.en} ${slot.label.vi}`));
             const inner = (
               <>
-                <TeamBadge team={team} fallback="?" />
+                <TeamBadge team={team} size={winnerIcon ? 'lg' : 'md'} fallback="?" class={winnerIcon ? 'ring-2 ring-crimson/70' : ''} />
                 <span class="min-w-0">
                   <span class:list={['block truncate', team && 'font-semibold']}>{team ? team.data.name : loc(slot.label, lang)}</span>
                   <span class="block truncate text-xs text-muted">{team ? loc(slot.label, lang) : from ? t('tournaments.fromEvent', { event: from.data.shortName }) : t('common.tbd')}</span>
@@ -196,11 +197,11 @@ const crumbs = [
             return (
               <li>
                 {href ? (
-                  <a href={href} class:list={['flex h-full items-center gap-3 p-3', team ? 'panel' : 'border border-dashed border-line text-muted']}>
+                  <a href={href} class:list={['flex h-full items-center gap-3 p-3', team ? 'panel' : 'border border-dashed border-line text-muted', winnerIcon && 'border border-crimson/40']}>
                     {inner}
                   </a>
                 ) : (
-                  <div class:list={['flex h-full items-center gap-3 p-3', team ? 'panel' : 'border border-dashed border-line text-muted']}>
+                  <div class:list={['flex h-full items-center gap-3 p-3', team ? 'panel' : 'border border-dashed border-line text-muted', winnerIcon && 'border border-crimson/40']}>
                     {inner}
                   </div>
                 )}
