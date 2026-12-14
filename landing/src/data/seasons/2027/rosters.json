@@ -1767,5 +1767,59 @@
       "url": "https://vct.today/americas"
     },
     "asOf": "2026-11-27"
+  },
+  {
+    "id": "varrel-2027",
+    "team": "varrel",
+    "status": "open_qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "Sheep Esports - Kickoff Open Qualifier winners",
+      "url": "https://www.sheepesports.com/en/articles/every-teams-qualified-for-vct-kickoff-through-the-open-qualifiers/en"
+    },
+    "asOf": "2026-12-14"
+  },
+  {
+    "id": "qt-dig-2027",
+    "team": "qt-dig",
+    "status": "open_qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "Sheep Esports - Kickoff Open Qualifier winners",
+      "url": "https://www.sheepesports.com/en/articles/every-teams-qualified-for-vct-kickoff-through-the-open-qualifiers/en"
+    },
+    "asOf": "2026-12-14"
+  },
+  {
+    "id": "xipto-esports-2027",
+    "team": "xipto-esports",
+    "status": "open_qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "VLR - SEA Qualifier Playoffs",
+      "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+    },
+    "asOf": "2026-12-14"
   }
 ]

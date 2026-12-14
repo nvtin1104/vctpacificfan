@@ -7,7 +7,7 @@ import StatusPill from '../../components/ui/StatusPill.astro';
 import TeamBadge from '../../components/ui/TeamBadge.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { formatDateRange, HTML_LANG, langPaths, loc, localePath, useT, type Lang } from '../../i18n';
-import { countryName, CURRENT_SEASON, featuredEvent, firstOfKind, seasonBanner, sectionPath, teamsOf, upcomingTournaments } from '../../lib/data';
+import { countryName, CURRENT_SEASON, db, featuredEvent, firstOfKind, refId, seasonBanner, sectionPath, teamsOf, upcomingTournaments } from '../../lib/data';
 import { organizationLd, websiteLd } from '../../lib/jsonld';
 
 export const getStaticPaths = langPaths;
@@ -20,7 +20,8 @@ const qualifier = await firstOfKind(year, 'kickoff-qualifier');
 const banner = seasonBanner(year);
 const upcoming = await upcomingTournaments(6, year);
 const partners = (await teamsOf(year)).filter(x => x.roster.data.status === 'partner').map(x => x.team);
-const openSlots = kickoff?.data.slots.filter(s => !s.team) ?? [];
+const { team: teamMap } = await db();
+const kickoffSlots = kickoff?.data.slots ?? [];
 const month = (iso: string) => new Intl.DateTimeFormat(HTML_LANG[lang], { month: 'short', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
 const day = (iso: string) => Number(iso.slice(8, 10));
 const highlights = [
@@ -95,34 +96,40 @@ const homeDesc = t('seo.homeDescription');
         </div>
       </div>
       <div class="border-t border-line bg-carbon/60 p-6 md:p-8 lg:border-l lg:border-t-0">
-        <p class="eyebrow mb-3">{t('tournaments.slots')} · 12</p>
+        <p class="eyebrow mb-3">{t('tournaments.slots')} · {kickoffSlots.length}</p>
         <ul class="grid grid-cols-3 gap-2 sm:grid-cols-4">
           {
-            partners.map(team => (
-              <li>
-                <a href={localePath(lang, `/teams/${team.id}`)} class="panel-item flex flex-col items-center gap-2 px-2 py-3 text-center">
-                  <TeamBadge team={team} />
-                  <span class="w-full truncate text-xs font-semibold">{team.data.name}</span>
-                </a>
-              </li>
-            ))
-          }
-          {
-            openSlots.map(slot => (
-              <li>
-                {qualifier ? (
-                  <a href={localePath(lang, `/tournaments/${qualifier.id}`)} class="flex flex-col items-center gap-2 rounded border border-dashed border-line px-2 py-3 text-center hover:border-line-strong">
-                    <TeamBadge fallback="?" />
-                    <span class="w-full truncate text-xs text-muted">{loc(slot.label, lang)}</span>
-                  </a>
-                ) : (
-                  <div class="flex flex-col items-center gap-2 rounded border border-dashed border-line px-2 py-3 text-center">
-                    <TeamBadge fallback="?" />
-                    <span class="w-full truncate text-xs text-muted">{loc(slot.label, lang)}</span>
-                  </div>
-                )}
-              </li>
-            ))
+            kickoffSlots.map(slot => {
+              const team = slot.team ? teamMap.get(refId(slot.team)!) : undefined;
+              if (team) {
+                return (
+                  <li>
+                    <a href={localePath(lang, `/teams/${team.id}`)} class="panel-item flex flex-col items-center gap-2 px-2 py-3 text-center">
+                      <TeamBadge team={team} />
+                      <span class="w-full truncate text-xs font-semibold">{team.data.name}</span>
+                    </a>
+                  </li>
+                );
+              }
+              const openHref = qualifier ? localePath(lang, `/tournaments/${qualifier.id}`) : undefined;
+              const openInner = (
+                <>
+                  <TeamBadge fallback="?" />
+                  <span class="w-full truncate text-xs text-muted">{loc(slot.label, lang)}</span>
+                </>
+              );
+              return (
+                <li>
+                  {openHref ? (
+                    <a href={openHref} class="flex flex-col items-center gap-2 rounded border border-dashed border-line px-2 py-3 text-center hover:border-line-strong">
+                      {openInner}
+                    </a>
+                  ) : (
+                    <div class="flex flex-col items-center gap-2 rounded border border-dashed border-line px-2 py-3 text-center">{openInner}</div>
+                  )}
+                </li>
+              );
+            })
           }
         </ul>
       </div>

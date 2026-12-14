@@ -16,7 +16,7 @@
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "qt-dig",
         "placeholder": {
           "vi": "QT DIG",
           "en": "QT DIG",
@@ -155,7 +155,7 @@
         "score": null
       },
       {
-        "team": null,
+        "team": "xipto-esports",
         "placeholder": {
           "vi": "Xipto Esports",
           "en": "Xipto Esports",
@@ -231,7 +231,7 @@
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -1435,7 +1435,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -1564,7 +1564,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -1908,7 +1908,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "qt-dig",
         "placeholder": {
           "vi": "QT DIG",
           "en": "QT DIG",
@@ -2041,7 +2041,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "qt-dig",
         "placeholder": {
           "vi": "QT DIG",
           "en": "QT DIG",
@@ -2305,7 +2305,7 @@
         "score": 2
       },
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -2338,7 +2338,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -2381,7 +2381,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "varrel",
         "placeholder": {
           "vi": "VARREL",
           "en": "VARREL",
@@ -2434,7 +2434,7 @@
         "score": 0
       },
       {
-        "team": null,
+        "team": "qt-dig",
         "placeholder": {
           "vi": "QT DIG",
           "en": "QT DIG",
@@ -2510,7 +2510,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "qt-dig",
         "placeholder": {
           "vi": "QT DIG",
           "en": "QT DIG",
@@ -2563,7 +2563,7 @@
         "score": 0
       },
       {
-        "team": null,
+        "team": "xipto-esports",
         "placeholder": {
           "vi": "Xipto Esports",
           "en": "Xipto Esports",
@@ -2692,7 +2692,7 @@
         "score": 2
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -2725,7 +2725,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "xipto-esports",
         "placeholder": {
           "vi": "Xipto Esports",
           "en": "Xipto Esports",
@@ -2864,7 +2864,7 @@
         "score": 1
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -2950,7 +2950,7 @@
         "score": 1
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -2983,7 +2983,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "xipto-esports",
         "placeholder": {
           "vi": "Xipto Esports",
           "en": "Xipto Esports",
@@ -3036,7 +3036,7 @@
         "score": 1
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -3079,7 +3079,7 @@
         "score": 0
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -3112,7 +3112,7 @@
     "status": "completed",
     "teams": [
       {
-        "team": null,
+        "team": "xipto-esports",
         "placeholder": {
           "vi": "Xipto Esports",
           "en": "Xipto Esports",
@@ -3122,7 +3122,7 @@
         "score": 3
       },
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -3155,7 +3155,7 @@
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "sharper-esports",
         "placeholder": {
           "vi": "Sharper Esports",
           "en": "Sharper Esports",
@@ -3285,12 +3285,22 @@
     "teams": [
       {
         "team": "t1",
-        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "placeholder": {
+          "vi": "T1",
+          "en": "T1",
+          "ko": "T1",
+          "ja": "T1"
+        },
         "score": 1
       },
       {
         "team": "g2-esports",
-        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
         "score": 2
       }
     ],
@@ -3318,12 +3328,22 @@
     "teams": [
       {
         "team": "t1",
-        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "placeholder": {
+          "vi": "T1",
+          "en": "T1",
+          "ko": "T1",
+          "ja": "T1"
+        },
         "score": 0
       },
       {
         "team": null,
-        "placeholder": { "vi": "ENVY", "en": "ENVY", "ko": "ENVY", "ja": "ENVY" },
+        "placeholder": {
+          "vi": "ENVY",
+          "en": "ENVY",
+          "ko": "ENVY",
+          "ja": "ENVY"
+        },
         "score": 2
       }
     ],
@@ -3351,12 +3371,22 @@
     "teams": [
       {
         "team": "t1",
-        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "placeholder": {
+          "vi": "T1",
+          "en": "T1",
+          "ko": "T1",
+          "ja": "T1"
+        },
         "score": 0
       },
       {
         "team": "fnatic",
-        "placeholder": { "vi": "Fnatic", "en": "Fnatic", "ko": "Fnatic", "ja": "Fnatic" },
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
         "score": 2
       }
     ],
@@ -3384,12 +3414,22 @@
     "teams": [
       {
         "team": "t1",
-        "placeholder": { "vi": "T1", "en": "T1", "ko": "T1", "ja": "T1" },
+        "placeholder": {
+          "vi": "T1",
+          "en": "T1",
+          "ko": "T1",
+          "ja": "T1"
+        },
         "score": 2
       },
       {
         "team": null,
-        "placeholder": { "vi": "YFP Gaming", "en": "YFP Gaming", "ko": "YFP Gaming", "ja": "YFP Gaming" },
+        "placeholder": {
+          "vi": "YFP Gaming",
+          "en": "YFP Gaming",
+          "ko": "YFP Gaming",
+          "ja": "YFP Gaming"
+        },
         "score": 1
       }
     ],
@@ -3417,12 +3457,22 @@
     "teams": [
       {
         "team": "zeta-division",
-        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "placeholder": {
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
+        },
         "score": 2
       },
       {
         "team": "sentinels",
-        "placeholder": { "vi": "Sentinels", "en": "Sentinels", "ko": "Sentinels", "ja": "Sentinels" },
+        "placeholder": {
+          "vi": "Sentinels",
+          "en": "Sentinels",
+          "ko": "Sentinels",
+          "ja": "Sentinels"
+        },
         "score": 0
       }
     ],
@@ -3450,12 +3500,22 @@
     "teams": [
       {
         "team": "zeta-division",
-        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "placeholder": {
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
+        },
         "score": 0
       },
       {
         "team": null,
-        "placeholder": { "vi": "Shopify Rebellion Black", "en": "Shopify Rebellion Black", "ko": "Shopify Rebellion Black", "ja": "Shopify Rebellion Black" },
+        "placeholder": {
+          "vi": "Shopify Rebellion Black",
+          "en": "Shopify Rebellion Black",
+          "ko": "Shopify Rebellion Black",
+          "ja": "Shopify Rebellion Black"
+        },
         "score": 2
       }
     ],
@@ -3483,12 +3543,22 @@
     "teams": [
       {
         "team": "zeta-division",
-        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "placeholder": {
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
+        },
         "score": 0
       },
       {
         "team": "loud",
-        "placeholder": { "vi": "LOUD", "en": "LOUD", "ko": "LOUD", "ja": "LOUD" },
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
         "score": 2
       }
     ],
@@ -3516,12 +3586,22 @@
     "teams": [
       {
         "team": "zeta-division",
-        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "placeholder": {
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
+        },
         "score": 2
       },
       {
         "team": "100-thieves",
-        "placeholder": { "vi": "100 Thieves", "en": "100 Thieves", "ko": "100 Thieves", "ja": "100 Thieves" },
+        "placeholder": {
+          "vi": "100 Thieves",
+          "en": "100 Thieves",
+          "ko": "100 Thieves",
+          "ja": "100 Thieves"
+        },
         "score": 1
       }
     ],
@@ -3549,12 +3629,22 @@
     "teams": [
       {
         "team": "zeta-division",
-        "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
+        "placeholder": {
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
+        },
         "score": 0
       },
       {
         "team": "g2-esports",
-        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
         "score": 1
       }
     ],
@@ -3582,12 +3672,22 @@
     "teams": [
       {
         "team": "g2-esports",
-        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
         "score": 2
       },
       {
         "team": "sentinels",
-        "placeholder": { "vi": "Sentinels", "en": "Sentinels", "ko": "Sentinels", "ja": "Sentinels" },
+        "placeholder": {
+          "vi": "Sentinels",
+          "en": "Sentinels",
+          "ko": "Sentinels",
+          "ja": "Sentinels"
+        },
         "score": 1
       }
     ],
@@ -3615,12 +3715,22 @@
     "teams": [
       {
         "team": "fnatic",
-        "placeholder": { "vi": "Fnatic", "en": "Fnatic", "ko": "Fnatic", "ja": "Fnatic" },
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
         "score": null
       },
       {
         "team": "g2-esports",
-        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
         "score": null
       }
     ],

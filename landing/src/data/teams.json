@@ -264,5 +264,79 @@
       "website": "https://www.100thieves.com"
     },
     "logo": "/images/teams/100-thieves.png"
+  },
+  {
+    "id": "varrel",
+    "name": "VARREL",
+    "tag": "VR",
+    "region": "KR",
+    "country": "JP",
+    "colors": {
+      "primary": "#111111",
+      "secondary": "#F5F5F5"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/VARREL",
+      "x": "https://twitter.com/_VARREL",
+      "youtube": "https://www.youtube.com/@_VARREL",
+      "website": "https://varrel.jp/"
+    },
+    "orgRegion": "PAC",
+    "logo": "/images/teams/varrel.png"
+  },
+  {
+    "id": "qt-dig",
+    "name": "QT DIG∞",
+    "tag": "QTD",
+    "region": "JP",
+    "country": "JP",
+    "colors": {
+      "primary": "#6B2D8B",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/QT_DIG",
+      "x": "https://twitter.com/QT_DIG",
+      "youtube": "https://www.youtube.com/@QT_DIG",
+      "website": "https://qtdig.com/"
+    },
+    "orgRegion": "PAC",
+    "logo": "/images/teams/qt-dig.png"
+  },
+  {
+    "id": "xipto-esports",
+    "name": "Xipto Esports",
+    "tag": "XIP",
+    "region": "SG",
+    "country": "SG",
+    "colors": {
+      "primary": "#00B4A6",
+      "secondary": "#0B0B0B"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/Xipto_Esports",
+      "x": "https://twitter.com/XiptoEsports"
+    },
+    "orgRegion": "PAC",
+    "logo": "/images/teams/xipto-esports.png"
+  },
+  {
+    "id": "sharper-esports",
+    "name": "Sharper Esports",
+    "tag": "SHP",
+    "region": "TH",
+    "country": "TH",
+    "colors": {
+      "primary": "#E85D04",
+      "secondary": "#111111"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/Sharper_Esports",
+      "x": "https://twitter.com/SharperEsport",
+      "youtube": "https://www.youtube.com/@SharperChannel",
+      "website": "https://www.sharperesport.com/"
+    },
+    "orgRegion": "PAC",
+    "logo": "/images/teams/sharper-esports.png"
   }
 ]

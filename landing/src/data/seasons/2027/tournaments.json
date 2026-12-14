@@ -333,33 +333,33 @@
         }
       },
       {
-        "team": null,
+        "team": "varrel",
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "VARREL (Vòng loại Kickoff Hàn Quốc)",
-          "en": "VARREL (Kickoff Korea Qualifier)",
-          "ko": "VARREL (킥오프 한국 예선)",
-          "ja": "VARREL（Kickoff 韓国予選）"
+          "vi": "Vòng loại Kickoff Hàn Quốc",
+          "en": "Kickoff Korea Qualifier",
+          "ko": "킥오프 한국 예선",
+          "ja": "Kickoff 韓国予選"
         }
       },
       {
-        "team": null,
+        "team": "qt-dig",
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "QT DIG (Vòng loại Kickoff Nhật Bản)",
-          "en": "QT DIG (Kickoff Japan Qualifier)",
-          "ko": "QT DIG (킥오프 일본 예선)",
-          "ja": "QT DIG（Kickoff 日本予選）"
+          "vi": "Vòng loại Kickoff Nhật Bản",
+          "en": "Kickoff Japan Qualifier",
+          "ko": "킥오프 일본 예선",
+          "ja": "Kickoff 日本予選"
         }
       },
       {
-        "team": null,
+        "team": "xipto-esports",
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Xipto Esports (Vòng loại Kickoff SEA)",
-          "en": "Xipto Esports (Kickoff SEA Qualifier)",
-          "ko": "Xipto Esports (킥오프 SEA 예선)",
-          "ja": "Xipto Esports（Kickoff SEA予選）"
+          "vi": "Vòng loại Kickoff SEA",
+          "en": "Kickoff SEA Qualifier",
+          "ko": "킥오프 SEA 예선",
+          "ja": "Kickoff SEA予選"
         }
       },
       {
@@ -821,33 +821,33 @@
     "prizePool": null,
     "slots": [
       {
-        "team": null,
+        "team": "varrel",
         "from": null,
         "label": {
-          "vi": "VARREL (Hạng 1 Korea Qualifier)",
-          "en": "VARREL (Korea Qualifier winner)",
-          "ko": "VARREL (한국 예선 우승)",
-          "ja": "VARREL（韓国予選優勝）"
+          "vi": "Hạng 1 Korea Qualifier",
+          "en": "Korea Qualifier winner",
+          "ko": "한국 예선 우승",
+          "ja": "韓国予選優勝"
         }
       },
       {
-        "team": null,
+        "team": "qt-dig",
         "from": null,
         "label": {
-          "vi": "QT DIG (Hạng 1 Japan Qualifier)",
-          "en": "QT DIG (Japan Qualifier winner)",
-          "ko": "QT DIG (일본 예선 우승)",
-          "ja": "QT DIG（日本予選優勝）"
+          "vi": "Hạng 1 Japan Qualifier",
+          "en": "Japan Qualifier winner",
+          "ko": "일본 예선 우승",
+          "ja": "日本予選優勝"
         }
       },
       {
-        "team": null,
+        "team": "xipto-esports",
         "from": null,
         "label": {
-          "vi": "Xipto Esports (Hạng 1 SEA Playoffs)",
-          "en": "Xipto Esports (SEA Playoffs winner)",
-          "ko": "Xipto Esports (SEA 플레이오프 우승)",
-          "ja": "Xipto Esports（SEAプレイオフ優勝）"
+          "vi": "Hạng 1 SEA Playoffs",
+          "en": "SEA Playoffs winner",
+          "ko": "SEA 플레이오프 우승",
+          "ja": "SEAプレイオフ優勝"
         }
       },
       {

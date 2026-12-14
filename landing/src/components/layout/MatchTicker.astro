@@ -1,8 +1,17 @@
 ---
 import { Check } from '@lucide/astro';
-import { HTML_LANG, localePath, stripLang, useT, type Lang } from '../../i18n';
-import { db, matchesOf, nextTimedMatches, refId, seasonOfPath, tournamentsOf } from '../../lib/data';
+import { HTML_LANG, loc, localePath, stripLang, useT, type Lang } from '../../i18n';
+import { db, matchesOf, nextTimedMatches, refId, seasonOfPath, tournamentsOf, type Team } from '../../lib/data';
 import LocalTime from '../ui/LocalTime.astro';
+
+/** Compact ticker label: team tag when known, else a short placeholder (not always TBD). */
+function tickerTag(side: { team: { id: string } | null | undefined; placeholder: { vi: string; en: string; ko: string; ja: string } }, teams: Map<string, Team>, lang: Lang) {
+  const id = refId(side.team);
+  if (id) return teams.get(id)?.data.tag ?? 'TBD';
+  const en = side.placeholder.en;
+  if (/^(Winner|Loser|UB Final|MB Final|Kickoff LCQ GF)/i.test(en) || en === 'Kickoff LCQ winner') return 'TBD';
+  return en.replace(/\s*\([^)]*\)\s*$/, '').split(/\s+/)[0] || loc(side.placeholder, lang);
+}
 
 interface Props {
   lang: Lang;
@@ -112,12 +121,11 @@ const timed = stripMode ? await nextTimedMatches(8) : [];
           <ul class="wrap flex gap-2 overflow-x-auto py-2 [scrollbar-width:none]" aria-label={t('ticker.label')}>
             {timed.map(m => {
               const [a, b] = m.data.teams;
-              const tag = (side: typeof a) => teams.get(refId(side.team) ?? '')?.data.tag ?? 'TBD';
               return (
                 <li class="shrink-0">
                   <a href={localePath(lang, `/matches/${m.id}`)} class="panel-item flex items-center gap-3 px-3 py-1.5 text-xs">
                     {m.data.status === 'live' ? <span class="live-dot" aria-label={t('ticker.live')} /> : m.data.startTime && <LocalTime iso={m.data.startTime} lang={lang} mode="time" class="text-muted" />}
-                    <span class="font-bold">{tag(a)}</span>
+                    <span class="font-bold">{tickerTag(a, teams, lang)}</span>
                     {m.data.status === 'upcoming' ? (
                       <span class="text-slate-muted">/</span>
                     ) : (
@@ -125,7 +133,7 @@ const timed = stripMode ? await nextTimedMatches(8) : [];
                         {a.score ?? 0}-{b.score ?? 0}
                       </span>
                     )}
-                    <span class="font-bold">{tag(b)}</span>
+                    <span class="font-bold">{tickerTag(b, teams, lang)}</span>
                   </a>
                 </li>
               );
