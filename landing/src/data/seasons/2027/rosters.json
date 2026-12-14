@@ -1821,5 +1821,59 @@
       "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
     },
     "asOf": "2026-12-14"
+  },
+  {
+    "id": "envy-2027",
+    "team": "envy",
+    "status": "invited",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "VLR - Red Bull Home Ground 2026",
+      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+    },
+    "asOf": "2026-12-14"
+  },
+  {
+    "id": "yfp-2027",
+    "team": "yfp",
+    "status": "invited",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "VLR - Red Bull Home Ground 2026",
+      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+    },
+    "asOf": "2026-12-14"
+  },
+  {
+    "id": "shopify-rebellion-black-2027",
+    "team": "shopify-rebellion-black",
+    "status": "invited",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [],
+    "staff": [],
+    "history": [],
+    "source": {
+      "label": "VLR - Red Bull Home Ground 2026",
+      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+    },
+    "asOf": "2026-12-14"
   }
 ]

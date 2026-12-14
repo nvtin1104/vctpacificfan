@@ -3271,8 +3271,8 @@
     "id": "rbhg26-t1-g2",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 0,
+    "round": "group-brimstone",
+    "order": 40,
     "stage": {
       "vi": "Group Brimstone - T1 vs G2 Esports",
       "en": "Group Brimstone - T1 vs G2 Esports",
@@ -3314,8 +3314,8 @@
     "id": "rbhg26-t1-envy",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 1,
+    "round": "group-brimstone",
+    "order": 41,
     "stage": {
       "vi": "Group Brimstone - T1 vs ENVY",
       "en": "Group Brimstone - T1 vs ENVY",
@@ -3337,7 +3337,7 @@
         "score": 0
       },
       {
-        "team": null,
+        "team": "envy",
         "placeholder": {
           "vi": "ENVY",
           "en": "ENVY",
@@ -3357,8 +3357,8 @@
     "id": "rbhg26-t1-fnc",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 2,
+    "round": "group-brimstone",
+    "order": 42,
     "stage": {
       "vi": "Group Brimstone - T1 vs Fnatic",
       "en": "Group Brimstone - T1 vs Fnatic",
@@ -3400,8 +3400,8 @@
     "id": "rbhg26-t1-yfp",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 3,
+    "round": "group-brimstone",
+    "order": 43,
     "stage": {
       "vi": "Group Brimstone - T1 vs YFP Gaming",
       "en": "Group Brimstone - T1 vs YFP Gaming",
@@ -3423,12 +3423,12 @@
         "score": 2
       },
       {
-        "team": null,
+        "team": "yfp",
         "placeholder": {
-          "vi": "YFP Gaming",
-          "en": "YFP Gaming",
-          "ko": "YFP Gaming",
-          "ja": "YFP Gaming"
+          "vi": "YFP",
+          "en": "YFP",
+          "ko": "YFP",
+          "ja": "YFP"
         },
         "score": 1
       }
@@ -3443,8 +3443,8 @@
     "id": "rbhg26-zeta-sen",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 4,
+    "round": "group-sage",
+    "order": 44,
     "stage": {
       "vi": "Group Sage - ZETA DIVISION vs Sentinels",
       "en": "Group Sage - ZETA DIVISION vs Sentinels",
@@ -3486,8 +3486,8 @@
     "id": "rbhg26-zeta-srb",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 5,
+    "round": "group-sage",
+    "order": 45,
     "stage": {
       "vi": "Group Sage - ZETA DIVISION vs Shopify Rebellion Black",
       "en": "Group Sage - ZETA DIVISION vs Shopify Rebellion Black",
@@ -3509,7 +3509,7 @@
         "score": 0
       },
       {
-        "team": null,
+        "team": "shopify-rebellion-black",
         "placeholder": {
           "vi": "Shopify Rebellion Black",
           "en": "Shopify Rebellion Black",
@@ -3529,8 +3529,8 @@
     "id": "rbhg26-zeta-loud",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 6,
+    "round": "group-sage",
+    "order": 46,
     "stage": {
       "vi": "Group Sage - ZETA DIVISION vs LOUD",
       "en": "Group Sage - ZETA DIVISION vs LOUD",
@@ -3572,8 +3572,8 @@
     "id": "rbhg26-zeta-100t",
     "tournament": "red-bull-home-ground-2026",
     "section": "group",
-    "round": "group-stage",
-    "order": 7,
+    "round": "group-sage",
+    "order": 47,
     "stage": {
       "vi": "Group Sage - ZETA DIVISION vs 100 Thieves",
       "en": "Group Sage - ZETA DIVISION vs 100 Thieves",
@@ -3616,7 +3616,7 @@
     "tournament": "red-bull-home-ground-2026",
     "section": "playoffs",
     "round": "quarterfinal",
-    "order": 8,
+    "order": 51,
     "stage": {
       "vi": "Tứ kết Bo1 - ZETA DIVISION vs G2 Esports",
       "en": "Quarterfinal Bo1 - ZETA DIVISION vs G2 Esports",
@@ -3651,15 +3651,26 @@
     "winner": 1,
     "skirmish": null,
     "veto": null,
-    "maps": null,
-    "vodUrl": null
+    "maps": [
+      {
+        "map": "Haven",
+        "score": [
+          4,
+          13
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": []
+      }
+    ],
+    "vodUrl": "https://www.vlr.gg/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf"
   },
   {
     "id": "rbhg26-sen-sf",
     "tournament": "red-bull-home-ground-2026",
     "section": "playoffs",
     "round": "semifinal",
-    "order": 9,
+    "order": 53,
     "stage": {
       "vi": "Bán kết Bo3 - G2 Esports vs Sentinels",
       "en": "Semifinal Bo3 - G2 Esports vs Sentinels",
@@ -3693,16 +3704,90 @@
     ],
     "winner": 0,
     "skirmish": null,
-    "veto": null,
-    "maps": null,
-    "vodUrl": null
+    "veto": [
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Bind",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Lotus",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Bind",
+        "score": [
+          10,
+          13
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": []
+      },
+      {
+        "map": "Summit",
+        "score": [
+          13,
+          7
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": []
+      },
+      {
+        "map": "Lotus",
+        "score": [
+          13,
+          3
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": []
+      }
+    ],
+    "vodUrl": "https://www.vlr.gg/799375/g2-esports-vs-sentinels-red-bull-home-ground-2026-sf"
   },
   {
     "id": "rbhg26-gf",
     "tournament": "red-bull-home-ground-2026",
     "section": "playoffs",
     "round": "grand-final",
-    "order": 10,
+    "order": 54,
     "stage": {
       "vi": "Chung kết Bo5 - Fnatic vs G2 Esports",
       "en": "Grand Final Bo5 - Fnatic vs G2 Esports",
@@ -3711,7 +3796,7 @@
     },
     "format": "Bo5",
     "startTime": "2026-12-13T17:00:00-08:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": "fnatic",
@@ -3721,7 +3806,7 @@
           "ko": "Fnatic",
           "ja": "Fnatic"
         },
-        "score": null
+        "score": 3
       },
       {
         "team": "g2-esports",
@@ -3731,10 +3816,761 @@
           "ko": "G2 Esports",
           "ja": "G2 Esports"
         },
-        "score": null
+        "score": 0
       }
     ],
-    "winner": null,
+    "winner": 0,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Lotus",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Bind",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Sunset",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Abyss",
+        "score": [
+          13,
+          11
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": []
+      },
+      {
+        "map": "Lotus",
+        "score": [
+          13,
+          7
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": []
+      },
+      {
+        "map": "Bind",
+        "score": [
+          14,
+          12
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": []
+      }
+    ],
+    "vodUrl": "https://www.vlr.gg/799379/fnatic-vs-g2-esports-red-bull-home-ground-2026-gf"
+  },
+  {
+    "id": "rbhg26-loud-envy",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "playoffs",
+    "round": "quarterfinal",
+    "order": 50,
+    "stage": {
+      "vi": "Tứ kết Bo1 - LOUD vs ENVY",
+      "en": "Quarterfinal Bo1 - LOUD vs ENVY",
+      "ko": "8강 Bo1 - LOUD vs ENVY",
+      "ja": "準々決勝 Bo1 - LOUD vs ENVY"
+    },
+    "format": "Bo1",
+    "startTime": "2026-12-12T14:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "loud",
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
+        "score": 1
+      },
+      {
+        "team": "envy",
+        "placeholder": {
+          "vi": "ENVY",
+          "en": "ENVY",
+          "ko": "ENVY",
+          "ja": "ENVY"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": [
+      {
+        "map": "Summit",
+        "score": [
+          13,
+          9
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": []
+      }
+    ],
+    "vodUrl": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+  },
+  {
+    "id": "rbhg26-fnc-loud",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "playoffs",
+    "round": "semifinal",
+    "order": 52,
+    "stage": {
+      "vi": "Bán kết Bo3 - Fnatic vs LOUD",
+      "en": "Semifinal Bo3 - Fnatic vs LOUD",
+      "ko": "4강 Bo3 - Fnatic vs LOUD",
+      "ja": "準決勝 Bo3 - Fnatic vs LOUD"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-12T17:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "fnatic",
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
+        "score": 2
+      },
+      {
+        "team": "loud",
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Bind",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Lotus",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Haven",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Sunset",
+        "score": [
+          13,
+          8
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": []
+      },
+      {
+        "map": "Abyss",
+        "score": [
+          14,
+          12
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": []
+      }
+    ],
+    "vodUrl": "https://www.vlr.gg/799377/fnatic-vs-loud-red-bull-home-ground-2026-sf"
+  },
+  {
+    "id": "rbhg26-loud-sen",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 20,
+    "stage": {
+      "vi": "Group Sage - LOUD vs Sentinels",
+      "en": "Group Sage - LOUD vs Sentinels",
+      "ko": "세이지 조 - LOUD vs Sentinels",
+      "ja": "グループSage - LOUD vs Sentinels"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "loud",
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
+        "score": 0
+      },
+      {
+        "team": "sentinels",
+        "placeholder": {
+          "vi": "Sentinels",
+          "en": "Sentinels",
+          "ko": "Sentinels",
+          "ja": "Sentinels"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-srb-100t",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 21,
+    "stage": {
+      "vi": "Group Sage - Shopify Rebellion Black vs 100 Thieves",
+      "en": "Group Sage - Shopify Rebellion Black vs 100 Thieves",
+      "ko": "세이지 조 - Shopify Rebellion Black vs 100 Thieves",
+      "ja": "グループSage - Shopify Rebellion Black vs 100 Thieves"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "shopify-rebellion-black",
+        "placeholder": {
+          "vi": "Shopify Rebellion Black",
+          "en": "Shopify Rebellion Black",
+          "ko": "Shopify Rebellion Black",
+          "ja": "Shopify Rebellion Black"
+        },
+        "score": 1
+      },
+      {
+        "team": "100-thieves",
+        "placeholder": {
+          "vi": "100 Thieves",
+          "en": "100 Thieves",
+          "ko": "100 Thieves",
+          "ja": "100 Thieves"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-loud-100t",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 22,
+    "stage": {
+      "vi": "Group Sage - LOUD vs 100 Thieves",
+      "en": "Group Sage - LOUD vs 100 Thieves",
+      "ko": "세이지 조 - LOUD vs 100 Thieves",
+      "ja": "グループSage - LOUD vs 100 Thieves"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T16:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "loud",
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
+        "score": 2
+      },
+      {
+        "team": "100-thieves",
+        "placeholder": {
+          "vi": "100 Thieves",
+          "en": "100 Thieves",
+          "ko": "100 Thieves",
+          "ja": "100 Thieves"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-srb-loud",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 23,
+    "stage": {
+      "vi": "Group Sage - Shopify Rebellion Black vs LOUD",
+      "en": "Group Sage - Shopify Rebellion Black vs LOUD",
+      "ko": "세이지 조 - Shopify Rebellion Black vs LOUD",
+      "ja": "グループSage - Shopify Rebellion Black vs LOUD"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "shopify-rebellion-black",
+        "placeholder": {
+          "vi": "Shopify Rebellion Black",
+          "en": "Shopify Rebellion Black",
+          "ko": "Shopify Rebellion Black",
+          "ja": "Shopify Rebellion Black"
+        },
+        "score": 1
+      },
+      {
+        "team": "loud",
+        "placeholder": {
+          "vi": "LOUD",
+          "en": "LOUD",
+          "ko": "LOUD",
+          "ja": "LOUD"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-100t-sen",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 24,
+    "stage": {
+      "vi": "Group Sage - 100 Thieves vs Sentinels",
+      "en": "Group Sage - 100 Thieves vs Sentinels",
+      "ko": "세이지 조 - 100 Thieves vs Sentinels",
+      "ja": "グループSage - 100 Thieves vs Sentinels"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T11:50:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "100-thieves",
+        "placeholder": {
+          "vi": "100 Thieves",
+          "en": "100 Thieves",
+          "ko": "100 Thieves",
+          "ja": "100 Thieves"
+        },
+        "score": 0
+      },
+      {
+        "team": "sentinels",
+        "placeholder": {
+          "vi": "Sentinels",
+          "en": "Sentinels",
+          "ko": "Sentinels",
+          "ja": "Sentinels"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-srb-sen",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-sage",
+    "order": 25,
+    "stage": {
+      "vi": "Group Sage - Shopify Rebellion Black vs Sentinels",
+      "en": "Group Sage - Shopify Rebellion Black vs Sentinels",
+      "ko": "세이지 조 - Shopify Rebellion Black vs Sentinels",
+      "ja": "グループSage - Shopify Rebellion Black vs Sentinels"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T14:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "shopify-rebellion-black",
+        "placeholder": {
+          "vi": "Shopify Rebellion Black",
+          "en": "Shopify Rebellion Black",
+          "ko": "Shopify Rebellion Black",
+          "ja": "Shopify Rebellion Black"
+        },
+        "score": 0
+      },
+      {
+        "team": "sentinels",
+        "placeholder": {
+          "vi": "Sentinels",
+          "en": "Sentinels",
+          "ko": "Sentinels",
+          "ja": "Sentinels"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-yfp-g2",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 30,
+    "stage": {
+      "vi": "Group Brimstone - YFP vs G2 Esports",
+      "en": "Group Brimstone - YFP vs G2 Esports",
+      "ko": "브림스톤 조 - YFP vs G2 Esports",
+      "ja": "グループBrimstone - YFP vs G2 Esports"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "yfp",
+        "placeholder": {
+          "vi": "YFP",
+          "en": "YFP",
+          "ko": "YFP",
+          "ja": "YFP"
+        },
+        "score": 0
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-envy-fnc",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 31,
+    "stage": {
+      "vi": "Group Brimstone - ENVY vs Fnatic",
+      "en": "Group Brimstone - ENVY vs Fnatic",
+      "ko": "브림스톤 조 - ENVY vs Fnatic",
+      "ja": "グループBrimstone - ENVY vs Fnatic"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T13:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "envy",
+        "placeholder": {
+          "vi": "ENVY",
+          "en": "ENVY",
+          "ko": "ENVY",
+          "ja": "ENVY"
+        },
+        "score": 1
+      },
+      {
+        "team": "fnatic",
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-yfp-fnc",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 32,
+    "stage": {
+      "vi": "Group Brimstone - YFP vs Fnatic",
+      "en": "Group Brimstone - YFP vs Fnatic",
+      "ko": "브림스톤 조 - YFP vs Fnatic",
+      "ja": "グループBrimstone - YFP vs Fnatic"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-10T16:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "yfp",
+        "placeholder": {
+          "vi": "YFP",
+          "en": "YFP",
+          "ko": "YFP",
+          "ja": "YFP"
+        },
+        "score": 2
+      },
+      {
+        "team": "fnatic",
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-envy-yfp",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 33,
+    "stage": {
+      "vi": "Group Brimstone - ENVY vs YFP",
+      "en": "Group Brimstone - ENVY vs YFP",
+      "ko": "브림스톤 조 - ENVY vs YFP",
+      "ja": "グループBrimstone - ENVY vs YFP"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "envy",
+        "placeholder": {
+          "vi": "ENVY",
+          "en": "ENVY",
+          "ko": "ENVY",
+          "ja": "ENVY"
+        },
+        "score": 2
+      },
+      {
+        "team": "yfp",
+        "placeholder": {
+          "vi": "YFP",
+          "en": "YFP",
+          "ko": "YFP",
+          "ja": "YFP"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-fnc-g2",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 34,
+    "stage": {
+      "vi": "Group Brimstone - Fnatic vs G2 Esports",
+      "en": "Group Brimstone - Fnatic vs G2 Esports",
+      "ko": "브림스톤 조 - Fnatic vs G2 Esports",
+      "ja": "グループBrimstone - Fnatic vs G2 Esports"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T10:00:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "fnatic",
+        "placeholder": {
+          "vi": "Fnatic",
+          "en": "Fnatic",
+          "ko": "Fnatic",
+          "ja": "Fnatic"
+        },
+        "score": 2
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-envy-g2",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "group",
+    "round": "group-brimstone",
+    "order": 35,
+    "stage": {
+      "vi": "Group Brimstone - ENVY vs G2 Esports",
+      "en": "Group Brimstone - ENVY vs G2 Esports",
+      "ko": "브림스톤 조 - ENVY vs G2 Esports",
+      "ja": "グループBrimstone - ENVY vs G2 Esports"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-11T14:50:00-08:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "envy",
+        "placeholder": {
+          "vi": "ENVY",
+          "en": "ENVY",
+          "ko": "ENVY",
+          "ja": "ENVY"
+        },
+        "score": 0
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": {
+          "vi": "G2 Esports",
+          "en": "G2 Esports",
+          "ko": "G2 Esports",
+          "ja": "G2 Esports"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,

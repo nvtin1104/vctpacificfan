@@ -338,5 +338,58 @@
     },
     "orgRegion": "PAC",
     "logo": "/images/teams/sharper-esports.png"
+  },
+  {
+    "id": "envy",
+    "name": "ENVY",
+    "tag": "NV",
+    "region": "NA",
+    "country": "US",
+    "orgRegion": "AMER",
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/ENVY",
+      "x": "https://twitter.com/Envy",
+      "youtube": "https://www.youtube.com/@TeamEnvy",
+      "website": "https://envy.gg/"
+    },
+    "logo": "/images/teams/envy.png"
+  },
+  {
+    "id": "yfp",
+    "name": "YFP",
+    "tag": "YFP",
+    "region": "NA",
+    "country": "US",
+    "orgRegion": "AMER",
+    "colors": {
+      "primary": "#1A1A1A",
+      "secondary": "#F5C518"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/YFP"
+    },
+    "logo": "/images/teams/yfp.png"
+  },
+  {
+    "id": "shopify-rebellion-black",
+    "name": "Shopify Rebellion Black",
+    "tag": "SRB",
+    "region": "NA",
+    "country": "US",
+    "orgRegion": "AMER",
+    "colors": {
+      "primary": "#95BF47",
+      "secondary": "#000000"
+    },
+    "socials": {
+      "liquipedia": "https://liquipedia.net/valorant/Shopify_Rebellion_Black",
+      "x": "https://twitter.com/SR_VAL",
+      "website": "https://shopifyrebellion.gg/"
+    },
+    "logo": "/images/teams/shopify-rebellion-black.png"
   }
 ]

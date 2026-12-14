@@ -224,17 +224,28 @@ export async function nextTimedMatches(limit = 6) {
   return [...live, ...upcoming].slice(0, limit);
 }
 
-export async function upcomingTournaments(limit = 4, year = CURRENT_SEASON) {
+/** Calendar day (UTC) used at build time to drop finished events from "upcoming" lists. */
+export const todayIso = (now = new Date()) => now.toISOString().slice(0, 10);
+
+/** Still relevant for home / strip lists: not marked completed and endDate has not passed. */
+export function isTournamentUpcoming(t: Tournament, asOf = todayIso()) {
+  if (!t.data.startDate) return false;
+  if (t.data.status === 'completed') return false;
+  if (t.data.endDate && t.data.endDate < asOf) return false;
+  return true;
+}
+
+export async function upcomingTournaments(limit = 4, year = CURRENT_SEASON, asOf = todayIso()) {
   return (await tournamentsOf(year))
-    .filter(t => t.data.status !== 'completed' && t.data.startDate)
+    .filter(t => isTournamentUpcoming(t, asOf))
     .sort((a, b) => a.data.startDate!.localeCompare(b.data.startDate!))
     .slice(0, limit);
 }
 
 /** The season's headline event: the Pacific circuit event that is running or comes next (else the last one). */
-export async function featuredEvent(year = CURRENT_SEASON) {
+export async function featuredEvent(year = CURRENT_SEASON, asOf = todayIso()) {
   const pacific = (await tournamentsOf(year))
     .filter(t => t.data.tier === 2 && t.data.kind !== 'offseason' && t.data.startDate)
     .sort((a, b) => a.data.startDate!.localeCompare(b.data.startDate!));
-  return pacific.find(t => t.data.status !== 'completed') ?? pacific.at(-1);
+  return pacific.find(t => isTournamentUpcoming(t, asOf)) ?? pacific.at(-1);
 }

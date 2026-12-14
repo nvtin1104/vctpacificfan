@@ -952,42 +952,23 @@
     "id": "red-bull-home-ground-2026",
     "tournament": "red-bull-home-ground-2026",
     "type": "single-elimination",
-    "confirmed": false,
+    "confirmed": true,
     "note": {
-      "vi": "Group Stage 10-11/12 (PT). T1 bảng Brimstone 1-3, hết giải. ZETA bảng Sage 2-2, thua G2 0-1 ở tứ kết Bo1 (Haven 13-4) ngày 12/12. G2 thắng Sentinels 2-1 ở bán kết. Chung kết Bo5 Fnatic vs G2 lúc 17:00 PT 13/12.",
-      "en": "Group stage Dec 10-11 (PT). T1 went 1-3 in Group Brimstone and are eliminated. ZETA went 2-2 in Group Sage and lost 0-1 to G2 in the Bo1 quarterfinal (Haven 13-4) on Dec 12. G2 beat Sentinels 2-1 in the semifinal. Grand final Bo5 is Fnatic vs G2 at 17:00 PT on Dec 13.",
-      "ko": "조별리그 12/10-11 (PT). T1은 브림스톤 조 1-3으로 탈락. ZETA는 세이지 조 2-2로 12/12 Bo1 8강에서 G2에 0-1 (Haven 13-4). G2는 4강에서 Sentinels를 2-1로 꺾음. 결승 Bo5는 Fnatic vs G2, 12/13 17:00 PT.",
-      "ja": "グループステージ12/10-11（PT）。T1はグループBrimstone 1-3で敗退。ZETAはグループSage 2-2で、12/12のBo1準々決勝でG2に0-1（Haven 13-4）。G2は準決勝でSentinelsに2-1。決勝Bo5はFnatic対G2、12/13 17:00 PT。"
+      "vi": "Fnatic vô địch 3-0 G2. Group Sage: SEN & LOUD 3-1. Group Brimstone: FNC 4-1, G2 3-2. Playoffs: LOUD 13-9 ENVY, G2 13-4 ZETA, FNC 2-0 LOUD, G2 2-1 SEN.",
+      "en": "Fnatic won 3-0 over G2. Group Sage: SEN & LOUD 3-1. Group Brimstone: FNC 4-1, G2 3-2. Playoffs: LOUD 13-9 ENVY, G2 13-4 ZETA, FNC 2-0 LOUD, G2 2-1 SEN.",
+      "ko": "Fnatic이 G2를 3-0으로 우승. 세이지 조: SEN·LOUD 3-1. 브림스톤 조: FNC 4-1, G2 3-2. 플레이오프: LOUD 13-9 ENVY, G2 13-4 ZETA, FNC 2-0 LOUD, G2 2-1 SEN.",
+      "ja": "FnaticがG2に3-0で優勝。グループSage：SEN・LOUD 3-1。グループBrimstone：FNC 4-1、G2 3-2。プレーオフ：LOUD 13-9 ENVY、G2 13-4 ZETA、FNC 2-0 LOUD、G2 2-1 SEN。"
     },
     "sections": [
       {
         "id": "playoffs",
         "title": {
-          "vi": "T1 và ZETA DIVISION",
-          "en": "T1 and ZETA DIVISION",
-          "ko": "T1과 ZETA DIVISION",
-          "ja": "T1とZETA DIVISION"
+          "vi": "Playoffs",
+          "en": "Playoffs",
+          "ko": "플레이오프",
+          "ja": "プレーオフ"
         },
         "rounds": [
-          {
-            "id": "group-stage",
-            "title": {
-              "vi": "Group Stage",
-              "en": "Group Stage",
-              "ko": "조별리그",
-              "ja": "グループステージ"
-            },
-            "matches": [
-              "rbhg26-t1-g2",
-              "rbhg26-t1-envy",
-              "rbhg26-t1-fnc",
-              "rbhg26-t1-yfp",
-              "rbhg26-zeta-sen",
-              "rbhg26-zeta-srb",
-              "rbhg26-zeta-loud",
-              "rbhg26-zeta-100t"
-            ]
-          },
           {
             "id": "quarterfinal",
             "title": {
@@ -997,6 +978,7 @@
               "ja": "準々決勝"
             },
             "matches": [
+              "rbhg26-loud-envy",
               "rbhg26-zeta-g2"
             ]
           },
@@ -1009,6 +991,7 @@
               "ja": "準決勝"
             },
             "matches": [
+              "rbhg26-fnc-loud",
               "rbhg26-sen-sf"
             ]
           },
@@ -1028,17 +1011,50 @@
       }
     ],
     "progression": {
-      "rbhg26-t1-g2": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-t1-envy": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-t1-fnc": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-t1-yfp": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-zeta-sen": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-zeta-srb": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-zeta-loud": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-zeta-100t": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
-      "rbhg26-zeta-g2": { "winner": { "match": "rbhg26-sen-sf", "slot": 0 }, "loser": { "eliminated": true } },
-      "rbhg26-sen-sf": { "winner": { "match": "rbhg26-gf", "slot": 1 }, "loser": { "eliminated": true } },
-      "rbhg26-gf": { "winner": { "eliminated": true }, "loser": { "eliminated": true } }
+      "rbhg26-loud-envy": {
+        "winner": {
+          "match": "rbhg26-fnc-loud",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "rbhg26-zeta-g2": {
+        "winner": {
+          "match": "rbhg26-sen-sf",
+          "slot": 0
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "rbhg26-fnc-loud": {
+        "winner": {
+          "match": "rbhg26-gf",
+          "slot": 0
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "rbhg26-sen-sf": {
+        "winner": {
+          "match": "rbhg26-gf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "rbhg26-gf": {
+        "winner": {
+          "eliminated": true
+        },
+        "loser": {
+          "eliminated": true
+        }
+      }
     }
   }
 ]

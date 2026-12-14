@@ -1522,13 +1522,13 @@
     "startDate": "2026-12-10",
     "endDate": "2026-12-13",
     "datesConfirmed": true,
-    "status": "ongoing",
+    "status": "completed",
     "format": {
       "summary": {
-        "vi": "OFF//SEASON tại Los Angeles, 10-13/12. Group Stage đã xong: T1 bảng Brimstone 1-3, hết giải. ZETA DIVISION bảng Sage 2-2, thua G2 0-1 ở tứ kết Bo1 (Haven 13-4) ngày 12/12. G2 thắng Sentinels 2-1 ở bán kết. Chung kết Bo5 Fnatic vs G2 lúc 17:00 PT 13/12, chưa có tỷ số chung cuộc.",
-        "en": "OFF//SEASON in Los Angeles, Dec 10-13. Group stage is complete: T1 went 1-3 in Group Brimstone and are eliminated. ZETA DIVISION went 2-2 in Group Sage and lost 0-1 to G2 in the Bo1 quarterfinal (Haven 13-4) on Dec 12. G2 beat Sentinels 2-1 in the semifinal. Grand final Bo5 is Fnatic vs G2 at 17:00 PT on Dec 13, series result not final.",
-        "ko": "로스앤젤레스 OFF//SEASON, 12/10-13. 조별리그 종료: T1은 브림스톤 조 1-3으로 탈락. ZETA DIVISION은 세이지 조 2-2로 12/12 Bo1 8강에서 G2에 0-1 (Haven 13-4). G2는 4강에서 Sentinels를 2-1로 꺾음. 결승 Bo5는 Fnatic vs G2, 12/13 17:00 PT, 시리즈 결과는 미확정.",
-        "ja": "ロサンゼルスのOFF//SEASON、12/10-13。グループステージ終了：T1はグループBrimstone 1-3で敗退。ZETA DIVISIONはグループSage 2-2で、12/12のBo1準々決勝でG2に0-1（Haven 13-4）。G2は準決勝でSentinelsに2-1。決勝Bo5はFnatic対G2、12/13 17:00 PT、シリーズ結果は未確定。"
+        "vi": "OFF//SEASON tại Los Angeles, 10-13/12. Fnatic vô địch sau chiến thắng 3-0 trước G2 Esports ở chung kết Bo5 (Abyss 13-11, Lotus 13-7, Bind 14-12). T1 bị loại ở bảng Brimstone (1-3). ZETA DIVISION thua G2 0-1 ở tứ kết Bo1.",
+        "en": "OFF//SEASON in Los Angeles, Dec 10-13. Fnatic won the title with a 3-0 grand final sweep over G2 Esports (Abyss 13-11, Lotus 13-7, Bind 14-12). T1 were eliminated in Group Brimstone (1-3). ZETA DIVISION lost 0-1 to G2 in the Bo1 quarterfinal.",
+        "ko": "로스앤젤레스 OFF//SEASON, 12/10-13. Fnatic이 결승 Bo5에서 G2 Esports를 3-0으로 꺾고 우승(Abyss 13-11, Lotus 13-7, Bind 14-12). T1은 브림스톤 조 1-3으로 탈락. ZETA DIVISION은 Bo1 8강에서 G2에 0-1.",
+        "ja": "ロサンゼルスのOFF//SEASON、12/10-13。Fnaticが決勝Bo5でG2 Esportsに3-0（Abyss 13-11、Lotus 13-7、Bind 14-12）で優勝。T1はグループBrimstone 1-3で敗退。ZETA DIVISIONはBo1準々決勝でG2に0-1。"
       },
       "teams": 10,
       "confirmed": true
@@ -1576,7 +1576,7 @@
         }
       },
       {
-        "team": null,
+        "team": "envy",
         "from": null,
         "label": {
           "vi": "ENVY (khách mời Americas)",
@@ -1616,7 +1616,7 @@
         }
       },
       {
-        "team": null,
+        "team": "shopify-rebellion-black",
         "from": null,
         "label": {
           "vi": "Shopify Rebellion Black (NA Qualifier hạng 1)",
@@ -1626,7 +1626,7 @@
         }
       },
       {
-        "team": null,
+        "team": "yfp",
         "from": null,
         "label": {
           "vi": "YFP Gaming (NA Qualifier hạng 2)",
@@ -1669,17 +1669,26 @@
     "kind": "offseason",
     "tier": 3,
     "region": "PAC",
-    "location": null,
+    "location": {
+      "city": {
+        "vi": "Thành phố Hồ Chí Minh",
+        "en": "Ho Chi Minh City",
+        "ko": "호치민",
+        "ja": "ホーチミン"
+      },
+      "country": "VN",
+      "venue": null
+    },
     "startDate": "2026-11-01",
-    "endDate": "2026-12-20",
+    "endDate": "2027-01-10",
     "datesConfirmed": false,
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Chuỗi giải OFF//SEASON khu vực Châu Á - Thái Bình Dương với vòng loại tại Việt Nam, Nhật Bản, Hàn Quốc, Philippines, Singapore và Indonesia.",
-        "en": "Asia-Pacific OFF//SEASON regional circuit with qualifiers across Vietnam, Japan, Korea, the Philippines, Singapore, and Indonesia.",
-        "ko": "베트남, 일본, 한국, 필리핀, 싱가포르, 인도네시아 등 아시아 태평양 지역 예선이 진행되는 OFF//SEASON 서킷.",
-        "ja": "ベトナム、日本、韓国、フィリピン、シンガポール、インドネシアなどで予選が行われるAPAC地域のOFF//SEASONサーキット。"
+        "vi": "Vòng loại quốc gia (11-12/2026) đã xong ở nhiều khu vực; Grand Finals APAC dự kiến đầu tháng 1/2027 tại TP.HCM (VALORANT + LoL).",
+        "en": "National qualifiers (Nov-Dec 2026) are done in several regions; APAC Grand Finals are expected in early January 2027 in Ho Chi Minh City (VALORANT + LoL).",
+        "ko": "여러 지역 국가 예선(2026년 11~12월) 종료. APAC 그랜드 파이널은 2027년 1월 초 호치민 예정(VALORANT + LoL).",
+        "ja": "各国予選（2026年11〜12月）は複数地域で終了。APACグランドファイナルは2027年1月上旬にホーチミン予定（VALORANT + LoL）。"
       },
       "teams": null,
       "confirmed": false
@@ -1688,10 +1697,10 @@
     "slots": [],
     "qualifiesTo": [],
     "description": {
-      "vi": "Sân chơi OFF//SEASON dành cho các đội Tier 2, Challengers và bán chuyên khu vực APAC trong tháng 11–12/2026.",
-      "en": "APAC OFF//SEASON circuit keeping Tier 2, Challengers, and sub-regional rosters active through November–December 2026.",
-      "ko": "2026년 11~12월 APAC 티어 2 및 챌린저스 팀들이 참가하는 OFF//SEASON 지역 대회.",
-      "ja": "2026年11〜12月に開催されるAPAC地域のTier 2・Challengers向けOFF//SEASON大会。"
+      "vi": "OFF//SEASON APAC: vòng loại quốc gia tháng 11–12/2026, chung kết khu vực đầu tháng 1/2027 tại Việt Nam.",
+      "en": "APAC OFF//SEASON: national qualifiers in Nov–Dec 2026, regional grand finals in early January 2027 in Vietnam.",
+      "ko": "APAC OFF//SEASON: 2026년 11~12월 국가 예선, 2027년 1월 초 베트남 지역 결승.",
+      "ja": "APAC OFF//SEASON：2026年11〜12月の国内予選、2027年1月上旬にベトナムで地域決勝。"
     },
     "sources": [
       {
