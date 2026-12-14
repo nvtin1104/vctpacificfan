@@ -3,12 +3,12 @@
     "id": "vct-pacific-2027-kickoff",
     "tournament": "vct-pacific-2027-kickoff",
     "type": "triple-elimination",
-    "confirmed": false,
+    "confirmed": true,
     "note": {
-      "vi": "Nhánh đấu dựng theo thể thức Triple-Elimination của Kickoff 2025–2026 (4 hạt giống được bye vào vòng 2 nhánh trên, 8 đội còn lại bốc thăm). Cặp đấu, hạt giống và lịch chờ Riot công bố.",
-      "en": "Bracket modelled on the 2025–2026 Kickoff triple-elimination format (4 seeds get byes into Upper Round 2, the other 8 are drawn). Pairings, seeds and schedule are TBA.",
-      "ko": "2025–2026 킥오프 트리플 엘리미네이션 방식을 기반으로 한 대진입니다(시드 4팀은 상위 2라운드 부전승, 나머지 8팀 추첨). 대진·시드·일정은 발표 예정.",
-      "ja": "2025–2026キックオフのトリプルエリミネーション形式を基にしたブラケットです（シード4チームはアッパー2回戦へシード、残り8チームは抽選）。組み合わせ・シード・日程は発表待ち。"
+      "vi": "Bốc thăm 13/12/2026 tại Los Angeles. T1, VARREL, Paper Rex và FULL SENSE được bye vào vòng 2 nhánh trên. Các trận bắt đầu 17:00 ICT. Chung kết tổng 31/01 là trận giữa thắng chung kết nhánh trên và thắng chung kết nhánh giữa.",
+      "en": "Draw held 13 Dec 2026 in Los Angeles. T1, VARREL, Paper Rex and FULL SENSE receive byes into Upper Round 2. Matches start at 17:00 ICT. The 31 Jan grand final is Upper Final winner vs Middle Final winner.",
+      "ko": "2026-12-13 로스앤젤레스에서 추첨. T1, VARREL, Paper Rex, FULL SENSE는 상위 2라운드 부전승. 경기는 17:00 ICT 시작. 1월 31일 그랜드 파이널은 상위 결승 승자 대 중위 결승 승자.",
+      "ja": "2026年12月13日にロサンゼルスで抽選。T1、VARREL、Paper Rex、FULL SENSEはアッパー2回戦へシード。試合開始は17:00 ICT。1月31日のグランドファイナルはアッパー決勝の勝者対ミドル決勝の勝者。"
     },
     "sections": [
       {
@@ -238,6 +238,29 @@
             ]
           }
         ]
+      },
+      {
+        "id": "playoffs",
+        "title": {
+          "vi": "Chung kết tổng",
+          "en": "Grand Final",
+          "ko": "그랜드 파이널",
+          "ja": "グランドファイナル"
+        },
+        "rounds": [
+          {
+            "id": "grand-final",
+            "title": {
+              "vi": "Chung kết tổng",
+              "en": "Grand Final",
+              "ko": "그랜드 파이널",
+              "ja": "グランドファイナル"
+            },
+            "matches": [
+              "ko27-gf"
+            ]
+          }
+        ]
       }
     ],
     "progression": {
@@ -343,7 +366,8 @@
       },
       "ko27-u4-1": {
         "winner": {
-          "qualifies": 1
+          "match": "ko27-gf",
+          "slot": 0
         },
         "loser": {
           "match": "ko27-m5-1",
@@ -442,7 +466,8 @@
       },
       "ko27-m5-1": {
         "winner": {
-          "qualifies": 2
+          "match": "ko27-gf",
+          "slot": 1
         },
         "loser": {
           "match": "ko27-l6-1",
@@ -528,6 +553,14 @@
         "loser": {
           "eliminated": true
         }
+      },
+      "ko27-gf": {
+        "winner": {
+          "qualifies": 1
+        },
+        "loser": {
+          "qualifies": 2
+        }
       }
     }
   },
@@ -537,10 +570,10 @@
     "type": "double-elimination",
     "confirmed": false,
     "note": {
-      "vi": "09/12: Korea xong - VARREL vô địch (3-1 NS). Japan Finals 11-12/12: UBF 13:00 MURASH vs QT DIG, LBF 17:00 thua UBF vs SCARZ, GF 14:00. SEA: Xipto 2-1 Oasis vào chung kết nhánh trên; Fancy United vs Jade Lions 09/12 13:00. LCQ: RX, Kryon, MeatZn.",
-      "en": "9 Dec: Korea done - VARREL champions (3-1 NS). Japan Finals 11-12 Dec: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF loser vs SCARZ, GF 14:00. SEA: Xipto beat Oasis 2-1 into the upper final; Fancy United vs Jade Lions 9 Dec 13:00. LCQ: RX, Kryon, MeatZn.",
-      "ko": "12/9: 한국 종료 - VARREL 우승(3-1 NS). 일본 결승 12/11-12: UBF 13:00 MURASH vs QT DIG, LBF 17:00 UBF 패자 vs SCARZ, GF 14:00. SEA: Xipto가 Oasis를 2-1로 꺾고 상위 결승행; Fancy United vs Jade Lions 12/9 13:00. LCQ: RX, Kryon, MeatZn.",
-      "ja": "12/9：韓国終了 - VARREL優勝（3-1 NS）。日本決勝12/11-12：UBF 13:00 MURASH vs QT DIG、LBF 17:00 UBF敗者 vs SCARZ、GF 14:00。SEA：XiptoがOasisに2-1でアッパー決勝へ；Fancy United vs Jade Lions 12/9 13:00。LCQ：RX、Kryon、MeatZn。"
+      "vi": "14/12: Korea xong - VARREL vô địch 3-1 NS RedForce. Japan xong - QT DIG vô địch 3-0 MURASH GAMING. SEA xong - Xipto vô địch 3-0 Sharper Esports. Kickoff LCQ Jakarta 17-20/12: Sharper, Revenant XSpark, Kryon, MeatZn.",
+      "en": "14 Dec: Korea done - VARREL champions 3-1 over NS RedForce. Japan done - QT DIG champions 3-0 over MURASH GAMING. SEA done - Xipto champions 3-0 over Sharper Esports. Kickoff LCQ Jakarta 17-20 Dec: Sharper, Revenant XSpark, Kryon, MeatZn.",
+      "ko": "12/14: 한국 종료 - VARREL이 NS RedForce를 3-1로 우승. 일본 종료 - QT DIG가 MURASH GAMING을 3-0으로 우승. SEA 종료 - Xipto가 Sharper Esports를 3-0으로 우승. Kickoff LCQ 자카르타 12/17-20: Sharper, Revenant XSpark, Kryon, MeatZn.",
+      "ja": "12/14：韓国終了 - VARRELがNS RedForceに3-1で優勝。日本終了 - QT DIGがMURASH GAMINGに3-0で優勝。SEA終了 - XiptoがSharper Esportsに3-0で優勝。Kickoff LCQジャカルタ12/17-20：Sharper、Revenant XSpark、Kryon、MeatZn。"
     },
     "sections": [
       {
@@ -921,10 +954,10 @@
     "type": "single-elimination",
     "confirmed": false,
     "note": {
-      "vi": "Group Stage 10-11/12 (PT). T1 bảng Brimstone 1-3, hết giải. ZETA bảng Sage 2-2, tứ kết Bo1 gặp G2 lúc 15:00 PT 12/12.",
-      "en": "Group stage Dec 10-11 (PT). T1 went 1-3 in Group Brimstone and are eliminated. ZETA went 2-2 in Group Sage and play G2 in a Bo1 quarterfinal at 15:00 PT on Dec 12.",
-      "ko": "조별리그 12/10-11 (PT). T1은 브림스톤 조 1-3으로 탈락. ZETA는 세이지 조 2-2로 12/12 15:00 PT G2와 Bo1 8강.",
-      "ja": "グループステージ12/10-11（PT）。T1はグループBrimstone 1-3で敗退。ZETAはグループSage 2-2で、12/12 15:00 PTにG2とBo1準々決勝。"
+      "vi": "Group Stage 10-11/12 (PT). T1 bảng Brimstone 1-3, hết giải. ZETA bảng Sage 2-2, thua G2 0-1 ở tứ kết Bo1 (Haven 13-4) ngày 12/12. G2 thắng Sentinels 2-1 ở bán kết. Chung kết Bo5 Fnatic vs G2 lúc 17:00 PT 13/12.",
+      "en": "Group stage Dec 10-11 (PT). T1 went 1-3 in Group Brimstone and are eliminated. ZETA went 2-2 in Group Sage and lost 0-1 to G2 in the Bo1 quarterfinal (Haven 13-4) on Dec 12. G2 beat Sentinels 2-1 in the semifinal. Grand final Bo5 is Fnatic vs G2 at 17:00 PT on Dec 13.",
+      "ko": "조별리그 12/10-11 (PT). T1은 브림스톤 조 1-3으로 탈락. ZETA는 세이지 조 2-2로 12/12 Bo1 8강에서 G2에 0-1 (Haven 13-4). G2는 4강에서 Sentinels를 2-1로 꺾음. 결승 Bo5는 Fnatic vs G2, 12/13 17:00 PT.",
+      "ja": "グループステージ12/10-11（PT）。T1はグループBrimstone 1-3で敗退。ZETAはグループSage 2-2で、12/12のBo1準々決勝でG2に0-1（Haven 13-4）。G2は準決勝でSentinelsに2-1。決勝Bo5はFnatic対G2、12/13 17:00 PT。"
     },
     "sections": [
       {
@@ -978,6 +1011,18 @@
             "matches": [
               "rbhg26-sen-sf"
             ]
+          },
+          {
+            "id": "grand-final",
+            "title": {
+              "vi": "Chung kết",
+              "en": "Grand Final",
+              "ko": "결승",
+              "ja": "決勝"
+            },
+            "matches": [
+              "rbhg26-gf"
+            ]
           }
         ]
       }
@@ -992,7 +1037,8 @@
       "rbhg26-zeta-loud": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
       "rbhg26-zeta-100t": { "winner": { "eliminated": true }, "loser": { "eliminated": true } },
       "rbhg26-zeta-g2": { "winner": { "match": "rbhg26-sen-sf", "slot": 0 }, "loser": { "eliminated": true } },
-      "rbhg26-sen-sf": { "winner": { "eliminated": true }, "loser": { "eliminated": true } }
+      "rbhg26-sen-sf": { "winner": { "match": "rbhg26-gf", "slot": 1 }, "loser": { "eliminated": true } },
+      "rbhg26-gf": { "winner": { "eliminated": true }, "loser": { "eliminated": true } }
     }
   }
 ]

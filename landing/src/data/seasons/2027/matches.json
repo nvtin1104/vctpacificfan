@@ -12,26 +12,26 @@
       "ja": "アッパーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-11T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Bốc thăm #1",
-          "en": "Draw slot #1",
-          "ko": "추첨 #1",
-          "ja": "抽選枠 #1"
+          "vi": "QT DIG",
+          "en": "QT DIG",
+          "ko": "QT DIG",
+          "ja": "QT DIG"
         },
         "score": null
       },
       {
-        "team": null,
+        "team": "gen-g",
         "placeholder": {
-          "vi": "Bốc thăm #2",
-          "en": "Draw slot #2",
-          "ko": "추첨 #2",
-          "ja": "抽選枠 #2"
+          "vi": "Gen.G",
+          "en": "Gen.G",
+          "ko": "Gen.G",
+          "ja": "Gen.G"
         },
         "score": null
       }
@@ -55,26 +55,26 @@
       "ja": "アッパーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-11T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "zeta-division",
         "placeholder": {
-          "vi": "Bốc thăm #3",
-          "en": "Draw slot #3",
-          "ko": "추첨 #3",
-          "ja": "抽選枠 #3"
+          "vi": "ZETA DIVISION",
+          "en": "ZETA DIVISION",
+          "ko": "ZETA DIVISION",
+          "ja": "ZETA DIVISION"
         },
         "score": null
       },
       {
-        "team": null,
+        "team": "crazy-raccoon",
         "placeholder": {
-          "vi": "Bốc thăm #4",
-          "en": "Draw slot #4",
-          "ko": "추첨 #4",
-          "ja": "抽選枠 #4"
+          "vi": "Crazy Raccoon",
+          "en": "Crazy Raccoon",
+          "ko": "Crazy Raccoon",
+          "ja": "Crazy Raccoon"
         },
         "score": null
       }
@@ -98,26 +98,26 @@
       "ja": "アッパーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-12T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "rex-regum-qeon",
         "placeholder": {
-          "vi": "Bốc thăm #5",
-          "en": "Draw slot #5",
-          "ko": "추첨 #5",
-          "ja": "抽選枠 #5"
+          "vi": "Rex Regum Qeon",
+          "en": "Rex Regum Qeon",
+          "ko": "Rex Regum Qeon",
+          "ja": "Rex Regum Qeon"
         },
         "score": null
       },
       {
-        "team": null,
+        "team": "gam-esports",
         "placeholder": {
-          "vi": "Bốc thăm #6",
-          "en": "Draw slot #6",
-          "ko": "추첨 #6",
-          "ja": "抽選枠 #6"
+          "vi": "GAM Esports",
+          "en": "GAM Esports",
+          "ko": "GAM Esports",
+          "ja": "GAM Esports"
         },
         "score": null
       }
@@ -141,26 +141,26 @@
       "ja": "アッパーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-12T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Bốc thăm #7",
-          "en": "Draw slot #7",
-          "ko": "추첨 #7",
-          "ja": "抽選枠 #7"
+          "vi": "Thắng Kickoff LCQ",
+          "en": "Kickoff LCQ winner",
+          "ko": "킥오프 LCQ 승자",
+          "ja": "Kickoff LCQ勝者"
         },
         "score": null
       },
       {
         "team": null,
         "placeholder": {
-          "vi": "Bốc thăm #8",
-          "en": "Draw slot #8",
-          "ko": "추첨 #8",
-          "ja": "抽選枠 #8"
+          "vi": "Xipto Esports",
+          "en": "Xipto Esports",
+          "ko": "Xipto Esports",
+          "ja": "Xipto Esports"
         },
         "score": null
       }
@@ -184,16 +184,16 @@
       "ja": "アッパーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-13T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "t1",
         "placeholder": {
-          "vi": "Hạt giống 1",
-          "en": "Seed 1",
-          "ko": "1번 시드",
-          "ja": "シード1"
+          "vi": "T1",
+          "en": "T1",
+          "ko": "T1",
+          "ja": "T1"
         },
         "score": null
       },
@@ -227,16 +227,16 @@
       "ja": "アッパーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-13T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
         "team": null,
         "placeholder": {
-          "vi": "Hạt giống 2",
-          "en": "Seed 2",
-          "ko": "2번 시드",
-          "ja": "シード2"
+          "vi": "VARREL",
+          "en": "VARREL",
+          "ko": "VARREL",
+          "ja": "VARREL"
         },
         "score": null
       },
@@ -270,16 +270,16 @@
       "ja": "アッパーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-14T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "paper-rex",
         "placeholder": {
-          "vi": "Hạt giống 3",
-          "en": "Seed 3",
-          "ko": "3번 시드",
-          "ja": "シード3"
+          "vi": "Paper Rex",
+          "en": "Paper Rex",
+          "ko": "Paper Rex",
+          "ja": "Paper Rex"
         },
         "score": null
       },
@@ -313,16 +313,16 @@
       "ja": "アッパーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-14T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
-        "team": null,
+        "team": "full-sense",
         "placeholder": {
-          "vi": "Hạt giống 4",
-          "en": "Seed 4",
-          "ko": "4번 시드",
-          "ja": "シード4"
+          "vi": "FULL SENSE",
+          "en": "FULL SENSE",
+          "ko": "FULL SENSE",
+          "ja": "FULL SENSE"
         },
         "score": null
       },
@@ -356,7 +356,7 @@
       "ja": "アッパーブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-17T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -399,7 +399,7 @@
       "ja": "アッパーブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-17T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -442,7 +442,7 @@
       "ja": "アッパーブラケット決勝"
     },
     "format": "Bo5",
-    "startTime": null,
+    "startTime": "2027-01-28T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -485,7 +485,7 @@
       "ja": "ミドルブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-16T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -528,7 +528,7 @@
       "ja": "ミドルブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-16T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -571,7 +571,7 @@
       "ja": "ミドルブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-15T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -614,7 +614,7 @@
       "ja": "ミドルブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-15T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -657,7 +657,7 @@
       "ja": "ミドルブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-19T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -700,7 +700,7 @@
       "ja": "ミドルブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-19T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -743,7 +743,7 @@
       "ja": "ミドルブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-21T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -786,7 +786,7 @@
       "ja": "ミドルブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-21T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -829,7 +829,7 @@
       "ja": "ミドルブラケット ラウンド4"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-28T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -872,7 +872,7 @@
       "ja": "ミドルブラケット決勝"
     },
     "format": "Bo5",
-    "startTime": null,
+    "startTime": "2027-01-29T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -915,7 +915,7 @@
       "ja": "ロワーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-20T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -958,7 +958,7 @@
       "ja": "ロワーブラケット ラウンド1"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-20T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1001,7 +1001,7 @@
       "ja": "ロワーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-23T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1044,7 +1044,7 @@
       "ja": "ロワーブラケット ラウンド2"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-23T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1087,7 +1087,7 @@
       "ja": "ロワーブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-24T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1130,7 +1130,7 @@
       "ja": "ロワーブラケット ラウンド3"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-24T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1173,7 +1173,7 @@
       "ja": "ロワーブラケット ラウンド4"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-27T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1216,7 +1216,7 @@
       "ja": "ロワーブラケット ラウンド5"
     },
     "format": "Bo3",
-    "startTime": null,
+    "startTime": "2027-01-29T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1259,7 +1259,7 @@
       "ja": "ロワーブラケット決勝"
     },
     "format": "Bo5",
-    "startTime": null,
+    "startTime": "2027-01-30T17:00:00+07:00",
     "status": "upcoming",
     "teams": [
       {
@@ -1279,6 +1279,49 @@
           "en": "Loser MB Final",
           "ko": "MB Final 패자",
           "ja": "MB Final 敗者"
+        },
+        "score": null
+      }
+    ],
+    "winner": null,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "ko27-gf",
+    "tournament": "vct-pacific-2027-kickoff",
+    "section": "playoffs",
+    "round": "grand-final",
+    "order": 30,
+    "stage": {
+      "vi": "Chung kết tổng",
+      "en": "Grand Final",
+      "ko": "그랜드 파이널",
+      "ja": "グランドファイナル"
+    },
+    "format": "Bo5",
+    "startTime": "2027-01-31T17:00:00+07:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng CK trên",
+          "en": "UB Final winner",
+          "ko": "상위 결승 승자",
+          "ja": "UB決勝の勝者"
+        },
+        "score": null
+      },
+      {
+        "team": null,
+        "placeholder": {
+          "vi": "Thắng CK giữa",
+          "en": "MB Final winner",
+          "ko": "중위 결승 승자",
+          "ja": "MB決勝の勝者"
         },
         "score": null
       }
@@ -3066,7 +3109,7 @@
     },
     "format": "Bo5",
     "startTime": "2026-12-13T15:00:00+07:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": null,
@@ -3076,7 +3119,7 @@
           "ko": "Xipto Esports",
           "ja": "Xipto Esports"
         },
-        "score": null
+        "score": 3
       },
       {
         "team": null,
@@ -3086,10 +3129,10 @@
           "ko": "Sharper Esports",
           "ja": "Sharper Esports"
         },
-        "score": null
+        "score": 0
       }
     ],
-    "winner": null,
+    "winner": 0,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -3114,10 +3157,10 @@
       {
         "team": null,
         "placeholder": {
-          "vi": "Á quân SEA",
-          "en": "SEA runner-up",
-          "ko": "SEA 준우승",
-          "ja": "SEA準優勝"
+          "vi": "Sharper Esports",
+          "en": "Sharper Esports",
+          "ko": "Sharper Esports",
+          "ja": "Sharper Esports"
         },
         "score": null
       },
@@ -3502,20 +3545,20 @@
     },
     "format": "Bo1",
     "startTime": "2026-12-12T15:00:00-08:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
         "team": "zeta-division",
         "placeholder": { "vi": "ZETA DIVISION", "en": "ZETA DIVISION", "ko": "ZETA DIVISION", "ja": "ZETA DIVISION" },
-        "score": null
+        "score": 0
       },
       {
         "team": "g2-esports",
         "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
-        "score": null
+        "score": 1
       }
     ],
-    "winner": null,
+    "winner": 1,
     "skirmish": null,
     "veto": null,
     "maps": null,
@@ -3528,23 +3571,56 @@
     "round": "semifinal",
     "order": 9,
     "stage": {
-      "vi": "Bán kết Bo3 - thắng ZETA/G2 vs Sentinels",
-      "en": "Semifinal Bo3 - ZETA/G2 winner vs Sentinels",
-      "ko": "4강 Bo3 - ZETA/G2 승자 vs Sentinels",
-      "ja": "準決勝 Bo3 - ZETA/G2勝者 vs Sentinels"
+      "vi": "Bán kết Bo3 - G2 Esports vs Sentinels",
+      "en": "Semifinal Bo3 - G2 Esports vs Sentinels",
+      "ko": "4강 Bo3 - G2 Esports vs Sentinels",
+      "ja": "準決勝 Bo3 - G2 Esports vs Sentinels"
     },
     "format": "Bo3",
     "startTime": "2026-12-12T19:00:00-08:00",
-    "status": "upcoming",
+    "status": "completed",
     "teams": [
       {
-        "team": null,
-        "placeholder": { "vi": "Thắng ZETA/G2", "en": "ZETA/G2 winner", "ko": "ZETA/G2 승자", "ja": "ZETA/G2勝者" },
-        "score": null
+        "team": "g2-esports",
+        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
+        "score": 2
       },
       {
         "team": "sentinels",
         "placeholder": { "vi": "Sentinels", "en": "Sentinels", "ko": "Sentinels", "ja": "Sentinels" },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": null,
+    "maps": null,
+    "vodUrl": null
+  },
+  {
+    "id": "rbhg26-gf",
+    "tournament": "red-bull-home-ground-2026",
+    "section": "playoffs",
+    "round": "grand-final",
+    "order": 10,
+    "stage": {
+      "vi": "Chung kết Bo5 - Fnatic vs G2 Esports",
+      "en": "Grand Final Bo5 - Fnatic vs G2 Esports",
+      "ko": "결승 Bo5 - Fnatic vs G2 Esports",
+      "ja": "決勝 Bo5 - Fnatic vs G2 Esports"
+    },
+    "format": "Bo5",
+    "startTime": "2026-12-13T17:00:00-08:00",
+    "status": "upcoming",
+    "teams": [
+      {
+        "team": "fnatic",
+        "placeholder": { "vi": "Fnatic", "en": "Fnatic", "ko": "Fnatic", "ja": "Fnatic" },
+        "score": null
+      },
+      {
+        "team": "g2-esports",
+        "placeholder": { "vi": "G2 Esports", "en": "G2 Esports", "ko": "G2 Esports", "ja": "G2 Esports" },
         "score": null
       }
     ],

@@ -37,6 +37,6 @@ test('connectors only join matches in the same section', () => {
   }
 });
 
-test('winner route of an opening match reaches the upper final', () => {
-  assert.deepEqual(winnerRoute('ko27-u1-1', kickoff.progression), ['ko27-u1-1', 'ko27-u2-1', 'ko27-u3-1', 'ko27-u4-1']);
+test('winner route of an opening match reaches the grand final', () => {
+  assert.deepEqual(winnerRoute('ko27-u1-1', kickoff.progression), ['ko27-u1-1', 'ko27-u2-1', 'ko27-u3-1', 'ko27-u4-1', 'ko27-gf']);
 });

@@ -11,7 +11,7 @@
       "ja": "VCT Pacific 2027 ロードマップ：バンコクのキックオフ、Masters Seoul、マニラのCup、Masters Valencia、東京のCup、Champions Austin"
     }
   },
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-14",
   "mapPool": {
     "maps": [
       "Abyss",
@@ -72,6 +72,14 @@
     {
       "label": "Esports Radar - financial support for non-partnered teams",
       "url": "https://esportsradar.gg/riot-confirms-financial-support-for-non-partnered-teams-in-vct-pacific-restructure/"
+    },
+    {
+      "label": "VLR.gg - VCT Pacific Kickoff opening matches drawn (2026-12-14)",
+      "url": "https://www.vlr.gg/801975/vct-pacific-kickoff-opening-matches-drawn"
+    },
+    {
+      "label": "VALORANT Esports - VCT Pacific 2027 Kickoff primer and schedule",
+      "url": "https://valorantesports.com/en-PH/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article"
     }
   ]
 }

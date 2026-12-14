@@ -234,7 +234,7 @@
         "ja": "バンコク"
       },
       "country": "TH",
-      "venue": null
+      "venue": "centralwOrld LIVE"
     },
     "startDate": "2027-01-11",
     "endDate": "2027-01-31",
@@ -356,20 +356,20 @@
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Chung kết SEA 13/12: Xipto vs Sharper",
-          "en": "SEA final 13 Dec: Xipto vs Sharper",
-          "ko": "SEA 결승 12/13: Xipto vs Sharper",
-          "ja": "SEA決勝12/13：Xipto vs Sharper"
+          "vi": "Xipto Esports (Vòng loại Kickoff SEA)",
+          "en": "Xipto Esports (Kickoff SEA Qualifier)",
+          "ko": "Xipto Esports (킥오프 SEA 예선)",
+          "ja": "Xipto Esports（Kickoff SEA予選）"
         }
       },
       {
         "team": null,
         "from": "vct-pacific-2027-kickoff-qualifier",
         "label": {
-          "vi": "Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
-          "en": "Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
-          "ko": "킥오프 LCQ (RX·Kryon·MeatZn·SEA 2위)",
-          "ja": "Kickoff LCQ（RX・Kryon・MeatZn・SEA 2位）"
+          "vi": "Kickoff LCQ (Sharper / RX / Kryon / MeatZn)",
+          "en": "Kickoff LCQ (Sharper / RX / Kryon / MeatZn)",
+          "ko": "킥오프 LCQ (Sharper / RX / Kryon / MeatZn)",
+          "ja": "Kickoff LCQ（Sharper / RX / Kryon / MeatZn）"
         }
       }
     ],
@@ -411,6 +411,14 @@
       {
         "label": "Liquipedia - VCT 2027 Pacific Kickoff",
         "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff"
+      },
+      {
+        "label": "VLR.gg - VCT Pacific Kickoff opening matches drawn (2026-12-14)",
+        "url": "https://www.vlr.gg/801975/vct-pacific-kickoff-opening-matches-drawn"
+      },
+      {
+        "label": "VALORANT Esports - VCT Pacific 2027 Kickoff primer and schedule",
+        "url": "https://valorantesports.com/en-PH/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article"
       }
     ]
   },
@@ -802,10 +810,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Trạng thái 12/12/2026: Korea xong - VARREL vô địch 3-1 NS RedForce. Japan xong - QT DIG vô địch 3-0 MURASH GAMING, suất Kickoff (MURASH hạng 2). SEA Playoffs: Xipto thắng nhánh trên 2-0 Fancy United; Sharper thắng nhánh dưới 3-0 Fancy United. Chung kết Bo5 Xipto vs Sharper 13/12 15:00 ICT. Kickoff LCQ Jakarta 17-20/12 (á quân SEA, Revenant XSpark, Kryon, MeatZn).",
-        "en": "As of 12 Dec 2026: Korea done - VARREL champions 3-1 over NS RedForce. Japan done - QT DIG champions 3-0 over MURASH GAMING, Kickoff berth locked (MURASH 2nd). SEA Playoffs: Xipto won the upper bracket 2-0 over Fancy United; Sharper won the lower bracket 3-0 over Fancy United. Grand final Bo5 is Xipto vs Sharper on 13 Dec at 15:00 ICT. Kickoff LCQ Jakarta 17-20 Dec (SEA runner-up, Revenant XSpark, Kryon, MeatZn).",
-        "ko": "2026-12-12 기준: 한국 종료 - VARREL이 NS RedForce를 3-1로 우승. 일본 종료 - QT DIG가 MURASH GAMING을 3-0으로 꺾고 킥오프 출전권 확보 (MURASH 2위). SEA 플레이오프: Xipto가 상위 결승에서 Fancy United를 2-0, Sharper가 하위 결승에서 Fancy United를 3-0. 그랜드 파이널 Bo5는 Xipto vs Sharper, 12/13 15:00 ICT. Kickoff LCQ 자카르타 12/17-20 (SEA 준우승, Revenant XSpark, Kryon, MeatZn).",
-        "ja": "2026-12-12時点：韓国終了 - VARRELがNS RedForceに3-1で優勝。日本終了 - QT DIGがMURASH GAMINGに3-0で優勝しKickoff出場権を獲得（MURASH 2位）。SEAプレイオフ：Xiptoがアッパー決勝でFancy Unitedに2-0、Sharperがロワー決勝でFancy Unitedに3-0。グランドファイナルBo5はXipto vs Sharper、12/13 15:00 ICT。Kickoff LCQジャカルタ12/17-20（SEA準優勝、Revenant XSpark、Kryon、MeatZn）。"
+        "vi": "Trạng thái 14/12/2026: Korea xong - VARREL vô địch 3-1 NS RedForce. Japan xong - QT DIG vô địch 3-0 MURASH GAMING. SEA xong - Xipto vô địch 3-0 Sharper Esports, suất Kickoff (Sharper hạng 2). Kickoff LCQ Jakarta 17-20/12 (Sharper, Revenant XSpark, Kryon, MeatZn).",
+        "en": "As of 14 Dec 2026: Korea done - VARREL champions 3-1 over NS RedForce. Japan done - QT DIG champions 3-0 over MURASH GAMING. SEA done - Xipto champions 3-0 over Sharper Esports, Kickoff berth locked (Sharper 2nd). Kickoff LCQ Jakarta 17-20 Dec (Sharper, Revenant XSpark, Kryon, MeatZn).",
+        "ko": "2026-12-14 기준: 한국 종료 - VARREL이 NS RedForce를 3-1로 우승. 일본 종료 - QT DIG가 MURASH GAMING을 3-0으로 우승. SEA 종료 - Xipto가 Sharper Esports를 3-0으로 꺾고 킥오프 출전권 확보 (Sharper 2위). Kickoff LCQ 자카르타 12/17-20 (Sharper, Revenant XSpark, Kryon, MeatZn).",
+        "ja": "2026-12-14時点：韓国終了 - VARRELがNS RedForceに3-1で優勝。日本終了 - QT DIGがMURASH GAMINGに3-0で優勝。SEA終了 - XiptoがSharper Esportsに3-0で優勝しKickoff出場権を獲得（Sharper 2位）。Kickoff LCQジャカルタ12/17-20（Sharper、Revenant XSpark、Kryon、MeatZn）。"
       },
       "teams": null,
       "confirmed": true
@@ -836,20 +844,20 @@
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 SEA Playoffs (chung kết 13/12: Xipto vs Sharper)",
-          "en": "SEA Playoffs winner (final 13 Dec: Xipto vs Sharper)",
-          "ko": "SEA 플레이오프 우승 (결승 12/13: Xipto vs Sharper)",
-          "ja": "SEAプレイオフ優勝（決勝12/13：Xipto vs Sharper）"
+          "vi": "Xipto Esports (Hạng 1 SEA Playoffs)",
+          "en": "Xipto Esports (SEA Playoffs winner)",
+          "ko": "Xipto Esports (SEA 플레이오프 우승)",
+          "ja": "Xipto Esports（SEAプレイオフ優勝）"
         }
       },
       {
         "team": null,
         "from": null,
         "label": {
-          "vi": "Hạng 1 Kickoff LCQ (RX / Kryon / MeatZn / #2 SEA)",
-          "en": "Kickoff LCQ winner (RX / Kryon / MeatZn / #2 SEA)",
-          "ko": "킥오프 LCQ 우승 (RX·Kryon·MeatZn·SEA 2위)",
-          "ja": "Kickoff LCQ優勝（RX・Kryon・MeatZn・SEA 2位）"
+          "vi": "Hạng 1 Kickoff LCQ (Sharper / RX / Kryon / MeatZn)",
+          "en": "Kickoff LCQ winner (Sharper / RX / Kryon / MeatZn)",
+          "ko": "킥오프 LCQ 우승 (Sharper / RX / Kryon / MeatZn)",
+          "ja": "Kickoff LCQ優勝（Sharper / RX / Kryon / MeatZn）"
         }
       }
     ],
@@ -1517,10 +1525,10 @@
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "OFF//SEASON tại Los Angeles, 10-13/12. Group Stage đã xong: T1 bảng Brimstone 1-3 (thua G2 1-2, ENVY 0-2, FNATIC 0-2, thắng YFP 2-1), hết giải. ZETA DIVISION bảng Sage 2-2 (thắng Sentinels 2-0 và 100 Thieves 2-1, thua Shopify Rebellion Black 0-2 và LOUD 0-2), vào tứ kết gặp G2 Bo1 lúc 15:00 PT 12/12. Chung kết 13/12 17:00 PT.",
-        "en": "OFF//SEASON in Los Angeles, Dec 10-13. Group stage is complete: T1 went 1-3 in Group Brimstone (lost 1-2 to G2, 0-2 to ENVY and 0-2 to FNATIC, beat YFP 2-1) and are eliminated. ZETA DIVISION went 2-2 in Group Sage (beat Sentinels 2-0 and 100 Thieves 2-1, lost 0-2 to Shopify Rebellion Black and 0-2 to LOUD) and play G2 in a Bo1 quarterfinal at 15:00 PT on Dec 12. The final is 17:00 PT on Dec 13.",
-        "ko": "로스앤젤레스 OFF//SEASON, 12/10-13. 조별리그 종료: T1은 브림스톤 조 1-3 (G2에 1-2, ENVY에 0-2, FNATIC에 0-2, YFP에 2-1)으로 탈락. ZETA DIVISION은 세이지 조 2-2 (Sentinels 2-0, 100 Thieves 2-1, Shopify Rebellion Black 0-2, LOUD 0-2)로 12/12 15:00 PT G2와 Bo1 8강. 결승은 12/13 17:00 PT.",
-        "ja": "ロサンゼルスのOFF//SEASON、12/10-13。グループステージ終了：T1はグループBrimstone 1-3（G2に1-2、ENVYに0-2、FNATICに0-2、YFPに2-1）で敗退。ZETA DIVISIONはグループSage 2-2（Sentinelsに2-0、100 Thievesに2-1、Shopify Rebellion Blackに0-2、LOUDに0-2）で、12/12 15:00 PTにG2とBo1準々決勝。決勝は12/13 17:00 PT。"
+        "vi": "OFF//SEASON tại Los Angeles, 10-13/12. Group Stage đã xong: T1 bảng Brimstone 1-3, hết giải. ZETA DIVISION bảng Sage 2-2, thua G2 0-1 ở tứ kết Bo1 (Haven 13-4) ngày 12/12. G2 thắng Sentinels 2-1 ở bán kết. Chung kết Bo5 Fnatic vs G2 lúc 17:00 PT 13/12, chưa có tỷ số chung cuộc.",
+        "en": "OFF//SEASON in Los Angeles, Dec 10-13. Group stage is complete: T1 went 1-3 in Group Brimstone and are eliminated. ZETA DIVISION went 2-2 in Group Sage and lost 0-1 to G2 in the Bo1 quarterfinal (Haven 13-4) on Dec 12. G2 beat Sentinels 2-1 in the semifinal. Grand final Bo5 is Fnatic vs G2 at 17:00 PT on Dec 13, series result not final.",
+        "ko": "로스앤젤레스 OFF//SEASON, 12/10-13. 조별리그 종료: T1은 브림스톤 조 1-3으로 탈락. ZETA DIVISION은 세이지 조 2-2로 12/12 Bo1 8강에서 G2에 0-1 (Haven 13-4). G2는 4강에서 Sentinels를 2-1로 꺾음. 결승 Bo5는 Fnatic vs G2, 12/13 17:00 PT, 시리즈 결과는 미확정.",
+        "ja": "ロサンゼルスのOFF//SEASON、12/10-13。グループステージ終了：T1はグループBrimstone 1-3で敗退。ZETA DIVISIONはグループSage 2-2で、12/12のBo1準々決勝でG2に0-1（Haven 13-4）。G2は準決勝でSentinelsに2-1。決勝Bo5はFnatic対G2、12/13 17:00 PT、シリーズ結果は未確定。"
       },
       "teams": 10,
       "confirmed": true
