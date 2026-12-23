@@ -568,12 +568,12 @@
     "id": "vct-pacific-2027-kickoff-qualifier",
     "tournament": "vct-pacific-2027-kickoff-qualifier",
     "type": "double-elimination",
-    "confirmed": false,
+    "confirmed": true,
     "note": {
-      "vi": "14/12: Korea xong - VARREL vô địch 3-1 NS RedForce. Japan xong - QT DIG vô địch 3-0 MURASH GAMING. SEA xong - Xipto vô địch 3-0 Sharper Esports. Kickoff LCQ Jakarta 17-20/12: Sharper, Revenant XSpark, Kryon, MeatZn.",
-      "en": "14 Dec: Korea done - VARREL champions 3-1 over NS RedForce. Japan done - QT DIG champions 3-0 over MURASH GAMING. SEA done - Xipto champions 3-0 over Sharper Esports. Kickoff LCQ Jakarta 17-20 Dec: Sharper, Revenant XSpark, Kryon, MeatZn.",
-      "ko": "12/14: 한국 종료 - VARREL이 NS RedForce를 3-1로 우승. 일본 종료 - QT DIG가 MURASH GAMING을 3-0으로 우승. SEA 종료 - Xipto가 Sharper Esports를 3-0으로 우승. Kickoff LCQ 자카르타 12/17-20: Sharper, Revenant XSpark, Kryon, MeatZn.",
-      "ja": "12/14：韓国終了 - VARRELがNS RedForceに3-1で優勝。日本終了 - QT DIGがMURASH GAMINGに3-0で優勝。SEA終了 - XiptoがSharper Esportsに3-0で優勝。Kickoff LCQジャカルタ12/17-20：Sharper、Revenant XSpark、Kryon、MeatZn。"
+      "vi": "VARREL thắng NS RedForce 3-1 tại Hàn Quốc, QT DIG thắng MURASH GAMING 3-0 tại Nhật Bản và Xipto thắng Sharper Esports 3-0 tại Đông Nam Á. Sharper giành suất cuối cùng sau khi thắng MeatZn 3-0 ở chung kết LCQ tại Jakarta.",
+      "en": "VARREL beat NS RedForce 3-1 in Korea, QT DIG beat MURASH GAMING 3-0 in Japan and Xipto beat Sharper Esports 3-0 in Southeast Asia. Sharper claimed the final spot with a 3-0 win over MeatZn in Jakarta.",
+      "ko": "한국에서는 VARREL이 NS RedForce를 3-1로, 일본에서는 QT DIG가 MURASH GAMING을 3-0으로, 동남아에서는 Xipto가 Sharper Esports를 3-0으로 꺾었습니다. Sharper는 자카르타 LCQ 결승에서 MeatZn을 3-0으로 이겨 마지막 출전권을 따냈습니다.",
+      "ja": "韓国ではVARRELがNS RedForceに3-1、日本ではQT DIGがMURASH GAMINGに3-0、東南アジアではXiptoがSharper Esportsに3-0で勝利。ジャカルタのLCQ決勝でSharperがMeatZnを3-0で下し、最後の出場枠を獲得しました。"
     },
     "sections": [
       {
@@ -784,6 +784,42 @@
             ]
           },
           {
+            "id": "lcq-ubf",
+            "title": {
+              "vi": "Chung kết nhánh trên",
+              "en": "Upper Final",
+              "ko": "상위 결승",
+              "ja": "アッパー決勝"
+            },
+            "matches": [
+              "koq27-lcq-ubf"
+            ]
+          },
+          {
+            "id": "lcq-lbr1",
+            "title": {
+              "vi": "Vòng 1 nhánh dưới",
+              "en": "Lower Round 1",
+              "ko": "하위 1라운드",
+              "ja": "ロワー1回戦"
+            },
+            "matches": [
+              "koq27-lcq-lbr1"
+            ]
+          },
+          {
+            "id": "lcq-lbf",
+            "title": {
+              "vi": "Chung kết nhánh dưới",
+              "en": "Lower Final",
+              "ko": "하위 결승",
+              "ja": "ロワー決勝"
+            },
+            "matches": [
+              "koq27-lcq-lbf"
+            ]
+          },
+          {
             "id": "lcq-gf",
             "title": {
               "vi": "Chung kết",
@@ -859,25 +895,27 @@
         },
         "loser": {
           "match": "koq27-lcq-ubsf1",
-          "slot": 0
+          "slot": 1
         }
       },
       "koq27-lcq-ubsf1": {
         "winner": {
-          "match": "koq27-lcq-gf",
+          "match": "koq27-lcq-ubf",
           "slot": 0
         },
         "loser": {
-          "eliminated": true
+          "match": "koq27-lcq-lbr1",
+          "slot": 0
         }
       },
       "koq27-lcq-ubsf2": {
         "winner": {
-          "match": "koq27-lcq-gf",
+          "match": "koq27-lcq-ubf",
           "slot": 1
         },
         "loser": {
-          "eliminated": true
+          "match": "koq27-lcq-lbr1",
+          "slot": 1
         }
       },
       "koq27-lcq-gf": {
@@ -1006,6 +1044,34 @@
       "koq27-sea-lbf": {
         "winner": {
           "match": "koq27-sea-gf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-lcq-ubf": {
+        "winner": {
+          "match": "koq27-lcq-gf",
+          "slot": 0
+        },
+        "loser": {
+          "match": "koq27-lcq-lbf",
+          "slot": 0
+        }
+      },
+      "koq27-lcq-lbr1": {
+        "winner": {
+          "match": "koq27-lcq-lbf",
+          "slot": 1
+        },
+        "loser": {
+          "eliminated": true
+        }
+      },
+      "koq27-lcq-lbf": {
+        "winner": {
+          "match": "koq27-lcq-gf",
           "slot": 1
         },
         "loser": {

@@ -11,7 +11,7 @@
       "ja": "VCT Pacific 2027 ロードマップ：バンコクのキックオフ、Masters Seoul、マニラのCup、Masters Valencia、東京のCup、Champions Austin"
     }
   },
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-23",
   "mapPool": {
     "maps": [
       "Abyss",
@@ -80,6 +80,14 @@
     {
       "label": "VALORANT Esports - VCT Pacific 2027 Kickoff primer and schedule",
       "url": "https://valorantesports.com/en-PH/news/vct-pacific-2027-kickoff-primer-and-ticket-sales-article"
+    },
+    {
+      "label": "VLR.gg - VCT 2027 Pacific Kickoff - Last Chance",
+      "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+    },
+    {
+      "label": "VLR.gg - VCT 2027 Pacific Kickoff",
+      "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff"
     }
   ]
 }

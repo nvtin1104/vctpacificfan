@@ -11,9 +11,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/GAM_Esports",
-      "x": "https://twitter.com/GAMValorant",
+      "x": "https://x.com/GAMValorant",
       "youtube": "https://www.youtube.com/gamesports",
-      "website": "https://gam.gg/"
+      "website": "https://gam.gg",
+      "vlr": "https://www.vlr.gg/team/23700/gam-esports"
     },
     "logo": "/images/teams/gam-esports.png",
     "orgRegion": "PAC"
@@ -30,9 +31,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Crazy_Raccoon",
-      "x": "https://twitter.com/crazyraccoon406",
+      "x": "https://x.com/crazyraccoon406",
       "youtube": "https://www.youtube.com/channel/UCV3h-YCXiKiMmVupdknm73Q",
-      "website": "http://crazyraccoon.jp/"
+      "website": "https://crazyraccoon.jp/",
+      "vlr": "https://www.vlr.gg/team/277/crazy-raccoon"
     },
     "logo": "/images/teams/crazy-raccoon.png",
     "orgRegion": "PAC"
@@ -49,9 +51,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Paper_Rex",
-      "x": "https://twitter.com/pprxteam",
+      "x": "https://x.com/pprxteam",
       "youtube": "https://www.youtube.com/channel/UCwlKnVP2b9m2riIqBFrAUfw",
-      "website": "https://pprx.team/"
+      "website": "https://pprx.team/",
+      "vlr": "https://www.vlr.gg/team/624/paper-rex"
     },
     "logo": "/images/teams/paper-rex.png",
     "orgRegion": "PAC"
@@ -68,9 +71,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Gen.G_Esports",
-      "x": "https://twitter.com/geng_gold",
+      "x": "https://x.com/geng_gold",
       "youtube": "https://www.youtube.com/@geng_gold",
-      "website": "https://geng.gg/"
+      "website": "https://geng.gg/",
+      "vlr": "https://www.vlr.gg/team/17/gen-g"
     },
     "logo": "/images/teams/gen-g.png",
     "orgRegion": "PAC"
@@ -87,9 +91,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/T1",
-      "x": "https://twitter.com/T1",
+      "x": "https://x.com/T1",
       "youtube": "https://www.youtube.com/@T1Valorant",
-      "website": "https://t1.gg/"
+      "website": "https://t1.gg/",
+      "vlr": "https://www.vlr.gg/team/14/t1"
     },
     "logo": "/images/teams/t1.png",
     "orgRegion": "PAC"
@@ -106,9 +111,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/ZETA_DIVISION",
-      "x": "https://twitter.com/zetadivision",
+      "x": "https://x.com/zetadivision",
       "youtube": "https://www.youtube.com/ZETADIVISION",
-      "website": "https://zetadivision.com/"
+      "website": "https://zetadivision.com/",
+      "vlr": "https://www.vlr.gg/team/5448/zeta-division"
     },
     "logo": "/images/teams/zeta-division.png",
     "orgRegion": "PAC"
@@ -125,9 +131,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Rex_Regum_Qeon",
-      "x": "https://twitter.com/teamrrqofficial",
+      "x": "https://x.com/TeamRRQOfficial",
       "youtube": "https://www.youtube.com/teamrrq",
-      "website": "https://teamrrq.com/"
+      "website": "https://teamrrq.com/",
+      "vlr": "https://www.vlr.gg/team/878/rex-regum-qeon"
     },
     "logo": "/images/teams/rex-regum-qeon.png",
     "orgRegion": "PAC"
@@ -144,9 +151,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/FULL_SENSE",
-      "x": "https://twitter.com/fullsense_gg",
+      "x": "https://x.com/fullsense_gg",
       "youtube": "https://www.youtube.com/channel/UC7lxN7aiZz-Ri7XR3B0h6nQ",
-      "website": "https://www.fullsense.gg/"
+      "website": "https://fullsense.gg",
+      "vlr": "https://www.vlr.gg/team/4050/full-sense"
     },
     "logo": "/images/teams/full-sense.png",
     "orgRegion": "PAC"
@@ -164,9 +172,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Fnatic",
-      "x": "https://twitter.com/FNATIC",
+      "x": "https://x.com/FNATIC",
       "youtube": "https://www.youtube.com/fnaticTV",
-      "website": "https://fnatic.com"
+      "website": "https://fnatic.com/",
+      "vlr": "https://www.vlr.gg/team/2593/fnatic"
     },
     "logo": "/images/teams/fnatic.png"
   },
@@ -183,9 +192,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/G2_Esports",
-      "x": "https://twitter.com/G2esports",
+      "x": "https://x.com/G2VALORANT",
       "youtube": "https://www.youtube.com/FollowGamers2",
-      "website": "https://www.g2esports.com"
+      "website": "https://g2esports.com/",
+      "vlr": "https://www.vlr.gg/team/11058/g2-esports"
     },
     "logo": "/images/teams/g2-esports.png"
   },
@@ -221,9 +231,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Sentinels",
-      "x": "https://twitter.com/Sentinels",
+      "x": "https://x.com/Sentinels",
       "youtube": "https://www.youtube.com/channel/UCNcWiCgpHVctNxLr3FD04PA",
-      "website": "http://www.sentinels.gg"
+      "website": "https://sentinels.gg/",
+      "vlr": "https://www.vlr.gg/team/2/sentinels"
     },
     "logo": "/images/teams/sentinels.png"
   },
@@ -240,9 +251,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/LOUD",
-      "x": "https://twitter.com/loudgg",
+      "x": "https://x.com/LOUDgg",
       "youtube": "https://www.youtube.com/@LOUDgg",
-      "website": "https://loud.gg"
+      "website": "https://loud.gg/",
+      "vlr": "https://www.vlr.gg/team/6961/loud"
     },
     "logo": "/images/teams/loud.png"
   },
@@ -259,16 +271,17 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/100_Thieves",
-      "x": "https://twitter.com/100Thieves",
+      "x": "https://x.com/100T_VAL",
       "youtube": "https://www.youtube.com/100thieves",
-      "website": "https://www.100thieves.com"
+      "website": "https://100thieves.com/",
+      "vlr": "https://www.vlr.gg/team/120/100-thieves"
     },
     "logo": "/images/teams/100-thieves.png"
   },
   {
     "id": "varrel",
     "name": "VARREL",
-    "tag": "VR",
+    "tag": "VL",
     "region": "KR",
     "country": "JP",
     "colors": {
@@ -277,9 +290,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/VARREL",
-      "x": "https://twitter.com/_VARREL",
+      "x": "https://x.com/_VARREL",
       "youtube": "https://www.youtube.com/@_VARREL",
-      "website": "https://varrel.jp/"
+      "website": "https://varrel.jp",
+      "vlr": "https://www.vlr.gg/team/11229/varrel"
     },
     "orgRegion": "PAC",
     "logo": "/images/teams/varrel.png"
@@ -296,9 +310,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/QT_DIG",
-      "x": "https://twitter.com/QT_DIG",
+      "x": "https://x.com/QT_DIG",
       "youtube": "https://www.youtube.com/@QT_DIG",
-      "website": "https://qtdig.com/"
+      "website": "https://qtdig.com",
+      "vlr": "https://www.vlr.gg/team/18299/qt-dig"
     },
     "orgRegion": "PAC",
     "logo": "/images/teams/qt-dig.png"
@@ -307,7 +322,7 @@
     "id": "xipto-esports",
     "name": "Xipto Esports",
     "tag": "XIP",
-    "region": "SG",
+    "region": "TH",
     "country": "SG",
     "colors": {
       "primary": "#00B4A6",
@@ -315,7 +330,8 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Xipto_Esports",
-      "x": "https://twitter.com/XiptoEsports"
+      "x": "https://x.com/XiptoEsports",
+      "vlr": "https://www.vlr.gg/team/17167/xipto-esports"
     },
     "orgRegion": "PAC",
     "logo": "/images/teams/xipto-esports.png"
@@ -323,7 +339,7 @@
   {
     "id": "sharper-esports",
     "name": "Sharper Esports",
-    "tag": "SHP",
+    "tag": "SP",
     "region": "TH",
     "country": "TH",
     "colors": {
@@ -332,9 +348,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Sharper_Esports",
-      "x": "https://twitter.com/SharperEsport",
+      "x": "https://x.com/SharperEsport",
       "youtube": "https://www.youtube.com/@SharperChannel",
-      "website": "https://www.sharperesport.com/"
+      "website": "https://sharperesport.com/",
+      "vlr": "https://www.vlr.gg/team/623/sharper-esports"
     },
     "orgRegion": "PAC",
     "logo": "/images/teams/sharper-esports.png"
@@ -352,9 +369,10 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/ENVY",
-      "x": "https://twitter.com/Envy",
+      "x": "https://x.com/Envy",
       "youtube": "https://www.youtube.com/@TeamEnvy",
-      "website": "https://envy.gg/"
+      "website": "https://envy.gg/",
+      "vlr": "https://www.vlr.gg/team/427/envy"
     },
     "logo": "/images/teams/envy.png"
   },
@@ -370,7 +388,10 @@
       "secondary": "#F5C518"
     },
     "socials": {
-      "liquipedia": "https://liquipedia.net/valorant/YFP"
+      "liquipedia": "https://liquipedia.net/valorant/YFP",
+      "website": "https://yfp.gg",
+      "x": "https://x.com/YFP_gg",
+      "vlr": "https://www.vlr.gg/team/5038/yfp"
     },
     "logo": "/images/teams/yfp.png"
   },
@@ -387,9 +408,406 @@
     },
     "socials": {
       "liquipedia": "https://liquipedia.net/valorant/Shopify_Rebellion_Black",
-      "x": "https://twitter.com/SR_VAL",
-      "website": "https://shopifyrebellion.gg/"
+      "x": "https://x.com/SRVAL",
+      "website": "https://shopifyrebellion.gg/",
+      "vlr": "https://www.vlr.gg/team/9353/shopify-rebellion-black"
     },
     "logo": "/images/teams/shopify-rebellion-black.png"
+  },
+  {
+    "id": "meatzn",
+    "name": "MeatZn",
+    "tag": "MZN",
+    "region": "NZ",
+    "country": "NZ",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/22234/meatzn"
+    },
+    "logo": "/images/teams/meatzn.png"
+  },
+  {
+    "id": "kryon-esports",
+    "name": "Kryon Esports",
+    "tag": "KRN",
+    "region": "IN",
+    "country": "IN",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "x": "https://x.com/KryonEsportsGG",
+      "vlr": "https://www.vlr.gg/team/21594/kryon-esports"
+    },
+    "logo": "/images/teams/kryon-esports.png"
+  },
+  {
+    "id": "revenant-xspark",
+    "name": "Revenant XSpark",
+    "tag": "RNTX",
+    "region": "IN",
+    "country": "IN",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://revenantesports.com",
+      "x": "https://x.com/revenantggwp",
+      "vlr": "https://www.vlr.gg/team/17180/revenant-xspark"
+    },
+    "logo": "/images/teams/revenant-xspark.png"
+  },
+  {
+    "id": "fancy-united-esports",
+    "name": "Fancy United Esports",
+    "tag": "FCY",
+    "region": "VN",
+    "country": "VN",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://fancyutd.com/",
+      "x": "https://x.com/FANCYUTD",
+      "youtube": "https://youtube.com/@fancyutd",
+      "vlr": "https://www.vlr.gg/team/4330/fancy-united-esports"
+    },
+    "logo": "/images/teams/fancy-united-esports.png"
+  },
+  {
+    "id": "godx",
+    "name": "GODX",
+    "tag": "GODX",
+    "region": "TH",
+    "country": "TH",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/24631/godx"
+    },
+    "logo": "/images/teams/godx.png"
+  },
+  {
+    "id": "jade-lions",
+    "name": "Jade Lions",
+    "tag": "JADE",
+    "region": "PH",
+    "country": "PH",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "x": "https://x.com/JadeLionsOrg",
+      "vlr": "https://www.vlr.gg/team/22130/jade-lions"
+    },
+    "logo": "/images/teams/jade-lions.png"
+  },
+  {
+    "id": "oasis-gaming",
+    "name": "Oasis Gaming",
+    "tag": "OAS",
+    "region": "PH",
+    "country": "PH",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://oasisgaming.gg/",
+      "x": "https://x.com/OasisGaming_GG",
+      "vlr": "https://www.vlr.gg/team/3136/oasis-gaming"
+    },
+    "logo": "/images/teams/oasis-gaming.png"
+  },
+  {
+    "id": "team-secret-x-boom",
+    "name": "Team Secret x BOOM",
+    "tag": "TSB",
+    "region": "ID",
+    "country": "ID",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://teamsecret.gg/",
+      "x": "https://x.com/teamsecret",
+      "vlr": "https://www.vlr.gg/team/25492/team-secret-x-boom"
+    },
+    "logo": "/images/teams/team-secret-x-boom.png"
+  },
+  {
+    "id": "m-m",
+    "name": "M&M",
+    "tag": "MNM",
+    "region": "ID",
+    "country": "ID",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/26034/m-m"
+    },
+    "logo": "/images/teams/m-m.png"
+  },
+  {
+    "id": "murash-gaming",
+    "name": "Murash Gaming",
+    "tag": "MRG",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://murashgaming.co.jp",
+      "x": "https://x.com/MURASHeSports",
+      "vlr": "https://www.vlr.gg/team/11490/murash-gaming"
+    },
+    "logo": "/images/teams/murash-gaming.png"
+  },
+  {
+    "id": "scarz",
+    "name": "SCARZ",
+    "tag": "SZ",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://www.scarz.net/",
+      "x": "https://x.com/SCARZ5",
+      "vlr": "https://www.vlr.gg/team/282/scarz"
+    },
+    "logo": "/images/teams/scarz.png"
+  },
+  {
+    "id": "reject",
+    "name": "REJECT",
+    "tag": "RC",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://reject.jp/",
+      "x": "https://x.com/RC_REJECT",
+      "vlr": "https://www.vlr.gg/team/104/reject"
+    },
+    "logo": "/images/teams/reject.png"
+  },
+  {
+    "id": "detonation-focusme",
+    "name": "DetonatioN FocusMe",
+    "tag": "DFM",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "http://team-detonation.net/",
+      "x": "https://x.com/DFM_VALORANT",
+      "vlr": "https://www.vlr.gg/team/278/detonation-focusme"
+    },
+    "logo": "/images/teams/detonation-focusme.png"
+  },
+  {
+    "id": "fennel",
+    "name": "FENNEL",
+    "tag": "FL",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://fennel-esports.com/",
+      "x": "https://x.com/FENNEL_official",
+      "vlr": "https://www.vlr.gg/team/2934/fennel"
+    },
+    "logo": "/images/teams/fennel.png"
+  },
+  {
+    "id": "amenochihare",
+    "name": "amenochihare",
+    "tag": "AMHR",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/23648/amenochihare"
+    },
+    "logo": "/images/teams/amenochihare.png"
+  },
+  {
+    "id": "lft",
+    "name": "LFT",
+    "tag": "LFT",
+    "region": "JP",
+    "country": "JP",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/25539/lft"
+    },
+    "logo": "/images/teams/lft.png"
+  },
+  {
+    "id": "nongshim-redforce",
+    "name": "Nongshim RedForce",
+    "tag": "NS",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://ns-esports.com/",
+      "x": "https://x.com/nsr_valorant",
+      "vlr": "https://www.vlr.gg/team/11060/nongshim-redforce"
+    },
+    "logo": "/images/teams/nongshim-redforce.png"
+  },
+  {
+    "id": "not-outdone-anywhere",
+    "name": "Not Outdone Anywhere",
+    "tag": "NOA",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/25602/not-outdone-anywhere"
+    },
+    "logo": "/images/teams/not-outdone-anywhere.png"
+  },
+  {
+    "id": "kiwoom-drx",
+    "name": "KIWOOM DRX",
+    "tag": "KRX",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://drx.gg",
+      "x": "https://x.com/DRX_VALORANT",
+      "vlr": "https://www.vlr.gg/team/8185/kiwoom-drx"
+    },
+    "logo": "/images/teams/kiwoom-drx.png"
+  },
+  {
+    "id": "tobe-gaming",
+    "name": "ToBe Gaming",
+    "tag": "2B",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "x": "https://x.com/TOBE_GAMING_",
+      "vlr": "https://www.vlr.gg/team/25209/tobe-gaming"
+    },
+    "logo": "/images/teams/tobe-gaming.png"
+  },
+  {
+    "id": "30-attack",
+    "name": "30 Attack",
+    "tag": "30AT",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/25624/30-attack"
+    },
+    "logo": "/images/teams/30-attack.png"
+  },
+  {
+    "id": "for-you",
+    "name": "For You",
+    "tag": "FY",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "vlr": "https://www.vlr.gg/team/25979/for-you"
+    },
+    "logo": "/images/teams/for-you.png"
+  },
+  {
+    "id": "dplus-esports",
+    "name": "Dplus Esports",
+    "tag": "DK",
+    "region": "KR",
+    "country": "KR",
+    "orgRegion": "PAC",
+    "colors": {
+      "primary": "#283852",
+      "secondary": "#FFFFFF"
+    },
+    "socials": {
+      "website": "https://dpluskia.gg/",
+      "x": "https://x.com/DplusKIAEsports",
+      "vlr": "https://www.vlr.gg/team/11348/dplus-esports"
+    },
+    "logo": "/images/teams/dplus-esports.png"
   }
 ]

@@ -10,6 +10,34 @@
     },
     "roster": [
       {
+        "player": "mihlog",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "gin",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "k1llers",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "suka",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
         "player": "crazyguy",
         "role": null,
         "igl": true,
@@ -17,13 +45,24 @@
         "status": "official"
       }
     ],
-    "staff": [],
+    "staff": [
+      {
+        "handle": "Platoon",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Aimix Strange",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
     "history": [],
     "source": {
-      "label": "GAM VALORANT official X - WELCOME HOME, CRAZYGUY (2026-11-27)",
-      "url": "https://x.com/GAMValorant/status/2126189259937984735"
+      "label": "VLR.gg - GAM Esports",
+      "url": "https://www.vlr.gg/team/23700/gam-esports"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "crazy-raccoon-2027",
@@ -43,9 +82,9 @@
         "status": "official"
       },
       {
-        "player": "akame",
-        "role": "Initiator",
-        "igl": false,
+        "player": "sugarz3ro",
+        "role": null,
+        "igl": true,
         "sub": false,
         "status": "official"
       },
@@ -57,9 +96,9 @@
         "status": "official"
       },
       {
-        "player": "sugarz3ro",
-        "role": null,
-        "igl": true,
+        "player": "akame",
+        "role": "Initiator",
+        "igl": false,
         "sub": false,
         "status": "official"
       },
@@ -121,10 +160,10 @@
       }
     ],
     "source": {
-      "label": "Strafe - Crazy Raccoon unveils VCT Pacific 2027 roster (2026-11-30)",
-      "url": "https://www.strafe.com/news/read/crazy-raccoon-unveils-valorant-roster-for-vct-pacific-2027/"
+      "label": "VLR.gg - Crazy Raccoon",
+      "url": "https://www.vlr.gg/team/277/crazy-raccoon"
     },
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-23"
   },
   {
     "id": "paper-rex-2027",
@@ -158,15 +197,15 @@
         "status": "official"
       },
       {
-        "player": "patmen",
-        "role": "Controller",
+        "player": "primmie",
+        "role": "Duelist",
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "primmie",
-        "role": "Duelist",
+        "player": "patmen",
+        "role": "Controller",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -175,17 +214,12 @@
     "staff": [
       {
         "handle": "alecks",
-        "position": "head-coach",
+        "position": "coach",
         "status": "official"
       },
       {
         "handle": "Panda",
         "position": "coach",
-        "status": "official"
-      },
-      {
-        "handle": "Anderzz",
-        "position": "analyst",
         "status": "official"
       }
     ],
@@ -264,10 +298,10 @@
       }
     ],
     "source": {
-      "label": "Paper Rex official X - Introducing the 2027 Paper Rex VALORANT Roster",
-      "url": "https://x.com/pprxteam/status/2124080388750651406"
+      "label": "VLR.gg - Paper Rex",
+      "url": "https://www.vlr.gg/team/624/paper-rex"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "gen-g-2027",
@@ -280,8 +314,8 @@
     },
     "roster": [
       {
-        "player": "t3xture",
-        "role": "Duelist",
+        "player": "ray",
+        "role": "Controller",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -289,6 +323,13 @@
       {
         "player": "karon",
         "role": "Controller",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "t3xture",
+        "role": "Duelist",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -308,10 +349,10 @@
         "status": "official"
       },
       {
-        "player": "ray",
-        "role": "Controller",
+        "player": "xiesta",
+        "role": null,
         "igl": false,
-        "sub": false,
+        "sub": true,
         "status": "official"
       }
     ],
@@ -322,12 +363,18 @@
         "status": "official"
       },
       {
-        "handle": "hsk",
+        "handle": "HSK",
         "position": "coach",
         "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "Radiant International Invitational 2026",
+        "placement": "5th",
+        "url": "https://www.vlr.gg/event/3251/radiant-international-invitational-2026"
+      },
       {
         "year": 2026,
         "event": "VCT 2026: Pacific Stage 2",
@@ -385,10 +432,10 @@
       }
     ],
     "source": {
-      "label": "Gen.G Gold official X roster announcements (Ray/Dambi/MaKo/Karon) + RaxcaL loan to VARREL",
-      "url": "https://x.com/geng_gold/status/2126194317173706830"
+      "label": "VLR.gg - Gen.G Esports",
+      "url": "https://www.vlr.gg/team/17/gen-g"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "t1-2027",
@@ -401,15 +448,15 @@
     },
     "roster": [
       {
-        "player": "izu",
-        "role": null,
+        "player": "stax",
+        "role": "Initiator",
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "stax",
-        "role": "Initiator",
+        "player": "tenz",
+        "role": null,
         "igl": false,
         "sub": false,
         "status": "official"
@@ -422,15 +469,15 @@
         "status": "official"
       },
       {
-        "player": "crashies",
-        "role": "Initiator",
+        "player": "izu",
+        "role": null,
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "tenz",
-        "role": null,
+        "player": "crashies",
+        "role": "Initiator",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -443,12 +490,18 @@
         "status": "official"
       },
       {
-        "handle": "Sungmin",
+        "handle": "sungmin",
         "position": "coach",
         "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VALORANT Champions 2026",
@@ -511,10 +564,10 @@
       }
     ],
     "source": {
-      "label": "T1 official X - TenZ/crashies/Sacy 2027 roster",
-      "url": "https://x.com/T1"
+      "label": "VLR.gg - T1",
+      "url": "https://www.vlr.gg/team/14/t1"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "zeta-division-2027",
@@ -527,15 +580,15 @@
     },
     "roster": [
       {
-        "player": "ken",
-        "role": "Flex",
+        "player": "absol",
+        "role": null,
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "yatsuka",
-        "role": "Duelist",
+        "player": "syouta",
+        "role": null,
         "igl": false,
         "sub": false,
         "status": "official"
@@ -548,15 +601,15 @@
         "status": "official"
       },
       {
-        "player": "absol",
-        "role": null,
+        "player": "ken",
+        "role": "Flex",
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "syouta",
-        "role": null,
+        "player": "yatsuka",
+        "role": "Duelist",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -585,6 +638,12 @@
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VCT 2026: Pacific Stage 2",
@@ -645,10 +704,10 @@
       }
     ],
     "source": {
-      "label": "Valorant News Japan - ZETA DIVISION 2027 roster (2026-11-27)",
-      "url": "https://valorantnews.jp/archives/169910"
+      "label": "VLR.gg - ZETA DIVISION",
+      "url": "https://www.vlr.gg/team/5448/zeta-division"
     },
-    "asOf": "2026-12-01"
+    "asOf": "2026-12-23"
   },
   {
     "id": "rex-regum-qeon-2027",
@@ -660,6 +719,13 @@
       "confirmed": false
     },
     "roster": [
+      {
+        "player": "monyet",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
       {
         "player": "xffero",
         "role": null,
@@ -675,14 +741,14 @@
         "status": "official"
       },
       {
-        "player": "monyet",
+        "player": "autumn",
         "role": null,
         "igl": false,
         "sub": false,
         "status": "official"
       },
       {
-        "player": "kushy",
+        "player": "xavi8k",
         "role": null,
         "igl": false,
         "sub": false,
@@ -693,7 +759,12 @@
       {
         "handle": "Faded",
         "position": "head-coach",
-        "status": "reported"
+        "status": "official"
+      },
+      {
+        "handle": "pho",
+        "position": "coach",
+        "status": "official"
       }
     ],
     "history": [
@@ -765,10 +836,10 @@
       }
     ],
     "source": {
-      "label": "RRQ official X - thank you crazyguy (2026-11-25) + Liquipedia",
-      "url": "https://x.com/teamrrqofficial/status/2125454436524753299"
+      "label": "VLR.gg - Rex Regum Qeon",
+      "url": "https://www.vlr.gg/team/878/rex-regum-qeon"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "full-sense-2027",
@@ -781,9 +852,9 @@
     },
     "roster": [
       {
-        "player": "seph1roth",
+        "player": "leviathan",
         "role": null,
-        "igl": true,
+        "igl": false,
         "sub": false,
         "status": "official"
       },
@@ -802,24 +873,24 @@
         "status": "official"
       },
       {
+        "player": "seph1roth",
+        "role": null,
+        "igl": true,
+        "sub": false,
+        "status": "official"
+      },
+      {
         "player": "kr1stal",
         "role": "Initiator",
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       },
       {
         "player": "ara",
         "role": "Duelist",
         "igl": false,
         "sub": false,
-        "status": "reported"
-      },
-      {
-        "player": "leviathan",
-        "role": null,
-        "igl": false,
-        "sub": true,
         "status": "official"
       }
     ],
@@ -830,8 +901,13 @@
         "status": "official"
       },
       {
-        "handle": "THEE",
+        "handle": "THEELOVEFAMILY",
         "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Alecks",
+        "position": "analyst",
         "status": "official"
       }
     ],
@@ -893,10 +969,10 @@
       }
     ],
     "source": {
-      "label": "FULL SENSE official X contract renewals (Killua, seph1roth, JitBoyS, Leviathan, Crws/THEE); ara/Kr1stal still reported",
-      "url": "https://x.com/fullsense_gg"
+      "label": "VLR.gg - FULL SENSE",
+      "url": "https://www.vlr.gg/team/4050/full-sense"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "g2-esports-2027",
@@ -909,6 +985,13 @@
     },
     "roster": [
       {
+        "player": "kingg",
+        "role": "Controller",
+        "igl": true,
+        "sub": false,
+        "status": "official"
+      },
+      {
         "player": "trent",
         "role": null,
         "igl": false,
@@ -919,13 +1002,6 @@
         "player": "leaf",
         "role": null,
         "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
-        "player": "kingg",
-        "role": "Controller",
-        "igl": true,
         "sub": false,
         "status": "official"
       },
@@ -956,12 +1032,18 @@
         "status": "official"
       },
       {
-        "handle": "Robert Yip",
+        "handle": "Robert",
         "position": "coach",
         "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VALORANT Champions 2026",
@@ -1060,10 +1142,10 @@
       }
     ],
     "source": {
-      "label": "VCT Rostermania 2027 (vct.today) & Sheep - G2 contracts registered (kiNgg/Sato/HYUNMIN)",
-      "url": "https://vct.today/americas"
+      "label": "VLR.gg - G2 Esports",
+      "url": "https://www.vlr.gg/team/11058/g2-esports"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "loud-2027",
@@ -1076,8 +1158,29 @@
     },
     "roster": [
       {
+        "player": "artzin",
+        "role": "Controller",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "basic",
+        "role": "Duelist",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
         "player": "davih",
         "role": "Initiator",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "cortezia",
+        "role": "Sentinel",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -1087,28 +1190,7 @@
         "role": "Duelist",
         "igl": false,
         "sub": false,
-        "status": "reported"
-      },
-      {
-        "player": "artzin",
-        "role": "Controller",
-        "igl": false,
-        "sub": false,
-        "status": "reported"
-      },
-      {
-        "player": "basic",
-        "role": "Duelist",
-        "igl": false,
-        "sub": false,
-        "status": "reported"
-      },
-      {
-        "player": "cortezia",
-        "role": "Sentinel",
-        "igl": false,
-        "sub": false,
-        "status": "reported"
+        "status": "official"
       }
     ],
     "staff": [
@@ -1121,9 +1203,26 @@
         "handle": "Bati",
         "position": "coach",
         "status": "official"
+      },
+      {
+        "handle": "bajerski",
+        "position": "coach",
+        "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "SEN City Classic 2026",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/3265/sen-city-classic-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "3rd-4th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VALORANT Champions 2026",
@@ -1174,10 +1273,10 @@
       }
     ],
     "source": {
-      "label": "Sheep Esports - LOUD completed roster for VCT Americas 2027 (RBHG debut)",
-      "url": "https://www.sheepesports.com/en/articles/loud-completed-roster-for-vct-americas-2027/en"
+      "label": "VLR.gg - LOUD",
+      "url": "https://www.vlr.gg/team/6961/loud"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "sentinels-2027",
@@ -1193,6 +1292,13 @@
         "player": "johnqt",
         "role": null,
         "igl": true,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "keiko",
+        "role": "Controller",
+        "igl": false,
         "sub": false,
         "status": "official"
       },
@@ -1218,13 +1324,6 @@
         "status": "official"
       },
       {
-        "player": "keiko",
-        "role": "Controller",
-        "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
         "player": "zellsis",
         "role": null,
         "igl": false,
@@ -1245,6 +1344,18 @@
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "SEN City Classic 2026",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3265/sen-city-classic-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "3rd-4th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VCT 2026: Americas Stage 2",
@@ -1331,10 +1442,10 @@
       }
     ],
     "source": {
-      "label": "Sentinels official keiko signing + 2027 lineup (johnqt/OXY/brawk/canezerra/Zellsis)",
-      "url": "https://x.com/Sentinels"
+      "label": "VLR.gg - Sentinels",
+      "url": "https://www.vlr.gg/team/2/sentinels"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "nrg-2027",
@@ -1503,20 +1614,6 @@
     },
     "roster": [
       {
-        "player": "kaajak",
-        "role": null,
-        "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
-        "player": "cloud",
-        "role": null,
-        "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
         "player": "valyn",
         "role": "Controller",
         "igl": true,
@@ -1531,21 +1628,58 @@
         "status": "official"
       },
       {
+        "player": "kaajak",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "cloud",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
         "player": "minny",
         "role": "Sentinel",
         "igl": false,
         "sub": false,
-        "status": "reported"
+        "status": "official"
       }
     ],
     "staff": [
       {
         "handle": "ANGE1",
         "position": "head-coach",
-        "status": "reported"
+        "status": "official"
+      },
+      {
+        "handle": "ShadoW",
+        "position": "coach",
+        "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "SEN City Classic 2026",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3265/sen-city-classic-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Shanghai Esports Masters 2026",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3252/shanghai-esports-masters-2026"
+      },
       {
         "year": 2026,
         "event": "VCT 2026: EMEA Stage 2",
@@ -1626,10 +1760,10 @@
       }
     ],
     "source": {
-      "label": "FNATIC official X - valyn (Nov 26) and marteen (Nov 25); Minny/ANGE1 still reported (Sheep)",
-      "url": "https://x.com/FNATIC"
+      "label": "VLR.gg - Fnatic",
+      "url": "https://www.vlr.gg/team/2593/fnatic"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "100-thieves-2027",
@@ -1649,20 +1783,6 @@
         "status": "official"
       },
       {
-        "player": "timotino",
-        "role": "Duelist",
-        "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
-        "player": "bang",
-        "role": "Controller",
-        "igl": false,
-        "sub": false,
-        "status": "official"
-      },
-      {
         "player": "cryocells",
         "role": "Sentinel",
         "igl": false,
@@ -1672,6 +1792,20 @@
       {
         "player": "asuna",
         "role": "Duelist",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "timotino",
+        "role": "Duelist",
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "bang",
+        "role": "Controller",
         "igl": false,
         "sub": false,
         "status": "official"
@@ -1690,11 +1824,23 @@
       },
       {
         "handle": "Kaimera",
-        "position": "coach",
+        "position": "analyst",
         "status": "official"
       }
     ],
     "history": [
+      {
+        "year": 2026,
+        "event": "SEN City Classic 2026",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3265/sen-city-classic-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
       {
         "year": 2026,
         "event": "VALORANT Champions 2026",
@@ -1763,10 +1909,10 @@
       }
     ],
     "source": {
-      "label": "100 Thieves official re-signings (Asuna/Cryocells) + locked 2027 five",
-      "url": "https://vct.today/americas"
+      "label": "VLR.gg - 100 Thieves",
+      "url": "https://www.vlr.gg/team/120/100-thieves"
     },
-    "asOf": "2026-11-27"
+    "asOf": "2026-12-23"
   },
   {
     "id": "varrel-2027",
@@ -1777,14 +1923,74 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "raxcal",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xuna",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ash",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "foxy9",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "jinboong",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "TK9",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Jovi",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2026: Pacific Kickoff",
+        "placement": "11th-12th",
+        "url": "https://www.vlr.gg/event/2683/vct-2026-pacific-kickoff"
+      }
+    ],
     "source": {
-      "label": "Sheep Esports - Kickoff Open Qualifier winners",
-      "url": "https://www.sheepesports.com/en/articles/every-teams-qualified-for-vct-kickoff-through-the-open-qualifiers/en"
+      "label": "VLR.gg - VARREL",
+      "url": "https://www.vlr.gg/team/11229/varrel"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
   },
   {
     "id": "qt-dig-2027",
@@ -1795,14 +2001,75 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "kippei",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "misaya",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yuran",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "meteor",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "tenten",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Relife",
+        "position": "head-coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Japan Season Finals",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/2991/challengers-2026-japan-season-finals"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Japan Split 1",
+        "placement": "3rd-4th",
+        "url": "https://www.vlr.gg/event/2847/challengers-2026-japan-split-1"
+      }
+    ],
     "source": {
-      "label": "Sheep Esports - Kickoff Open Qualifier winners",
-      "url": "https://www.sheepesports.com/en/articles/every-teams-qualified-for-vct-kickoff-through-the-open-qualifiers/en"
+      "label": "VLR.gg - QT DIG∞",
+      "url": "https://www.vlr.gg/team/18299/qt-dig"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
   },
   {
     "id": "xipto-esports-2027",
@@ -1813,14 +2080,80 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "canady",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "doffy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "alert",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "surf",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "endoist",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "ASI",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "PoomOneLove",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Thailand Qualifier 1",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3202/vct-2027-pacific-kickoff-thailand-qualifier-1"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Thailand",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3228/predator-league-2027-thailand"
+      }
+    ],
     "source": {
-      "label": "VLR - SEA Qualifier Playoffs",
-      "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      "label": "VLR.gg - Xipto Esports",
+      "url": "https://www.vlr.gg/team/17167/xipto-esports"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
   },
   {
     "id": "envy-2027",
@@ -1831,14 +2164,69 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "paincakes",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xeppaa",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "exa",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "v1c",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ion",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Stunner",
+        "position": "head-coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3179/vct-2027-america-kickoff-north-america-qualifier-playoffs"
+      }
+    ],
     "source": {
-      "label": "VLR - Red Bull Home Ground 2026",
-      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      "label": "VLR.gg - ENVY",
+      "url": "https://www.vlr.gg/team/427/envy"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
   },
   {
     "id": "yfp-2027",
@@ -1849,14 +2237,87 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "flyuh",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "jerrwin",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "moose",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "notexxd",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "toozy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Ivansk1r",
+        "position": "head-coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3180/vct-2027-america-kickoff-last-chance-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "9th-10th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3179/vct-2027-america-kickoff-north-america-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: North America ACE Stage 2",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/2857/challengers-2026-north-america-ace-stage-2"
+      },
+      {
+        "year": 2026,
+        "event": "FunhaverGG: 2026 WILD//WEST Qualifier 3",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/2881/funhavergg-2026-wild-west-qualifier-3"
+      }
+    ],
     "source": {
-      "label": "VLR - Red Bull Home Ground 2026",
-      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      "label": "VLR.gg - YFP",
+      "url": "https://www.vlr.gg/team/5038/yfp"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
   },
   {
     "id": "shopify-rebellion-black-2027",
@@ -1867,13 +2328,2026 @@
       "name": null,
       "confirmed": false
     },
-    "roster": [],
-    "staff": [],
-    "history": [],
+    "roster": [
+      {
+        "player": "smoke",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "zander",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kyu",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "nismo",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "boni",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "effys",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "oderus",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "Red Bull Home Ground 2026",
+        "placement": "9th-10th",
+        "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3179/vct-2027-america-kickoff-north-america-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCL 26: Americas Last Chance Qualifier",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3063/vcl-26-americas-last-chance-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: North America ACE Stage 3",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/2858/challengers-2026-north-america-ace-stage-3"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: North America ACE Stage 2",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/2857/challengers-2026-north-america-ace-stage-2"
+      }
+    ],
     "source": {
-      "label": "VLR - Red Bull Home Ground 2026",
-      "url": "https://www.vlr.gg/event/3121/red-bull-home-ground-2026"
+      "label": "VLR.gg - Shopify Rebellion Black",
+      "url": "https://www.vlr.gg/team/9353/shopify-rebellion-black"
     },
-    "asOf": "2026-12-14"
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "sharper-esports-2027",
+    "team": "sharper-esports",
+    "status": "open_qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "ptc",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kadoom",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "apinya",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "laz",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "niffy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Leaf",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "MYM",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Psychopath",
+        "position": "analyst",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Last Chance",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Thailand",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3228/predator-league-2027-thailand"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Southeast Asia Split 2",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/2825/challengers-2026-southeast-asia-split-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Sharper Esports",
+      "url": "https://www.vlr.gg/team/623/sharper-esports"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "meatzn-2027",
+    "team": "meatzn",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "swifty",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "reslyde",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "blessed",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "biggiecheese",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "feta",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Iskander",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Landry",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Howie",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Last Chance",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Oceania Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3205/vct-2027-pacific-kickoff-oceania-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Oceania",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3221/predator-league-2027-oceania"
+      },
+      {
+        "year": 2026,
+        "event": "Wave OCE 2026: Breakwater Open",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3096/wave-oce-2026-breakwater-open"
+      },
+      {
+        "year": 2026,
+        "event": "Wave OCE 2026: Rising Tides Split 2",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/2965/wave-oce-2026-rising-tides-split-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - MeatZn",
+      "url": "https://www.vlr.gg/team/22234/meatzn"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "kryon-esports-2027",
+    "team": "kryon-esports",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "kohliii",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "r1sen",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "trinity",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "rinsat",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "dpwhyyy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "jaggi",
+        "role": null,
+        "igl": false,
+        "sub": true,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "p1",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "GodspeedxD",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Last Chance",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3206/vct-2027-pacific-kickoff-south-asia-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: India",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3234/predator-league-2027-india"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Kryon Esports",
+      "url": "https://www.vlr.gg/team/21594/kryon-esports"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "revenant-xspark-2027",
+    "team": "revenant-xspark",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "venka",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "hoax",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "hellff",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "deecee",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "lightningfast",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Last Chance",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3206/vct-2027-pacific-kickoff-south-asia-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: India",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3234/predator-league-2027-india"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: South Asia Split 2",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/2968/challengers-2026-south-asia-split-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Revenant XSpark",
+      "url": "https://www.vlr.gg/team/17180/revenant-xspark"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "fancy-united-esports-2027",
+    "team": "fancy-united-esports",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "f1cio",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "bucute",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "devicehp",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yesican",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "nia",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "twilight",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Kawa",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Vietnam Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3201/vct-2027-pacific-kickoff-vietnam-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Vietnam",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3212/predator-league-2027-vietnam"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Pacific Last Chance Qualifier",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3039/challengers-2026-pacific-last-chance-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Southeast Asia Split 2",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/2825/challengers-2026-southeast-asia-split-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Fancy United Esports",
+      "url": "https://www.vlr.gg/team/4330/fancy-united-esports"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "godx-2027",
+    "team": "godx",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "sushiboys",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "thyy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "foxz",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "krx",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "garnets",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Thailand Qualifier 2",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3209/vct-2027-pacific-kickoff-thailand-qualifier-2"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Thailand Qualifier 1",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3202/vct-2027-pacific-kickoff-thailand-qualifier-1"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Thailand",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3228/predator-league-2027-thailand"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - GODX",
+      "url": "https://www.vlr.gg/team/24631/godx"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "jade-lions-2027",
+    "team": "jade-lions",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "2ge",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "georggyyy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "nexi",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "mojer",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "papi",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Rabbet",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Aryu",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3208/vct-2027-pacific-kickoff-southeast-asia-qualifier-2"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 1",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3203/vct-2027-pacific-kickoff-southeast-asia-qualifier-1"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Southeast Asia Split 2",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/2825/challengers-2026-southeast-asia-split-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Jade Lions",
+      "url": "https://www.vlr.gg/team/22130/jade-lions"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "oasis-gaming-2027",
+    "team": "oasis-gaming",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "hotsauz",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "wild0reoo",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "13rd",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "tesseract",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "marky",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Retrac",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Eraxx",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 1",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3203/vct-2027-pacific-kickoff-southeast-asia-qualifier-1"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Oasis Gaming",
+      "url": "https://www.vlr.gg/team/3136/oasis-gaming"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "team-secret-x-boom-2027",
+    "team": "team-secret-x-boom",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "ncslasher",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "natz",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xan",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "iceyyy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kellys",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Meow",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Indonesia",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3213/predator-league-2027-indonesia"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Team Secret x BOOM",
+      "url": "https://www.vlr.gg/team/25492/team-secret-x-boom"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "m-m-2027",
+    "team": "m-m",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "k1ngkappa",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "valdyn",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "lilo",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "madelyn",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "artaa",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Indonesia Qualifier",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3204/vct-2027-pacific-kickoff-indonesia-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - M&M",
+      "url": "https://www.vlr.gg/team/26034/m-m"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "murash-gaming-2027",
+    "team": "murash-gaming",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "mrtenzouez",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "honeybunny",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xdll",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "seoldam",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "caedye",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Reita",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "mltdwn",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Lefiedot",
+        "position": "analyst",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Murash Gaming",
+      "url": "https://www.vlr.gg/team/11490/murash-gaming"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "scarz-2027",
+    "team": "scarz",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "gray",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yamahamu",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kellan",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "sacrifice",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yamadatarono1",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "thiefy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "hatty",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Art",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Norisen",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - SCARZ",
+      "url": "https://www.vlr.gg/team/282/scarz"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "reject-2027",
+    "team": "reject",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "yoshiii",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "dep",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "pkm",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "brian",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "jremy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Egi",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Bullco",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "shuu",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Japan Season Finals",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/2991/challengers-2026-japan-season-finals"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - REJECT",
+      "url": "https://www.vlr.gg/team/104/reject"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "detonation-focusme-2027",
+    "team": "detonation-focusme",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "minty",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "popogachi",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "suggest",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "lakia",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "gyen",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Enza",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Novady",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Mocchan",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2026: Pacific Stage 1",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/2775/vct-2026-pacific-stage-1"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2026: Pacific Kickoff",
+        "placement": "5th",
+        "url": "https://www.vlr.gg/event/2683/vct-2026-pacific-kickoff"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - DetonatioN FocusMe",
+      "url": "https://www.vlr.gg/team/278/detonation-focusme"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "fennel-2027",
+    "team": "fennel",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "magnyi",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "hals",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "joxjo",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "muto",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yutaro",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Euler",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "sieg",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Japan Season Finals",
+        "placement": "3rd-4th",
+        "url": "https://www.vlr.gg/event/2991/challengers-2026-japan-season-finals"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - FENNEL",
+      "url": "https://www.vlr.gg/team/2934/fennel"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "amenochihare-2027",
+    "team": "amenochihare",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "sayu",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yurimu",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "yuki",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ayuta",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kellsea",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Predator League 2027: Japan",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3214/predator-league-2027-japan"
+      },
+      {
+        "year": 2026,
+        "event": "Kirihana Academy Cup vol.2",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3157/kirihana-academy-cup-vol-2"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - amenochihare",
+      "url": "https://www.vlr.gg/team/23648/amenochihare"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "lft-2027",
+    "team": "lft",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "fukuken",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "winnable",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "anthem",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "medusa",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "tennn",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ryota",
+        "role": null,
+        "igl": false,
+        "sub": true,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - LFT",
+      "url": "https://www.vlr.gg/team/25539/lft"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "nongshim-redforce-2027",
+    "team": "nongshim-redforce",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "rb",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xross",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "udotan",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "francis",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ivy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "woohyun",
+        "role": null,
+        "igl": false,
+        "sub": true,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "SilKanoN",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "Persia",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "Hype",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Valorant Champions 2026",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/2766/valorant-champions-2026"
+      },
+      {
+        "year": 2026,
+        "event": "Esports World Cup 2026",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/2952/esports-world-cup-2026"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Nongshim RedForce",
+      "url": "https://www.vlr.gg/team/11060/nongshim-redforce"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "not-outdone-anywhere-2027",
+    "team": "not-outdone-anywhere",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "athan",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "fr1ght",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "annyeon",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ramgi",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xizen",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "OD",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "rolex",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Not Outdone Anywhere",
+      "url": "https://www.vlr.gg/team/25602/not-outdone-anywhere"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "kiwoom-drx-2027",
+    "team": "kiwoom-drx",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "yong",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "winter",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "flicker",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "xons",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "apex",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ngen",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "glow",
+        "position": "head-coach",
+        "status": "official"
+      },
+      {
+        "handle": "xeta",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2026: Pacific Stage 1",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/2775/vct-2026-pacific-stage-1"
+      },
+      {
+        "year": 2026,
+        "event": "VCT 2026: Pacific Kickoff",
+        "placement": "6th",
+        "url": "https://www.vlr.gg/event/2683/vct-2026-pacific-kickoff"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - KIWOOM DRX",
+      "url": "https://www.vlr.gg/team/8185/kiwoom-drx"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "tobe-gaming-2027",
+    "team": "tobe-gaming",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "zayce",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "fric",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "shu",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "cloudy",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "ryan",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "Kleine",
+        "position": "coach",
+        "status": "official"
+      },
+      {
+        "handle": "OnbusH",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - ToBe Gaming",
+      "url": "https://www.vlr.gg/team/25209/tobe-gaming"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "30-attack-2027",
+    "team": "30-attack",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "kobra",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "051",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "anna",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "midro",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "vape",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "5th-6th",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - 30 Attack",
+      "url": "https://www.vlr.gg/team/25624/30-attack"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "for-you-2027",
+    "team": "for-you",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "dana",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "jiha",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "haemul",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "kitsch",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "beom",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - For You",
+      "url": "https://www.vlr.gg/team/25979/for-you"
+    },
+    "asOf": "2026-12-23"
+  },
+  {
+    "id": "dplus-esports-2027",
+    "team": "dplus-esports",
+    "status": "qualifier",
+    "partnerSince": null,
+    "capsule": {
+      "name": null,
+      "confirmed": false
+    },
+    "roster": [
+      {
+        "player": "kally",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "wolverine",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "flora",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "estrella",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      },
+      {
+        "player": "hermes",
+        "role": null,
+        "igl": false,
+        "sub": false,
+        "status": "official"
+      }
+    ],
+    "staff": [
+      {
+        "handle": "peri",
+        "position": "coach",
+        "status": "official"
+      }
+    ],
+    "history": [
+      {
+        "year": 2026,
+        "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+        "placement": "7th-8th",
+        "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Korea WDG Split 2",
+        "placement": "3rd",
+        "url": "https://www.vlr.gg/event/2973/challengers-2026-korea-wdg-split-2"
+      },
+      {
+        "year": 2026,
+        "event": "Challengers 2026: Korea WDG Split 1",
+        "placement": "4th",
+        "url": "https://www.vlr.gg/event/2830/challengers-2026-korea-wdg-split-1"
+      }
+    ],
+    "source": {
+      "label": "VLR.gg - Dplus Esports",
+      "url": "https://www.vlr.gg/team/11348/dplus-esports"
+    },
+    "asOf": "2026-12-23"
   }
 ]

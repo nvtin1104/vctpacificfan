@@ -16,6 +16,17 @@ const LOGO_DIR = path.resolve('public/images/teams');
 const DELAY_MS = 2000;
 const LOGO_SIZE = 512;
 
+// Riot's Kickoff qualifier graphics for teams without VLR icons or Liquipedia pages.
+const RIOT_LOGOS = {
+  // https://valorantesports.com/en-US/event/117438613189942370
+  godx: '1796561594190_godx-Photoroom.png',
+  'm-m': '1796561458674_mnm-Photoroom.png',
+  // https://valorantesports.com/en-US/event/117438608767062011/stage/117438608767455228
+  lft: '1795962546950_lft_w.png',
+  // https://valorantesports.com/en-US/event/117438590217346078/stage/117438606311021601
+  '30-attack': '1795770265207_30ALOGOW1.png',
+};
+
 /** Fallback VLR team ids when Liquipedia infobox omits |vlr=. */
 const VLR_IDS = {
   fnatic: '2593',
@@ -133,6 +144,10 @@ async function download(url) {
 }
 
 async function syncTeam(team) {
+  const riotLogo = RIOT_LOGOS[team.id];
+  if (riotLogo) {
+    return saveLogo(team, `https://static.lolesports.com/teams/${riotLogo}`, 'Riot Games');
+  }
   const lpUrl = team.socials?.liquipedia;
   if (!lpUrl) {
     console.log(`- ${team.id}: skipped (no socials.liquipedia)`);
@@ -190,6 +205,10 @@ async function syncTeam(team) {
     return changed;
   }
 
+  return saveLogo(team, sourceUrl, sourceLabel);
+}
+
+async function saveLogo(team, sourceUrl, sourceLabel) {
   const raw = await download(sourceUrl);
   const normalized = await normalizeLogo(raw);
   mkdirSync(LOGO_DIR, { recursive: true });
@@ -197,10 +216,7 @@ async function syncTeam(team) {
   writeFileSync(path.join(LOGO_DIR, filename), normalized);
 
   const logoPath = `/images/teams/${filename}`;
-  if (team.logo !== logoPath) {
-    team.logo = logoPath;
-    changed = true;
-  }
+  team.logo = logoPath;
   // Always rewrite file → treat as update for logging.
   const meta = await sharp(normalized).metadata();
   console.log(`- ${team.id}: logo ${logoPath} ${meta.width}x${meta.height} from ${sourceLabel}`);

@@ -71,7 +71,7 @@ const teams = defineCollection({
     orgRegion: z.enum(['PAC', 'EMEA', 'AMER', 'CN']).default('PAC'),
     country: z.string().length(2),
     colors: z.object({ primary: z.string(), secondary: z.string() }),
-    socials: z.object({ liquipedia: z.url().optional(), x: z.url().optional(), youtube: z.url().optional(), website: z.url().optional() }),
+    socials: z.object({ vlr: z.url().optional(), liquipedia: z.url().optional(), x: z.url().optional(), youtube: z.url().optional(), website: z.url().optional() }),
   }),
 });
 
@@ -104,7 +104,7 @@ const rosters = defineCollection({
   schema: z.object({
     season,
     team: reference('teams'),
-    status: z.enum(['partner', 'open_qualifier', 'invited']),
+    status: z.enum(['partner', 'open_qualifier', 'qualifier', 'invited']),
     partnerSince: z.number().int().nullable(),
     capsule: z.object({ name: z.string().nullable(), confirmed: z.boolean() }),
     roster: z.array(

@@ -16,6 +16,7 @@ const t = useT(lang, { year });
 const entries = await teamsOf(year);
 const partners = entries.filter(x => x.roster.data.status === 'partner');
 const qualified = entries.filter(x => x.roster.data.status === 'open_qualifier');
+const qualifierTeams = entries.filter(x => x.roster.data.status === 'qualifier').map(x => x.team);
 const invitedFromRosters = entries.filter(x => x.roster.data.status === 'invited').map(x => x.team);
 const rosterIds = new Set(entries.map(x => x.team.id));
 const { team: teamMap } = await db();
@@ -27,7 +28,7 @@ const qualifier = await firstOfKind(year, 'kickoff-qualifier');
 const openTotal = kickoff ? kickoff.data.slots.filter(s => !s.team || qualified.some(q => q.team.id === s.team?.id)).length : 0;
 const openLeft = Math.max(0, openTotal - qualified.length);
 const path = seasonPath(year, 'teams');
-const allTeamItems = [...partners.map(x => x.team), ...qualified.map(x => x.team), ...international].map(tm => ({
+const allTeamItems = [...partners.map(x => x.team), ...qualified.map(x => x.team), ...international, ...qualifierTeams].map(tm => ({
   name: tm.data.name,
   path: `/teams/${tm.id}`,
 }));
@@ -123,13 +124,13 @@ const allTeamItems = [...partners.map(x => x.team), ...qualified.map(x => x.team
     }
 
     {
-      international.length > 0 && (
+      [{ title: t('teams.international'), teams: international }, { title: t('teams.qualifierTeams'), teams: qualifierTeams }].map(({ title, teams }) => teams.length > 0 && (
         <>
           <h2 class="heading mb-5 mt-12 text-xl">
-            {t('teams.international')} <span class="tabular-nums text-base text-muted">{international.length}</span>
+            {title} <span class="tabular-nums text-base text-muted">{teams.length}</span>
           </h2>
           <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {international.map(team => (
+            {teams.map(team => (
               <li>
                 <a href={localePath(lang, `/teams/${team.id}`)} class="panel flex h-full flex-col gap-4 p-5">
                   <div class="flex items-center justify-between">
@@ -145,7 +146,7 @@ const allTeamItems = [...partners.map(x => x.team), ...qualified.map(x => x.team
             ))}
           </ul>
         </>
-      )
+      ))
     }
   </div>
 </BaseLayout>
