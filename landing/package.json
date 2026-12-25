@@ -13,7 +13,7 @@
     "build": "astro check && astro build",
     "preview": "astro preview --host",
     "deploy": "pnpm deploy:cf",
-    "deploy:cf": "pnpm build && pnpm test:seo && npx --yes wrangler pages deploy dist --project-name vctpacificfan --branch main"
+    "deploy:cf": "pnpm test && pnpm build && pnpm test:seo && npx --yes wrangler pages deploy dist --project-name vctpacificfan --branch main"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
