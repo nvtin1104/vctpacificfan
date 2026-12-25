@@ -1,37 +1,40 @@
 ---
 import { LayoutGrid } from '@lucide/astro';
-import { localePath, useT, type Lang } from '../../i18n';
-import { GAME_PAGES, gamePath, type GamePage } from '../../lib/games';
+import { localePath, stripLang, useT, type Lang } from '../../i18n';
+import { GAME_PAGES, gamePath } from '../../lib/games';
 import GameIcon from './GameIcon.astro';
 
 interface Props {
   lang: Lang;
-  current?: GamePage;
 }
-const { lang, current } = Astro.props;
+const { lang } = Astro.props;
 const t = useT(lang);
-const item = 'flex shrink-0 items-center gap-2 border-b-2 border-transparent px-3 py-3 text-sm font-semibold text-muted hover:text-white aria-[current=page]:border-crimson aria-[current=page]:text-white';
+const path = stripLang(Astro.url.pathname);
+// A tab bar on phones and tablets, a side list from lg up.
+const item =
+  'flex shrink-0 items-center gap-2 border-b-2 border-transparent px-3 py-3 text-sm font-semibold text-muted hover:text-white aria-[current=page]:border-crimson aria-[current=page]:text-white lg:gap-3 lg:rounded lg:border-b-0 lg:border-l-2 lg:hover:bg-surface-2 lg:aria-[current=page]:bg-surface-2';
 ---
 
-<nav class="border-b border-line bg-carbon" aria-label={t('games.title')}>
-  <div data-games-nav class="wrap relative flex gap-1 overflow-x-auto [scrollbar-width:none]">
-    <a href={localePath(lang, '/games')} class={item} aria-current={current ? undefined : 'page'}>
-      <LayoutGrid class="size-4" aria-hidden="true" />{t('nav.games')}
+<nav class="border-b border-line bg-carbon lg:sticky lg:top-14 lg:h-[calc(100dvh-3.5rem)] lg:overflow-y-auto lg:border-b-0 lg:border-r" aria-label={t('games.title')}>
+  <div data-games-nav class="relative flex gap-1 overflow-x-auto px-4 [scrollbar-width:none] md:px-8 lg:flex-col lg:px-3 lg:py-4">
+    <a href={localePath(lang, '/games')} class={item} aria-current={path === '/games' ? 'page' : undefined}>
+      <LayoutGrid class="size-4 lg:size-5" aria-hidden="true" />{t('nav.games')}
     </a>
     {
       GAME_PAGES.map(page => (
-        <a href={localePath(lang, gamePath(page))} class={item} aria-current={page === current ? 'page' : undefined}>
-          <GameIcon page={page} class="size-4" />
+        <a href={localePath(lang, gamePath(page))} class:list={[item, page === 'skins' && 'lg:mt-3']} aria-current={path === gamePath(page) ? 'page' : undefined}>
+          <GameIcon page={page} class="size-4 lg:size-5" />
           {t(`games.list.${page}.name`)}
+          {page !== 'skins' && (
+            <span hidden data-nav-state={page} data-started={t('games.today.started')} data-won={t('games.today.won')} data-lost={t('games.today.lost')}>
+              <span class="sr-only" />
+            </span>
+          )}
         </a>
       ))
     }
   </div>
 </nav>
-
 <script>
-  // On phones the current game may sit outside the visible part of the bar.
-  const bar = document.querySelector<HTMLElement>('[data-games-nav]');
-  const current = bar?.querySelector<HTMLElement>('[aria-current]');
-  if (bar && current) bar.scrollLeft = current.offsetLeft - (bar.clientWidth - current.offsetWidth) / 2;
+  import '../../scripts/games/nav';
 </script>

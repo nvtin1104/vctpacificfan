@@ -1,5 +1,4 @@
 ---
-import GamesNav from '../../../components/games/GamesNav.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { LOCALES, localePath, useT, type Lang } from '../../../i18n';
 import { GAMES, gamePath, uiStrings, type GamePage } from '../../../lib/games';
@@ -23,13 +22,12 @@ const tab = 'btn cursor-pointer border border-line text-muted hover:text-white a
   title={title}
   description={description}
   ogImage={ogImagePath('game', game)}
-  ticker={false}
+  shell="games"
   jsonLd={[
     gameLd({ site: Astro.site, lang, path, name: title, description }),
     breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path: '/games' }, { name, path }], Astro.site, lang),
   ]}
 >
-  <GamesNav lang={lang} current={game} />
   <div class="wrap py-6">
     <div class:list={['mx-auto', game === 'classic' ? 'max-w-5xl' : 'max-w-2xl']}>
       <h1 class="heading text-2xl md:text-3xl">{title}</h1>
@@ -58,7 +56,6 @@ const tab = 'btn cursor-pointer border border-line text-muted hover:text-white a
           <p class="text-center text-xs tabular-nums text-muted" data-slot="countdown"></p>
         </div>
       </div>
-      <p class="mt-8 text-center text-xs text-muted">{t('games.rights')}</p>
     </div>
   </div>
   <script type="application/json" id="games-i18n" is:inline set:html={uiStrings(lang)} />

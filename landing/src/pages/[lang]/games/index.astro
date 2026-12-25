@@ -1,7 +1,6 @@
 ---
 import { Flame } from '@lucide/astro';
 import GameIcon from '../../../components/games/GameIcon.astro';
-import GamesNav from '../../../components/games/GamesNav.astro';
 import SectionTitle from '../../../components/ui/SectionTitle.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { langPaths, localePath, useT, type Lang } from '../../../i18n';
@@ -22,7 +21,7 @@ const states = { open: t('games.today.open'), started: t('games.today.started'),
   title={t('seo.gamesTitle')}
   description={t('seo.gamesDescription')}
   ogImage={ogImagePath('game', 'index')}
-  ticker={false}
+  shell="games"
   jsonLd={[
     collectionPageLd({
       site: Astro.site,
@@ -35,10 +34,9 @@ const states = { open: t('games.today.open'), started: t('games.today.started'),
     breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path }], Astro.site, lang),
   ]}
 >
-  <GamesNav lang={lang} />
-  <div class="wrap py-10">
+  <div class="wrap py-8">
     <SectionTitle as="h1" title={t('games.title')} lead={t('games.lead')} />
-    <ul class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <ul class="grid gap-4 sm:grid-cols-2 2xl:grid-cols-4">
       {
         GAMES.map(page => (
           <li>
@@ -71,7 +69,6 @@ const states = { open: t('games.today.open'), started: t('games.today.started'),
       </span>
     </a>
     <p class="mt-8 text-xs text-muted">{t('games.dataNote', { skins: skinCount, collections: collectionCount, version: skinsVersion, date: skinsAsOf })}</p>
-    <p class="mt-1 text-xs text-muted">{t('games.rights')}</p>
   </div>
   <script>
     import '../../../scripts/games/lobby';

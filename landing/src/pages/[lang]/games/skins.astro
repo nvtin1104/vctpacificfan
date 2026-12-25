@@ -1,5 +1,4 @@
 ---
-import GamesNav from '../../../components/games/GamesNav.astro';
 import SectionTitle from '../../../components/ui/SectionTitle.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { langPaths, useT, type Lang } from '../../../i18n';
@@ -22,10 +21,9 @@ const name = t('games.list.skins.name');
   title={t('seo.game.skinsTitle')}
   description={t('seo.game.skinsDescription')}
   ogImage={ogImagePath('game', 'skins')}
-  ticker={false}
+  shell="games"
   jsonLd={[breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path: '/games' }, { name, path }], Astro.site, lang)]}
 >
-  <GamesNav lang={lang} current="skins" />
   <div class="wrap py-8" id="library" data-src={`/data/skins-${lang}.json`}>
     <SectionTitle as="h1" title={name} lead={t('games.dataNote', { skins: skinCount, collections: collectionCount, version: skinsVersion, date: skinsAsOf })} />
     <form class="grid gap-2 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
@@ -58,7 +56,6 @@ const name = t('games.list.skins.name');
     <div class="mt-6 text-center">
       <button type="button" class="btn btn-ghost cursor-pointer" data-slot="more" hidden>{t('games.ui.more')}</button>
     </div>
-    <p class="mt-8 text-xs text-muted">{t('games.rights')}</p>
   </div>
   <script type="application/json" id="games-i18n" is:inline set:html={uiStrings(lang)} />
   <script>

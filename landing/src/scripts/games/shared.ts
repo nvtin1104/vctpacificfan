@@ -1,5 +1,5 @@
 // Browser helpers shared by the lobby, the games and the skin library.
-import { EMPTY_STATS, type GameData, type GameId, type IconRef, type Stats } from './engine';
+import { EMPTY_STATS, dayKey, type GameData, type GameId, type IconRef, type Stats } from './engine';
 
 const MEDIA = 'https://media.valorant-api.com';
 export const skinImage = (chroma: string) => `${MEDIA}/weaponskinchromas/${chroma}/fullrender.png`;
@@ -45,10 +45,19 @@ export function load(game: GameId): Saved {
   }
 }
 
+/** Where a game stands today, for the lobby cards and the navigation. */
+export function todayState(game: GameId): 'open' | 'started' | 'won' | 'lost' {
+  const saved = load(game);
+  if (saved.day !== dayKey(Date.now())) return 'open';
+  if (saved.state !== 'playing') return saved.state;
+  return saved.guesses.length ? 'started' : 'open';
+}
+
 export function save(game: GameId, value: Saved) {
   try {
     localStorage.setItem(key(game), JSON.stringify(value));
   } catch {
     // Private mode or full storage: the game still works, it just is not remembered.
   }
+  document.dispatchEvent(new Event('vct:game-saved'));
 }

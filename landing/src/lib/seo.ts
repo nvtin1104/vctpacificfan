@@ -58,7 +58,7 @@ export type PageMeta = {
   ogImageAlt?: string;
   modifiedTime?: string;
   noindex?: boolean;
-  /** Set to false to leave out the season strip under the header. */
-  ticker?: boolean;
+  /** `games` swaps the tournament header, season strip and footer for the games area's own frame. */
+  shell?: 'site' | 'games';
   jsonLd?: Record<string, unknown>[];
 };
