@@ -371,6 +371,12 @@
     "history": [
       {
         "year": 2026,
+        "event": "Gwangju Esports Series Asia 2026 (Team Korea)",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+      },
+      {
+        "year": 2026,
         "event": "Radiant International Invitational 2026",
         "placement": "5th",
         "url": "https://www.vlr.gg/event/3251/radiant-international-invitational-2026"
@@ -435,7 +441,7 @@
       "label": "VLR.gg - Gen.G Esports",
       "url": "https://www.vlr.gg/team/17/gen-g"
     },
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-26"
   },
   {
     "id": "t1-2027",
@@ -770,6 +776,12 @@
     "history": [
       {
         "year": 2026,
+        "event": "Gwangju Esports Series Asia 2026 (Team Asia)",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+      },
+      {
+        "year": 2026,
         "event": "VCT 2026: Pacific Stage 2",
         "placement": "9th - 12th",
         "url": "https://liquipedia.net/valorant/VCT/2026/Pacific_League/Stage_2"
@@ -839,7 +851,7 @@
       "label": "VLR.gg - Rex Regum Qeon",
       "url": "https://www.vlr.gg/team/878/rex-regum-qeon"
     },
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-26"
   },
   {
     "id": "full-sense-2027",
@@ -2048,6 +2060,12 @@
     "history": [
       {
         "year": 2026,
+        "event": "Gwangju Esports Series Asia 2026 (Team Asia)",
+        "placement": "2nd",
+        "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+      },
+      {
+        "year": 2026,
         "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
         "placement": "1st",
         "url": "https://www.vlr.gg/event/3210/vct-2027-pacific-kickoff-japan-qualifier"
@@ -2069,7 +2087,7 @@
       "label": "VLR.gg - QT DIG∞",
       "url": "https://www.vlr.gg/team/18299/qt-dig"
     },
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-26"
   },
   {
     "id": "xipto-esports-2027",
@@ -3891,6 +3909,12 @@
     "history": [
       {
         "year": 2026,
+        "event": "Gwangju Esports Series Asia 2026 (Team Korea)",
+        "placement": "1st",
+        "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+      },
+      {
+        "year": 2026,
         "event": "VCT 2027: Pacific Kickoff - Korea Qualifier",
         "placement": "2nd",
         "url": "https://www.vlr.gg/event/3211/vct-2027-pacific-kickoff-korea-qualifier"
@@ -3912,7 +3936,7 @@
       "label": "VLR.gg - Nongshim RedForce",
       "url": "https://www.vlr.gg/team/11060/nongshim-redforce"
     },
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-26"
   },
   {
     "id": "not-outdone-anywhere-2027",

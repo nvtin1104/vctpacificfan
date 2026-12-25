@@ -1671,6 +1671,102 @@
     ]
   },
   {
+    "id": "gwangju-esports-series-asia-2026",
+    "name": "Gwangju Esports Series Asia 2026",
+    "shortName": "GES Asia",
+    "kind": "offseason",
+    "tier": 3,
+    "region": "PAC",
+    "location": {
+      "city": {
+        "vi": "Gwangju",
+        "en": "Gwangju",
+        "ko": "Gwangju",
+        "ja": "Gwangju"
+      },
+      "country": "KR",
+      "venue": "Gwangju Esports Arena"
+    },
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-20",
+    "datesConfirmed": true,
+    "status": "completed",
+    "format": {
+      "summary": {
+        "vi": "OFF//SEASON tại Gwangju, 19-20/12. Bốn trận Bo3 giữa Team Korea (Gen.G, Nongshim RedForce) và Team Asia (Rex Regum Qeon, QT DIG). Team Korea thắng chung cuộc 3-1: Gen.G thắng cả hai trận, Nongshim thua RRQ 1-2 rồi thắng QT DIG 2-0.",
+        "en": "OFF//SEASON in Gwangju, Dec 19-20. Four Bo3 matches between Team Korea (Gen.G, Nongshim RedForce) and Team Asia (Rex Regum Qeon, QT DIG). Team Korea won 3-1 overall: Gen.G won both matches, while Nongshim lost 1-2 to RRQ and beat QT DIG 2-0.",
+        "ko": "광주 OFF//SEASON, 12/19-20. 팀 코리아(Gen.G, 농심 레드포스)와 팀 아시아(Rex Regum Qeon, QT DIG)의 Bo3 4경기. 팀 코리아가 종합 3-1로 승리: Gen.G는 2승, 농심은 RRQ에 1-2로 패한 뒤 QT DIG를 2-0으로 제압.",
+        "ja": "光州でのOFF//SEASON、12/19-20。Team Korea（Gen.G、Nongshim RedForce）とTeam Asia（Rex Regum Qeon、QT DIG）によるBo3の4試合。Team Koreaが通算3-1で勝利。Gen.Gは2勝、NongshimはRRQに1-2で敗れた後、QT DIGに2-0で勝利。"
+      },
+      "teams": 4,
+      "confirmed": true
+    },
+    "prizePool": null,
+    "slots": [
+      {
+        "team": "gen-g",
+        "from": null,
+        "label": {
+          "vi": "Team Korea",
+          "en": "Team Korea",
+          "ko": "팀 코리아",
+          "ja": "Team Korea"
+        }
+      },
+      {
+        "team": "nongshim-redforce",
+        "from": null,
+        "label": {
+          "vi": "Team Korea",
+          "en": "Team Korea",
+          "ko": "팀 코리아",
+          "ja": "Team Korea"
+        }
+      },
+      {
+        "team": "rex-regum-qeon",
+        "from": null,
+        "label": {
+          "vi": "Team Asia",
+          "en": "Team Asia",
+          "ko": "팀 아시아",
+          "ja": "Team Asia"
+        }
+      },
+      {
+        "team": "qt-dig",
+        "from": null,
+        "label": {
+          "vi": "Team Asia",
+          "en": "Team Asia",
+          "ko": "팀 아시아",
+          "ja": "Team Asia"
+        }
+      }
+    ],
+    "qualifiesTo": [],
+    "description": {
+      "vi": "Giải giao hữu Hàn Quốc đấu châu Á tại Gwangju, có ba đội dự Pacific Kickoff 2027: Gen.G, Rex Regum Qeon và QT DIG.",
+      "en": "Korea vs Asia showmatch series in Gwangju featuring three Pacific Kickoff 2027 teams: Gen.G, Rex Regum Qeon and QT DIG.",
+      "ko": "광주에서 열린 한국 대 아시아 이벤트 대회. 2027 퍼시픽 킥오프 출전팀 Gen.G, Rex Regum Qeon, QT DIG가 참가했습니다.",
+      "ja": "光州で開催された韓国対アジアのイベント大会。Pacific Kickoff 2027出場のGen.G、Rex Regum Qeon、QT DIGが参加。"
+    },
+    "sources": [
+      {
+        "label": "VLR.gg - Gwangju Esports Series Asia 2026",
+        "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+      },
+      {
+        "label": "Liquipedia - Gwangju Esports Series Asia 2026",
+        "url": "https://liquipedia.net/valorant/Gwangju_Esports_Series/Asia/2026"
+      },
+      {
+        "label": "Sheep Esports - Team Korea wins Gwangju Esports Series Asia 2026",
+        "url": "https://www.sheepesports.com/en/articles/team-korea-wins-gwangju-esports-series-asia-2026/en"
+      }
+    ]
+  },
+  {
     "id": "predator-league-2027",
     "name": "APAC Predator League 2027",
     "shortName": "Predator League",
@@ -1685,30 +1781,91 @@
         "ja": "ホーチミン"
       },
       "country": "VN",
-      "venue": null
+      "venue": "Phu Tho Stadium"
     },
     "startDate": "2026-11-01",
-    "endDate": "2027-01-10",
-    "datesConfirmed": false,
+    "endDate": "2027-01-11",
+    "datesConfirmed": true,
     "status": "ongoing",
     "format": {
       "summary": {
-        "vi": "Vòng loại quốc gia (11-12/2026) đã xong ở nhiều khu vực; Grand Finals APAC dự kiến đầu tháng 1/2027 tại TP.HCM (VALORANT + LoL).",
-        "en": "National qualifiers (Nov-Dec 2026) are done in several regions; APAC Grand Finals are expected in early January 2027 in Ho Chi Minh City (VALORANT + LoL).",
-        "ko": "여러 지역 국가 예선(2026년 11~12월) 종료. APAC 그랜드 파이널은 2027년 1월 초 호치민 예정(VALORANT + LoL).",
-        "ja": "各国予選（2026年11〜12月）は複数地域で終了。APACグランドファイナルは2027年1月上旬にホーチミン予定（VALORANT + LoL）。"
+        "vi": "Grand Finals APAC diễn ra 4-11/1/2027 tại TP.HCM, tổng giải thưởng $120,000 cho cả VALORANT và LoL. Ngoài sáu đội trong danh sách, các đội đi tiếp từ vòng loại quốc gia gồm: GodLike Esports (Ấn Độ), Original Gaming (Việt Nam), SHERPA (Hàn Quốc), TEAM Z (Nhật Bản), Bonkers (châu Đại Dương), orgless (Malaysia), Zem Nothing Syndicate (Singapore), MIO AHP (Mông Cổ).",
+        "en": "The APAC Grand Finals run Jan 4-11, 2027 in Ho Chi Minh City, with a $120,000 total prize pool across VALORANT and LoL. Besides the six teams listed, national qualifiers also sent through: GodLike Esports (India), Original Gaming (Vietnam), SHERPA (Korea), TEAM Z (Japan), Bonkers (Oceania), orgless (Malaysia), Zem Nothing Syndicate (Singapore), MIO AHP (Mongolia).",
+        "ko": "APAC 그랜드 파이널은 2027년 1월 4-11일 호치민에서 열리며, 총상금은 VALORANT와 LoL 합산 $120,000입니다. 목록의 6팀 외 국가 예선 통과 팀: GodLike Esports (인도), Original Gaming (베트남), SHERPA (한국), TEAM Z (일본), Bonkers (오세아니아), orgless (말레이시아), Zem Nothing Syndicate (싱가포르), MIO AHP (몽골).",
+        "ja": "APACグランドファイナルは2027年1月4-11日にホーチミンで開催、賞金総額はVALORANTとLoLの合計で$120,000。一覧の6チームのほか、各国予選の通過チームはGodLike Esports (インド), Original Gaming (ベトナム), SHERPA (韓国), TEAM Z (日本), Bonkers (オセアニア), orgless (マレーシア), Zem Nothing Syndicate (シンガポール), MIO AHP (モンゴル)。"
       },
       "teams": null,
       "confirmed": false
     },
     "prizePool": null,
-    "slots": [],
+    "slots": [
+      {
+        "team": "xipto-esports",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Thái Lan",
+          "en": "Thailand Qualifier",
+          "ko": "태국 예선",
+          "ja": "タイ予選"
+        }
+      },
+      {
+        "team": "fancy-united-esports",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Việt Nam",
+          "en": "Vietnam Qualifier",
+          "ko": "베트남 예선",
+          "ja": "ベトナム予選"
+        }
+      },
+      {
+        "team": "team-secret-x-boom",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Indonesia",
+          "en": "Indonesia Qualifier",
+          "ko": "인도네시아 예선",
+          "ja": "インドネシア予選"
+        }
+      },
+      {
+        "team": "oasis-gaming",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Philippines",
+          "en": "Philippines Qualifier",
+          "ko": "필리핀 예선",
+          "ja": "フィリピン予選"
+        }
+      },
+      {
+        "team": "revenant-xspark",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Ấn Độ",
+          "en": "India Qualifier",
+          "ko": "인도 예선",
+          "ja": "インド予選"
+        }
+      },
+      {
+        "team": "kryon-esports",
+        "from": null,
+        "label": {
+          "vi": "Vòng loại Ấn Độ",
+          "en": "India Qualifier",
+          "ko": "인도 예선",
+          "ja": "インド予選"
+        }
+      }
+    ],
     "qualifiesTo": [],
     "description": {
-      "vi": "OFF//SEASON APAC: vòng loại quốc gia tháng 11–12/2026, chung kết khu vực đầu tháng 1/2027 tại Việt Nam.",
-      "en": "APAC OFF//SEASON: national qualifiers in Nov–Dec 2026, regional grand finals in early January 2027 in Vietnam.",
-      "ko": "APAC OFF//SEASON: 2026년 11~12월 국가 예선, 2027년 1월 초 베트남 지역 결승.",
-      "ja": "APAC OFF//SEASON：2026年11〜12月の国内予選、2027年1月上旬にベトナムで地域決勝。"
+      "vi": "OFF//SEASON APAC: vòng loại quốc gia đã xong trong tháng 10-11/2026, chung kết khu vực 4-11/1/2027 tại Nhà thi đấu Phú Thọ, TP.HCM.",
+      "en": "APAC OFF//SEASON: national qualifiers wrapped up in Oct-Nov 2026, regional grand finals Jan 4-11, 2027 at Phu Tho Stadium, Ho Chi Minh City.",
+      "ko": "APAC OFF//SEASON: 2026년 10-11월 국가 예선 종료, 2027년 1월 4-11일 호치민 푸토 경기장에서 지역 결승.",
+      "ja": "APAC OFF//SEASON：2026年10-11月に各国予選が終了、2027年1月4-11日にホーチミンのフートー競技場で地域決勝。"
     },
     "sources": [
       {
@@ -1718,6 +1875,30 @@
       {
         "label": "Liquipedia - BOOM Esports (Predator League Indonesia context)",
         "url": "https://liquipedia.net/valorant/BOOM_Esports"
+      },
+      {
+        "label": "Inven Global - Two Korean representatives confirmed for Predator League 2027",
+        "url": "https://www.invenglobal.com/articles/29069/two-korean-representatives-confirmed-for-predator-league-2027"
+      },
+      {
+        "label": "VLR.gg - Predator League 2027: Thailand",
+        "url": "https://www.vlr.gg/event/3228/predator-league-2027-thailand"
+      },
+      {
+        "label": "VLR.gg - Predator League 2027: Vietnam",
+        "url": "https://www.vlr.gg/event/3212/predator-league-2027-vietnam"
+      },
+      {
+        "label": "VLR.gg - Predator League 2027: India",
+        "url": "https://www.vlr.gg/event/3234/predator-league-2027-india"
+      },
+      {
+        "label": "VLR.gg - Predator League 2027: Korea",
+        "url": "https://www.vlr.gg/event/3242/predator-league-2027-korea"
+      },
+      {
+        "label": "VLR.gg - Predator League 2027: Japan",
+        "url": "https://www.vlr.gg/event/3214/predator-league-2027-japan"
       }
     ]
   }

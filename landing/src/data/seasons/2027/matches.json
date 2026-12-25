@@ -6955,5 +6955,1904 @@
     "veto": null,
     "maps": null,
     "vodUrl": null
+  },
+  {
+    "id": "ges26-ns-rrq",
+    "tournament": "gwangju-esports-series-asia-2026",
+    "section": "group",
+    "round": "day-1",
+    "order": 0,
+    "stage": {
+      "vi": "Hàn Quốc vs châu Á - Ngày 1",
+      "en": "Korea vs Asia - Day 1",
+      "ko": "한국 vs 아시아 - 1일차",
+      "ja": "韓国 vs アジア - 1日目"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-19T14:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "nongshim-redforce",
+        "placeholder": {
+          "vi": "Nongshim RedForce",
+          "en": "Nongshim RedForce",
+          "ko": "Nongshim RedForce",
+          "ja": "Nongshim RedForce"
+        },
+        "score": 1
+      },
+      {
+        "team": "rex-regum-qeon",
+        "placeholder": {
+          "vi": "Rex Regum Qeon",
+          "en": "Rex Regum Qeon",
+          "ko": "Rex Regum Qeon",
+          "ja": "Rex Regum Qeon"
+        },
+        "score": 2
+      }
+    ],
+    "winner": 1,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Lotus",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Bind",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Lotus",
+        "score": [
+          13,
+          7
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Francis",
+            "agent": "Fade",
+            "k": 14,
+            "d": 11,
+            "a": 7,
+            "acs": 207,
+            "adr": 138,
+            "kast": 70,
+            "fk": 1,
+            "player": "francis"
+          },
+          {
+            "team": 0,
+            "handle": "Xross",
+            "agent": "Omen",
+            "k": 15,
+            "d": 11,
+            "a": 2,
+            "acs": 201,
+            "adr": 137,
+            "kast": 80,
+            "fk": 3,
+            "player": "xross"
+          },
+          {
+            "team": 0,
+            "handle": "Ivy",
+            "agent": "Chamber",
+            "k": 16,
+            "d": 14,
+            "a": 2,
+            "acs": 204,
+            "adr": 127,
+            "kast": 60,
+            "fk": 4,
+            "player": "ivy"
+          },
+          {
+            "team": 0,
+            "handle": "Rb",
+            "agent": "Viper",
+            "k": 13,
+            "d": 14,
+            "a": 4,
+            "acs": 182,
+            "adr": 112,
+            "kast": 70,
+            "fk": 1,
+            "player": "rb"
+          },
+          {
+            "team": 0,
+            "handle": "UdoTan",
+            "agent": "Raze",
+            "k": 7,
+            "d": 14,
+            "a": 7,
+            "acs": 124,
+            "adr": 83,
+            "kast": 60,
+            "fk": 3,
+            "player": "udotan"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Viper",
+            "k": 17,
+            "d": 15,
+            "a": 4,
+            "acs": 257,
+            "adr": 168,
+            "kast": 65,
+            "fk": 4,
+            "player": "xffero"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Fade",
+            "k": 12,
+            "d": 12,
+            "a": 6,
+            "acs": 177,
+            "adr": 112,
+            "kast": 75,
+            "fk": 0,
+            "player": "xavi8k"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Vyse",
+            "k": 13,
+            "d": 13,
+            "a": 4,
+            "acs": 186,
+            "adr": 127,
+            "kast": 70,
+            "fk": 0,
+            "player": "autumn"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Omen",
+            "k": 13,
+            "d": 14,
+            "a": 10,
+            "acs": 184,
+            "adr": 137,
+            "kast": 85,
+            "fk": 2,
+            "player": "monyet"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Raze",
+            "k": 9,
+            "d": 11,
+            "a": 3,
+            "acs": 127,
+            "adr": 87,
+            "kast": 65,
+            "fk": 2,
+            "player": "jemkin"
+          }
+        ]
+      },
+      {
+        "map": "Haven",
+        "score": [
+          10,
+          13
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Xross",
+            "agent": "Phoenix",
+            "k": 20,
+            "d": 15,
+            "a": 12,
+            "acs": 252,
+            "adr": 155,
+            "kast": 83,
+            "fk": 2,
+            "player": "xross"
+          },
+          {
+            "team": 0,
+            "handle": "Francis",
+            "agent": "Fade",
+            "k": 16,
+            "d": 14,
+            "a": 11,
+            "acs": 197,
+            "adr": 133,
+            "kast": 78,
+            "fk": 2,
+            "player": "francis"
+          },
+          {
+            "team": 0,
+            "handle": "Rb",
+            "agent": "Omen",
+            "k": 16,
+            "d": 17,
+            "a": 12,
+            "acs": 209,
+            "adr": 129,
+            "kast": 83,
+            "fk": 3,
+            "player": "rb"
+          },
+          {
+            "team": 0,
+            "handle": "Ivy",
+            "agent": "Chamber",
+            "k": 18,
+            "d": 14,
+            "a": 1,
+            "acs": 190,
+            "adr": 120,
+            "kast": 74,
+            "fk": 2,
+            "player": "ivy"
+          },
+          {
+            "team": 0,
+            "handle": "UdoTan",
+            "agent": "Neon",
+            "k": 7,
+            "d": 18,
+            "a": 4,
+            "acs": 96,
+            "adr": 70,
+            "kast": 48,
+            "fk": 2,
+            "player": "udotan"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Cypher",
+            "k": 18,
+            "d": 12,
+            "a": 5,
+            "acs": 211,
+            "adr": 139,
+            "kast": 74,
+            "fk": 3,
+            "player": "xffero"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Neon",
+            "k": 24,
+            "d": 18,
+            "a": 5,
+            "acs": 282,
+            "adr": 173,
+            "kast": 74,
+            "fk": 5,
+            "player": "monyet"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Hush",
+            "k": 17,
+            "d": 18,
+            "a": 8,
+            "acs": 218,
+            "adr": 143,
+            "kast": 74,
+            "fk": 3,
+            "player": "jemkin"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Sova",
+            "k": 10,
+            "d": 15,
+            "a": 8,
+            "acs": 154,
+            "adr": 120,
+            "kast": 74,
+            "fk": 1,
+            "player": "xavi8k"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Omen",
+            "k": 9,
+            "d": 14,
+            "a": 10,
+            "acs": 115,
+            "adr": 73,
+            "kast": 78,
+            "fk": 0,
+            "player": "autumn"
+          }
+        ]
+      },
+      {
+        "map": "Bind",
+        "score": [
+          10,
+          13
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Xross",
+            "agent": "Brimstone",
+            "k": 22,
+            "d": 17,
+            "a": 9,
+            "acs": 267,
+            "adr": 195,
+            "kast": 91,
+            "fk": 3,
+            "player": "xross"
+          },
+          {
+            "team": 0,
+            "handle": "Ivy",
+            "agent": "Chamber",
+            "k": 22,
+            "d": 16,
+            "a": 1,
+            "acs": 256,
+            "adr": 149,
+            "kast": 78,
+            "fk": 5,
+            "player": "ivy"
+          },
+          {
+            "team": 0,
+            "handle": "Rb",
+            "agent": "Viper",
+            "k": 17,
+            "d": 17,
+            "a": 6,
+            "acs": 189,
+            "adr": 103,
+            "kast": 70,
+            "fk": 1,
+            "player": "rb"
+          },
+          {
+            "team": 0,
+            "handle": "Francis",
+            "agent": "Skye",
+            "k": 13,
+            "d": 17,
+            "a": 9,
+            "acs": 163,
+            "adr": 92,
+            "kast": 74,
+            "fk": 1,
+            "player": "francis"
+          },
+          {
+            "team": 0,
+            "handle": "UdoTan",
+            "agent": "Raze",
+            "k": 11,
+            "d": 18,
+            "a": 7,
+            "acs": 144,
+            "adr": 96,
+            "kast": 65,
+            "fk": 1,
+            "player": "udotan"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Fade",
+            "k": 18,
+            "d": 16,
+            "a": 10,
+            "acs": 222,
+            "adr": 144,
+            "kast": 74,
+            "fk": 2,
+            "player": "xavi8k"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Raze",
+            "k": 18,
+            "d": 18,
+            "a": 2,
+            "acs": 212,
+            "adr": 148,
+            "kast": 74,
+            "fk": 2,
+            "player": "autumn"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Brimstone",
+            "k": 18,
+            "d": 20,
+            "a": 12,
+            "acs": 242,
+            "adr": 153,
+            "kast": 74,
+            "fk": 3,
+            "player": "monyet"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Yoru",
+            "k": 16,
+            "d": 16,
+            "a": 5,
+            "acs": 191,
+            "adr": 134,
+            "kast": 61,
+            "fk": 4,
+            "player": "jemkin"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Viper",
+            "k": 15,
+            "d": 15,
+            "a": 5,
+            "acs": 163,
+            "adr": 110,
+            "kast": 70,
+            "fk": 1,
+            "player": "xffero"
+          }
+        ]
+      }
+    ],
+    "vodUrl": null
+  },
+  {
+    "id": "ges26-gen-qtd",
+    "tournament": "gwangju-esports-series-asia-2026",
+    "section": "group",
+    "round": "day-1",
+    "order": 1,
+    "stage": {
+      "vi": "Hàn Quốc vs châu Á - Ngày 1",
+      "en": "Korea vs Asia - Day 1",
+      "ko": "한국 vs 아시아 - 1일차",
+      "ja": "韓国 vs アジア - 1日目"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-19T17:45:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "gen-g",
+        "placeholder": {
+          "vi": "Gen.G Esports",
+          "en": "Gen.G Esports",
+          "ko": "Gen.G Esports",
+          "ja": "Gen.G Esports"
+        },
+        "score": 2
+      },
+      {
+        "team": "qt-dig",
+        "placeholder": {
+          "vi": "QT DIG∞",
+          "en": "QT DIG∞",
+          "ko": "QT DIG∞",
+          "ja": "QT DIG∞"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Bind",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Lotus",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Corrode",
+        "score": [
+          9,
+          13
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Omen",
+            "k": 17,
+            "d": 15,
+            "a": 17,
+            "acs": 229,
+            "adr": 155,
+            "kast": 100,
+            "fk": 1,
+            "player": "mako"
+          },
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Waylay",
+            "k": 18,
+            "d": 17,
+            "a": 6,
+            "acs": 240,
+            "adr": 169,
+            "kast": 77,
+            "fk": 6,
+            "player": "ray"
+          },
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Sage",
+            "k": 17,
+            "d": 16,
+            "a": 8,
+            "acs": 227,
+            "adr": 158,
+            "kast": 77,
+            "fk": 3,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Hush",
+            "k": 18,
+            "d": 18,
+            "a": 6,
+            "acs": 227,
+            "adr": 157,
+            "kast": 82,
+            "fk": 2,
+            "player": "t3xture"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Fade",
+            "k": 14,
+            "d": 17,
+            "a": 16,
+            "acs": 188,
+            "adr": 118,
+            "kast": 86,
+            "fk": 0,
+            "player": "dambi"
+          },
+          {
+            "team": 1,
+            "handle": "TenTen",
+            "agent": "Neon",
+            "k": 23,
+            "d": 17,
+            "a": 7,
+            "acs": 298,
+            "adr": 198,
+            "kast": 77,
+            "fk": 2,
+            "player": "tenten"
+          },
+          {
+            "team": 1,
+            "handle": "Kippei",
+            "agent": "Omen",
+            "k": 23,
+            "d": 17,
+            "a": 15,
+            "acs": 303,
+            "adr": 188,
+            "kast": 82,
+            "fk": 1,
+            "player": "kippei"
+          },
+          {
+            "team": 1,
+            "handle": "Meteor",
+            "agent": "Chamber",
+            "k": 16,
+            "d": 16,
+            "a": 2,
+            "acs": 209,
+            "adr": 149,
+            "kast": 68,
+            "fk": 2,
+            "player": "meteor"
+          },
+          {
+            "team": 1,
+            "handle": "Misaya",
+            "agent": "Fade",
+            "k": 11,
+            "d": 18,
+            "a": 12,
+            "acs": 141,
+            "adr": 82,
+            "kast": 73,
+            "fk": 1,
+            "player": "misaya"
+          },
+          {
+            "team": 1,
+            "handle": "yuran",
+            "agent": "Sage",
+            "k": 10,
+            "d": 16,
+            "a": 4,
+            "acs": 130,
+            "adr": 74,
+            "kast": 59,
+            "fk": 4,
+            "player": "yuran"
+          }
+        ]
+      },
+      {
+        "map": "Bind",
+        "score": [
+          13,
+          5
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Jett",
+            "k": 21,
+            "d": 6,
+            "a": 4,
+            "acs": 306,
+            "adr": 182,
+            "kast": 78,
+            "fk": 4,
+            "player": "t3xture"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Hush",
+            "k": 17,
+            "d": 9,
+            "a": 2,
+            "acs": 241,
+            "adr": 159,
+            "kast": 89,
+            "fk": 2,
+            "player": "dambi"
+          },
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Skye",
+            "k": 15,
+            "d": 10,
+            "a": 7,
+            "acs": 212,
+            "adr": 143,
+            "kast": 83,
+            "fk": 1,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Brimstone",
+            "k": 11,
+            "d": 9,
+            "a": 10,
+            "acs": 177,
+            "adr": 121,
+            "kast": 83,
+            "fk": 0,
+            "player": "mako"
+          },
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Waylay",
+            "k": 15,
+            "d": 13,
+            "a": 6,
+            "acs": 231,
+            "adr": 134,
+            "kast": 83,
+            "fk": 5,
+            "player": "ray"
+          },
+          {
+            "team": 1,
+            "handle": "Misaya",
+            "agent": "Skye",
+            "k": 14,
+            "d": 15,
+            "a": 2,
+            "acs": 230,
+            "adr": 151,
+            "kast": 50,
+            "fk": 0,
+            "player": "misaya"
+          },
+          {
+            "team": 1,
+            "handle": "TenTen",
+            "agent": "Waylay",
+            "k": 12,
+            "d": 15,
+            "a": 2,
+            "acs": 179,
+            "adr": 105,
+            "kast": 50,
+            "fk": 2,
+            "player": "tenten"
+          },
+          {
+            "team": 1,
+            "handle": "Kippei",
+            "agent": "Brimstone",
+            "k": 6,
+            "d": 16,
+            "a": 10,
+            "acs": 135,
+            "adr": 83,
+            "kast": 67,
+            "fk": 1,
+            "player": "kippei"
+          },
+          {
+            "team": 1,
+            "handle": "Meteor",
+            "agent": "Yoru",
+            "k": 8,
+            "d": 16,
+            "a": 0,
+            "acs": 156,
+            "adr": 109,
+            "kast": 44,
+            "fk": 3,
+            "player": "meteor"
+          },
+          {
+            "team": 1,
+            "handle": "yuran",
+            "agent": "Viper",
+            "k": 7,
+            "d": 17,
+            "a": 4,
+            "acs": 102,
+            "adr": 65,
+            "kast": 44,
+            "fk": 0,
+            "player": "yuran"
+          }
+        ]
+      },
+      {
+        "map": "Lotus",
+        "score": [
+          13,
+          11
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Skye",
+            "k": 21,
+            "d": 14,
+            "a": 9,
+            "acs": 231,
+            "adr": 153,
+            "kast": 92,
+            "fk": 0,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Chamber",
+            "k": 25,
+            "d": 18,
+            "a": 1,
+            "acs": 305,
+            "adr": 168,
+            "kast": 67,
+            "fk": 9,
+            "player": "t3xture"
+          },
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Neon",
+            "k": 17,
+            "d": 16,
+            "a": 6,
+            "acs": 218,
+            "adr": 146,
+            "kast": 71,
+            "fk": 3,
+            "player": "ray"
+          },
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Omen",
+            "k": 13,
+            "d": 16,
+            "a": 11,
+            "acs": 152,
+            "adr": 103,
+            "kast": 75,
+            "fk": 0,
+            "player": "mako"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Hush",
+            "k": 13,
+            "d": 15,
+            "a": 7,
+            "acs": 136,
+            "adr": 84,
+            "kast": 67,
+            "fk": 0,
+            "player": "dambi"
+          },
+          {
+            "team": 1,
+            "handle": "TenTen",
+            "agent": "Neon",
+            "k": 20,
+            "d": 16,
+            "a": 7,
+            "acs": 244,
+            "adr": 158,
+            "kast": 75,
+            "fk": 3,
+            "player": "tenten"
+          },
+          {
+            "team": 1,
+            "handle": "yuran",
+            "agent": "Viper",
+            "k": 19,
+            "d": 19,
+            "a": 10,
+            "acs": 243,
+            "adr": 170,
+            "kast": 71,
+            "fk": 4,
+            "player": "yuran"
+          },
+          {
+            "team": 1,
+            "handle": "Meteor",
+            "agent": "Chamber",
+            "k": 16,
+            "d": 18,
+            "a": 2,
+            "acs": 195,
+            "adr": 119,
+            "kast": 67,
+            "fk": 1,
+            "player": "meteor"
+          },
+          {
+            "team": 1,
+            "handle": "Misaya",
+            "agent": "Fade",
+            "k": 12,
+            "d": 18,
+            "a": 4,
+            "acs": 144,
+            "adr": 85,
+            "kast": 58,
+            "fk": 3,
+            "player": "misaya"
+          },
+          {
+            "team": 1,
+            "handle": "Kippei",
+            "agent": "Omen",
+            "k": 12,
+            "d": 18,
+            "a": 9,
+            "acs": 128,
+            "adr": 76,
+            "kast": 58,
+            "fk": 1,
+            "player": "kippei"
+          }
+        ]
+      }
+    ],
+    "vodUrl": null
+  },
+  {
+    "id": "ges26-gen-rrq",
+    "tournament": "gwangju-esports-series-asia-2026",
+    "section": "group",
+    "round": "day-2",
+    "order": 2,
+    "stage": {
+      "vi": "Hàn Quốc vs châu Á - Ngày 2",
+      "en": "Korea vs Asia - Day 2",
+      "ko": "한국 vs 아시아 - 2일차",
+      "ja": "韓国 vs アジア - 2日目"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-20T14:00:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "gen-g",
+        "placeholder": {
+          "vi": "Gen.G Esports",
+          "en": "Gen.G Esports",
+          "ko": "Gen.G Esports",
+          "ja": "Gen.G Esports"
+        },
+        "score": 2
+      },
+      {
+        "team": "rex-regum-qeon",
+        "placeholder": {
+          "vi": "Rex Regum Qeon",
+          "en": "Rex Regum Qeon",
+          "ko": "Rex Regum Qeon",
+          "ja": "Rex Regum Qeon"
+        },
+        "score": 1
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Lotus",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Bind",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Abyss",
+        "score": [
+          13,
+          10
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Jett",
+            "k": 25,
+            "d": 13,
+            "a": 2,
+            "acs": 282,
+            "adr": 158,
+            "kast": 83,
+            "fk": 9,
+            "player": "t3xture"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Hush",
+            "k": 17,
+            "d": 15,
+            "a": 10,
+            "acs": 205,
+            "adr": 129,
+            "kast": 74,
+            "fk": 2,
+            "player": "dambi"
+          },
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Astra",
+            "k": 15,
+            "d": 16,
+            "a": 11,
+            "acs": 179,
+            "adr": 115,
+            "kast": 70,
+            "fk": 2,
+            "player": "mako"
+          },
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Sova",
+            "k": 12,
+            "d": 15,
+            "a": 8,
+            "acs": 146,
+            "adr": 92,
+            "kast": 78,
+            "fk": 1,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Harbor",
+            "k": 12,
+            "d": 17,
+            "a": 9,
+            "acs": 154,
+            "adr": 115,
+            "kast": 70,
+            "fk": 1,
+            "player": "ray"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Omen",
+            "k": 18,
+            "d": 15,
+            "a": 7,
+            "acs": 204,
+            "adr": 135,
+            "kast": 70,
+            "fk": 0,
+            "player": "xffero"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Waylay",
+            "k": 17,
+            "d": 17,
+            "a": 4,
+            "acs": 201,
+            "adr": 120,
+            "kast": 65,
+            "fk": 4,
+            "player": "autumn"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Sova",
+            "k": 14,
+            "d": 15,
+            "a": 10,
+            "acs": 189,
+            "adr": 124,
+            "kast": 74,
+            "fk": 1,
+            "player": "xavi8k"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Astra",
+            "k": 13,
+            "d": 17,
+            "a": 8,
+            "acs": 163,
+            "adr": 105,
+            "kast": 70,
+            "fk": 2,
+            "player": "monyet"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Hush",
+            "k": 14,
+            "d": 18,
+            "a": 4,
+            "acs": 169,
+            "adr": 114,
+            "kast": 74,
+            "fk": 1,
+            "player": "jemkin"
+          }
+        ]
+      },
+      {
+        "map": "Haven",
+        "score": [
+          12,
+          14
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Waylay",
+            "k": 26,
+            "d": 21,
+            "a": 8,
+            "acs": 298,
+            "adr": 188,
+            "kast": 65,
+            "fk": 5,
+            "player": "ray"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Hush",
+            "k": 19,
+            "d": 20,
+            "a": 6,
+            "acs": 232,
+            "adr": 167,
+            "kast": 65,
+            "fk": 2,
+            "player": "dambi"
+          },
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Sova",
+            "k": 16,
+            "d": 16,
+            "a": 7,
+            "acs": 180,
+            "adr": 124,
+            "kast": 69,
+            "fk": 1,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Chamber",
+            "k": 19,
+            "d": 18,
+            "a": 2,
+            "acs": 185,
+            "adr": 127,
+            "kast": 65,
+            "fk": 4,
+            "player": "t3xture"
+          },
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Omen",
+            "k": 14,
+            "d": 19,
+            "a": 8,
+            "acs": 146,
+            "adr": 83,
+            "kast": 73,
+            "fk": 2,
+            "player": "mako"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Cypher",
+            "k": 23,
+            "d": 19,
+            "a": 9,
+            "acs": 250,
+            "adr": 172,
+            "kast": 69,
+            "fk": 1,
+            "player": "xffero"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Hush",
+            "k": 22,
+            "d": 19,
+            "a": 8,
+            "acs": 243,
+            "adr": 157,
+            "kast": 77,
+            "fk": 4,
+            "player": "jemkin"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Sova",
+            "k": 17,
+            "d": 16,
+            "a": 8,
+            "acs": 182,
+            "adr": 125,
+            "kast": 65,
+            "fk": 1,
+            "player": "xavi8k"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Omen",
+            "k": 14,
+            "d": 18,
+            "a": 14,
+            "acs": 160,
+            "adr": 108,
+            "kast": 77,
+            "fk": 1,
+            "player": "autumn"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Neon",
+            "k": 18,
+            "d": 22,
+            "a": 8,
+            "acs": 202,
+            "adr": 135,
+            "kast": 65,
+            "fk": 5,
+            "player": "monyet"
+          }
+        ]
+      },
+      {
+        "map": "Bind",
+        "score": [
+          13,
+          6
+        ],
+        "picker": null,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "MaKo",
+            "agent": "Brimstone",
+            "k": 15,
+            "d": 9,
+            "a": 13,
+            "acs": 227,
+            "adr": 131,
+            "kast": 89,
+            "fk": 0,
+            "player": "mako"
+          },
+          {
+            "team": 0,
+            "handle": "Karon",
+            "agent": "Skye",
+            "k": 13,
+            "d": 9,
+            "a": 8,
+            "acs": 187,
+            "adr": 136,
+            "kast": 74,
+            "fk": 0,
+            "player": "karon"
+          },
+          {
+            "team": 0,
+            "handle": "Dambi",
+            "agent": "Hush",
+            "k": 15,
+            "d": 11,
+            "a": 8,
+            "acs": 206,
+            "adr": 143,
+            "kast": 74,
+            "fk": 1,
+            "player": "dambi"
+          },
+          {
+            "team": 0,
+            "handle": "Ray",
+            "agent": "Waylay",
+            "k": 17,
+            "d": 14,
+            "a": 7,
+            "acs": 257,
+            "adr": 163,
+            "kast": 84,
+            "fk": 4,
+            "player": "ray"
+          },
+          {
+            "team": 0,
+            "handle": "t3xture",
+            "agent": "Jett",
+            "k": 17,
+            "d": 14,
+            "a": 4,
+            "acs": 235,
+            "adr": 140,
+            "kast": 74,
+            "fk": 3,
+            "player": "t3xture"
+          },
+          {
+            "team": 1,
+            "handle": "Monyet",
+            "agent": "Brimstone",
+            "k": 12,
+            "d": 13,
+            "a": 4,
+            "acs": 186,
+            "adr": 130,
+            "kast": 74,
+            "fk": 5,
+            "player": "monyet"
+          },
+          {
+            "team": 1,
+            "handle": "Autumn",
+            "agent": "Raze",
+            "k": 14,
+            "d": 17,
+            "a": 3,
+            "acs": 237,
+            "adr": 160,
+            "kast": 74,
+            "fk": 1,
+            "player": "autumn"
+          },
+          {
+            "team": 1,
+            "handle": "xffero",
+            "agent": "Viper",
+            "k": 11,
+            "d": 15,
+            "a": 6,
+            "acs": 162,
+            "adr": 114,
+            "kast": 53,
+            "fk": 1,
+            "player": "xffero"
+          },
+          {
+            "team": 1,
+            "handle": "Jemkin",
+            "agent": "Yoru",
+            "k": 10,
+            "d": 16,
+            "a": 4,
+            "acs": 164,
+            "adr": 112,
+            "kast": 53,
+            "fk": 4,
+            "player": "jemkin"
+          },
+          {
+            "team": 1,
+            "handle": "xavi8k",
+            "agent": "Fade",
+            "k": 10,
+            "d": 16,
+            "a": 6,
+            "acs": 151,
+            "adr": 116,
+            "kast": 63,
+            "fk": 0,
+            "player": "xavi8k"
+          }
+        ]
+      }
+    ],
+    "vodUrl": null
+  },
+  {
+    "id": "ges26-ns-qtd",
+    "tournament": "gwangju-esports-series-asia-2026",
+    "section": "group",
+    "round": "day-2",
+    "order": 3,
+    "stage": {
+      "vi": "Hàn Quốc vs châu Á - Ngày 2",
+      "en": "Korea vs Asia - Day 2",
+      "ko": "한국 vs 아시아 - 2일차",
+      "ja": "韓国 vs アジア - 2日目"
+    },
+    "format": "Bo3",
+    "startTime": "2026-12-20T17:35:00+09:00",
+    "status": "completed",
+    "teams": [
+      {
+        "team": "nongshim-redforce",
+        "placeholder": {
+          "vi": "Nongshim RedForce",
+          "en": "Nongshim RedForce",
+          "ko": "Nongshim RedForce",
+          "ja": "Nongshim RedForce"
+        },
+        "score": 2
+      },
+      {
+        "team": "qt-dig",
+        "placeholder": {
+          "vi": "QT DIG∞",
+          "en": "QT DIG∞",
+          "ko": "QT DIG∞",
+          "ja": "QT DIG∞"
+        },
+        "score": 0
+      }
+    ],
+    "winner": 0,
+    "skirmish": null,
+    "veto": [
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Corrode",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Sunset",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "pick",
+        "map": "Bind",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "pick",
+        "map": "Abyss",
+        "side": null
+      },
+      {
+        "team": 0,
+        "action": "ban",
+        "map": "Summit",
+        "side": null
+      },
+      {
+        "team": 1,
+        "action": "ban",
+        "map": "Haven",
+        "side": null
+      },
+      {
+        "team": null,
+        "action": "decider",
+        "map": "Lotus",
+        "side": null
+      }
+    ],
+    "maps": [
+      {
+        "map": "Bind",
+        "score": [
+          13,
+          9
+        ],
+        "picker": 0,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Francis",
+            "agent": "Fade",
+            "k": 17,
+            "d": 12,
+            "a": 11,
+            "acs": 215,
+            "adr": 134,
+            "kast": 77,
+            "fk": 1,
+            "player": "francis"
+          },
+          {
+            "team": 0,
+            "handle": "Rb",
+            "agent": "Brimstone",
+            "k": 16,
+            "d": 15,
+            "a": 15,
+            "acs": 231,
+            "adr": 152,
+            "kast": 68,
+            "fk": 3,
+            "player": "rb"
+          },
+          {
+            "team": 0,
+            "handle": "Xross",
+            "agent": "Yoru",
+            "k": 19,
+            "d": 16,
+            "a": 8,
+            "acs": 235,
+            "adr": 144,
+            "kast": 73,
+            "fk": 1,
+            "player": "xross"
+          },
+          {
+            "team": 0,
+            "handle": "Ivy",
+            "agent": "Viper",
+            "k": 11,
+            "d": 12,
+            "a": 8,
+            "acs": 155,
+            "adr": 108,
+            "kast": 68,
+            "fk": 1,
+            "player": "ivy"
+          },
+          {
+            "team": 0,
+            "handle": "UdoTan",
+            "agent": "Neon",
+            "k": 17,
+            "d": 17,
+            "a": 8,
+            "acs": 226,
+            "adr": 135,
+            "kast": 82,
+            "fk": 7,
+            "player": "udotan"
+          },
+          {
+            "team": 1,
+            "handle": "TenTen",
+            "agent": "Clove",
+            "k": 23,
+            "d": 18,
+            "a": 4,
+            "acs": 299,
+            "adr": 191,
+            "kast": 64,
+            "fk": 2,
+            "player": "tenten"
+          },
+          {
+            "team": 1,
+            "handle": "Misaya",
+            "agent": "Chamber",
+            "k": 16,
+            "d": 14,
+            "a": 4,
+            "acs": 196,
+            "adr": 126,
+            "kast": 82,
+            "fk": 2,
+            "player": "misaya"
+          },
+          {
+            "team": 1,
+            "handle": "Kippei",
+            "agent": "Reyna",
+            "k": 18,
+            "d": 17,
+            "a": 1,
+            "acs": 225,
+            "adr": 139,
+            "kast": 59,
+            "fk": 4,
+            "player": "kippei"
+          },
+          {
+            "team": 1,
+            "handle": "yuran",
+            "agent": "Skye",
+            "k": 7,
+            "d": 15,
+            "a": 2,
+            "acs": 94,
+            "adr": 65,
+            "kast": 59,
+            "fk": 0,
+            "player": "yuran"
+          },
+          {
+            "team": 1,
+            "handle": "Meteor",
+            "agent": "Jett",
+            "k": 8,
+            "d": 16,
+            "a": 6,
+            "acs": 122,
+            "adr": 82,
+            "kast": 64,
+            "fk": 1,
+            "player": "meteor"
+          }
+        ]
+      },
+      {
+        "map": "Abyss",
+        "score": [
+          13,
+          11
+        ],
+        "picker": 1,
+        "vodUrl": null,
+        "players": [
+          {
+            "team": 0,
+            "handle": "Ivy",
+            "agent": "Cypher",
+            "k": 18,
+            "d": 13,
+            "a": 8,
+            "acs": 206,
+            "adr": 148,
+            "kast": 79,
+            "fk": 3,
+            "player": "ivy"
+          },
+          {
+            "team": 0,
+            "handle": "UdoTan",
+            "agent": "Jett",
+            "k": 21,
+            "d": 16,
+            "a": 2,
+            "acs": 239,
+            "adr": 151,
+            "kast": 58,
+            "fk": 4,
+            "player": "udotan"
+          },
+          {
+            "team": 0,
+            "handle": "Xross",
+            "agent": "Omen",
+            "k": 20,
+            "d": 18,
+            "a": 8,
+            "acs": 239,
+            "adr": 156,
+            "kast": 71,
+            "fk": 2,
+            "player": "xross"
+          },
+          {
+            "team": 0,
+            "handle": "Francis",
+            "agent": "Sova",
+            "k": 17,
+            "d": 20,
+            "a": 12,
+            "acs": 223,
+            "adr": 140,
+            "kast": 75,
+            "fk": 5,
+            "player": "francis"
+          },
+          {
+            "team": 0,
+            "handle": "Rb",
+            "agent": "Harbor",
+            "k": 15,
+            "d": 17,
+            "a": 10,
+            "acs": 175,
+            "adr": 120,
+            "kast": 67,
+            "fk": 2,
+            "player": "rb"
+          },
+          {
+            "team": 1,
+            "handle": "Misaya",
+            "agent": "Harbor",
+            "k": 23,
+            "d": 16,
+            "a": 4,
+            "acs": 233,
+            "adr": 157,
+            "kast": 79,
+            "fk": 0,
+            "player": "misaya"
+          },
+          {
+            "team": 1,
+            "handle": "Meteor",
+            "agent": "Jett",
+            "k": 23,
+            "d": 18,
+            "a": 2,
+            "acs": 275,
+            "adr": 167,
+            "kast": 71,
+            "fk": 2,
+            "player": "meteor"
+          },
+          {
+            "team": 1,
+            "handle": "TenTen",
+            "agent": "Hush",
+            "k": 18,
+            "d": 21,
+            "a": 8,
+            "acs": 227,
+            "adr": 143,
+            "kast": 67,
+            "fk": 5,
+            "player": "tenten"
+          },
+          {
+            "team": 1,
+            "handle": "yuran",
+            "agent": "Sova",
+            "k": 9,
+            "d": 16,
+            "a": 11,
+            "acs": 139,
+            "adr": 113,
+            "kast": 79,
+            "fk": 1,
+            "player": "yuran"
+          },
+          {
+            "team": 1,
+            "handle": "Kippei",
+            "agent": "Astra",
+            "k": 10,
+            "d": 20,
+            "a": 7,
+            "acs": 128,
+            "adr": 87,
+            "kast": 42,
+            "fk": 0,
+            "player": "kippei"
+          }
+        ]
+      }
+    ],
+    "vodUrl": null
   }
 ]
