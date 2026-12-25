@@ -98,21 +98,22 @@ const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125re
           {t('nav.teams')}
           <ChevronDown class="size-3.5" aria-hidden="true" />
         </button>
-        <div id="mega-teams" hidden class={`${megaPanel} max-h-[calc(100dvh-4rem)] overflow-y-auto`}>
-          <div class="wrap space-y-6 py-6">
+        <div id="mega-teams" hidden class={`${megaPanel} max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain`}>
+          <div class="wrap relative space-y-4 py-4">
+            <a href={localePath(lang, sectionPath(year, 'teams'))} class="link absolute right-4 top-3.5 text-sm md:right-8">{t('common.viewAll')} →</a>
             {
               partners.length > 0 && (
                 <section aria-labelledby="mega-partners">
-                  <p id="mega-partners" class="eyebrow mb-3 !text-crimson">{t('teams.partners')} · {partners.length}</p>
+                  <p id="mega-partners" class="eyebrow mb-2 !text-crimson">{t('teams.partners')} · {partners.length}</p>
                   <ul class="grid grid-cols-4 gap-3 xl:grid-cols-8">
                     {partners.map(team => (
                       <li>
                         <a
                           href={localePath(lang, `/teams/${team.id}`)}
-                          class="flex h-full flex-col items-center gap-3 rounded-lg border border-line border-t-2 border-t-crimson bg-surface-2 px-3 py-4 text-center hover:bg-surface-3"
+                          class="flex h-full flex-col items-center gap-1.5 rounded-lg border border-line border-t-2 border-t-crimson bg-surface-2 px-2 py-2.5 text-center hover:bg-surface-3"
                         >
-                          <TeamBadge team={team} size="lg" />
-                          <span class="text-sm font-bold text-white">{team.data.name}</span>
+                          <TeamBadge team={team} size="md" />
+                          <span class="max-w-full truncate text-[0.8125rem] font-bold text-white">{team.data.name}</span>
                         </a>
                       </li>
                     ))}
@@ -123,13 +124,13 @@ const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125re
             {
               teamGroups.map(group => (
                 <section aria-labelledby={`mega-${group.id}`}>
-                  <p id={`mega-${group.id}`} class="eyebrow mb-2">{group.title} · {group.teams.length}</p>
-                  <ul class="grid grid-cols-4 gap-x-3 gap-y-1 xl:grid-cols-6">
+                  <p id={`mega-${group.id}`} class="eyebrow mb-1">{group.title} · {group.teams.length}</p>
+                  <ul class="grid grid-cols-5 gap-x-2 xl:grid-cols-6">
                     {group.teams.map(team => (
                       <li>
-                        <a href={localePath(lang, `/teams/${team.id}`)} class="flex items-center gap-3 rounded p-2 hover:bg-surface-3">
+                        <a href={localePath(lang, `/teams/${team.id}`)} class="flex items-center gap-2 rounded px-1 py-1 hover:bg-surface-3">
                           <TeamBadge team={team} size="sm" />
-                          <span class="min-w-0 text-sm font-semibold">{team.data.name}</span>
+                          <span class="min-w-0 truncate text-[0.8125rem] font-semibold" title={team.data.name}>{team.data.name}</span>
                         </a>
                       </li>
                     ))}
@@ -137,9 +138,6 @@ const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125re
                 </section>
               ))
             }
-            <div class="border-t border-line pt-4 text-right">
-              <a href={localePath(lang, sectionPath(year, 'teams'))} class="link text-sm">{t('common.viewAll')} →</a>
-            </div>
           </div>
         </div>
       </div>
