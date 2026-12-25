@@ -1,11 +1,8 @@
 name: Deploy landing
 
+# Auto-deploy on push is off: production is deployed locally with `pnpm deploy:cf`.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'landing/**'
-      - '.github/workflows/deploy-landing.yml'
+  workflow_dispatch:
 
 jobs:
   deploy:
