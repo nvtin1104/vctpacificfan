@@ -16,17 +16,25 @@ const current = stripLang(Astro.url.pathname);
 const year = await seasonOfPath(current);
 const t = useT(lang, { year });
 const tournaments = await tournamentsOf(year);
-const teams = (await teamsOf(year)).map(x => x.team);
+// The menu lists Pacific teams only (no international invitees), Partners first.
+const pacific = (await teamsOf(year)).filter(x => x.team.data.orgRegion === 'PAC');
+const byStatus = (match: (status: string) => boolean) => pacific.filter(x => match(x.roster.data.status)).map(x => x.team);
+const partners = byStatus(s => s === 'partner');
+const teamGroups = [
+  { id: 'open', title: t('teams.openSlots'), teams: byStatus(s => s === 'open_qualifier') },
+  { id: 'qualifier', title: t('teams.qualifierTeams'), teams: byStatus(s => s !== 'partner' && s !== 'open_qualifier') },
+].filter(g => g.teams.length > 0);
 const tiers = [2, 1, 3] as const;
 
 const links = [
   { href: sectionPath(year, 'schedule'), section: 'schedule', label: t('nav.schedule') },
-  { href: sectionPath(year, 'statistics'), section: 'statistics', label: t('nav.statistics') },
   { href: sectionPath(year, 'rules'), section: 'rules', label: t('nav.rules') },
 ];
 // Active when the path has that section, in any season (/2027/schedule) or detail form (/tournaments/x).
 const isActive = (section: string) => current.split('/').includes(section);
-const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold uppercase text-muted hover:text-white aria-[current=page]:text-white';
+// Every header menu opens as a full-width panel, positioned against <header>.
+const megaPanel = 'absolute inset-x-0 top-full z-50 border-b border-line bg-[#1f1f1f]';
+const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold uppercase text-muted hover:text-white aria-[current=page]:text-white';
 ---
 
 <header class="relative border-b border-line bg-[#111]">
@@ -51,7 +59,7 @@ const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold up
           {t('nav.tournaments')}
           <ChevronDown class="size-3.5" aria-hidden="true" />
         </button>
-        <div id="mega-tournaments" hidden class="absolute inset-x-0 top-full z-50 border-b border-line bg-[#1f1f1f]">
+        <div id="mega-tournaments" hidden class={megaPanel}>
           <div class="wrap grid grid-cols-3 gap-8 py-6">
             {
               tiers.map(tier => (
@@ -78,7 +86,7 @@ const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold up
         </div>
       </div>
 
-      <div class="relative" data-mega>
+      <div data-mega>
         <button
           type="button"
           class={navItem}
@@ -90,20 +98,49 @@ const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold up
           {t('nav.teams')}
           <ChevronDown class="size-3.5" aria-hidden="true" />
         </button>
-        <div id="mega-teams" hidden class="max-h-[75dvh] overflow-y-auto absolute left-0 top-full z-50 w-[30rem] rounded-b-lg border border-t-0 border-line bg-[#1f1f1f] p-3">
-          <ul class="grid grid-cols-2 gap-1">
+        <div id="mega-teams" hidden class={`${megaPanel} max-h-[calc(100dvh-4rem)] overflow-y-auto`}>
+          <div class="wrap space-y-6 py-6">
             {
-              teams.map(team => (
-                <li>
-                  <a href={localePath(lang, `/teams/${team.id}`)} class="flex items-center gap-3 rounded p-2 hover:bg-surface-3">
-                    <TeamBadge team={team} size="sm" />
-                    <span class="text-sm font-semibold">{team.data.name}</span>
-                  </a>
-                </li>
+              partners.length > 0 && (
+                <section aria-labelledby="mega-partners">
+                  <p id="mega-partners" class="eyebrow mb-3 !text-crimson">{t('teams.partners')} · {partners.length}</p>
+                  <ul class="grid grid-cols-4 gap-3 xl:grid-cols-8">
+                    {partners.map(team => (
+                      <li>
+                        <a
+                          href={localePath(lang, `/teams/${team.id}`)}
+                          class="flex h-full flex-col items-center gap-3 rounded-lg border border-line border-t-2 border-t-crimson bg-surface-2 px-3 py-4 text-center hover:bg-surface-3"
+                        >
+                          <TeamBadge team={team} size="lg" />
+                          <span class="text-sm font-bold text-white">{team.data.name}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )
+            }
+            {
+              teamGroups.map(group => (
+                <section aria-labelledby={`mega-${group.id}`}>
+                  <p id={`mega-${group.id}`} class="eyebrow mb-2">{group.title} · {group.teams.length}</p>
+                  <ul class="grid grid-cols-4 gap-x-3 gap-y-1 xl:grid-cols-6">
+                    {group.teams.map(team => (
+                      <li>
+                        <a href={localePath(lang, `/teams/${team.id}`)} class="flex items-center gap-3 rounded p-2 hover:bg-surface-3">
+                          <TeamBadge team={team} size="sm" />
+                          <span class="min-w-0 text-sm font-semibold">{team.data.name}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
               ))
             }
-          </ul>
-          <a href={localePath(lang, sectionPath(year, 'teams'))} class="link mt-2 inline-block px-2 text-sm">{t('common.viewAll')} →</a>
+            <div class="border-t border-line pt-4 text-right">
+              <a href={localePath(lang, sectionPath(year, 'teams'))} class="link text-sm">{t('common.viewAll')} →</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -122,7 +159,7 @@ const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold up
       <LangSwitcher lang={lang} id="lang-desktop" />
       <button
         type="button"
-        class="grid size-10 place-items-center text-bone lg:hidden"
+        class="grid size-10 cursor-pointer place-items-center text-bone lg:hidden"
         aria-expanded="false"
         aria-controls="mobile-drawer"
         aria-label={t('nav.menu')}
@@ -136,7 +173,7 @@ const navItem = 'flex h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold up
 
 <div id="mobile-drawer" hidden class="fixed inset-y-0 right-0 z-50 w-full max-w-sm overflow-y-auto border-l border-line bg-[#1f1f1f] lg:hidden" role="dialog" aria-modal="true" aria-label={t('nav.menu')}>
   <div class="flex h-16 items-center justify-end px-4">
-    <button type="button" class="grid size-10 place-items-center" aria-label={t('nav.close')} data-drawer-close>
+    <button type="button" class="grid size-10 cursor-pointer place-items-center" aria-label={t('nav.close')} data-drawer-close>
       <X class="size-6" aria-hidden="true" />
     </button>
   </div>

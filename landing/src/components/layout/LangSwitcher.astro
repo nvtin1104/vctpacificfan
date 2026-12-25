@@ -13,10 +13,10 @@ const path = Astro.props.path ?? stripLang(Astro.url.pathname);
 const t = useT(lang);
 ---
 
-<div class="relative" data-mega>
+<div class="flex h-16 items-center" data-mega>
   <button
     type="button"
-    class="flex items-center gap-1.5 px-2 py-2 tabular-nums text-xs uppercase text-muted hover:text-bone"
+    class="flex cursor-pointer items-center gap-1.5 px-2 py-2 tabular-nums text-xs uppercase text-muted hover:text-bone"
     aria-expanded="false"
     aria-controls={id}
     aria-label={t('nav.language')}
@@ -25,7 +25,8 @@ const t = useT(lang);
     <Globe class="size-4" aria-hidden="true" />
     {lang}
   </button>
-  <ul id={id} hidden class="panel absolute right-0 top-full z-50 mt-2 w-44 py-1">
+  <div id={id} hidden class="absolute inset-x-0 top-full z-50 border-b border-line bg-[#1f1f1f]">
+    <ul class="wrap flex flex-wrap items-center justify-end gap-2 py-4">
     {
       LOCALES.map(code => (
         <li>
@@ -34,7 +35,7 @@ const t = useT(lang);
             hreflang={code}
             lang={code}
             aria-current={code === lang ? 'true' : undefined}
-            class:list={['flex items-center justify-between px-4 py-2 text-sm hover:bg-surface-3', code === lang ? 'text-crimson' : 'text-bone']}
+            class:list={['flex items-center gap-3 rounded px-4 py-2 text-sm hover:bg-surface-3', code === lang ? 'text-crimson' : 'text-bone']}
           >
             {LANG_LABEL[code]}
             <span class="tabular-nums text-[0.65rem] uppercase text-muted">{code}</span>
@@ -42,5 +43,6 @@ const t = useT(lang);
         </li>
       ))
     }
-  </ul>
+    </ul>
+  </div>
 </div>

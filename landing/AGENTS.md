@@ -27,6 +27,7 @@ All data collections are validated by `src/content.config.ts` and tested by `scr
 ## 4. Assets & Liquipedia Sync
 - **Team Logos:** Use `node scripts/sync-liquipedia-teams.mjs --team <id>` to download logos into `public/images/teams/<id>.png` and update `src/data/teams.json`.
   - In `src/components/ui/TeamBadge.astro`, render synced team logos cleanly without a bordered card wrapper (`border`/`bg-surface-2`/`p-1` is only for fallback monograms).
+  - Set `"logoDark": true` in `src/data/teams.json` when a logo is entirely black; it is then shown inverted (white) on the dark UI. Do not set it for logos with colour.
 - **Player Avatars:** Save as `400x400` JPEG (`fit: "cover"`, `position: "top"`) in `public/images/players/<player-id>.jpg` and reference via `/images/players/<player-id>.jpg` in `src/data/players.json`.
 - **Liquipedia Updates:**
   - When updating a team from Liquipedia, sync team socials (`website`, `x`, `youtube`, `liquipedia`), active roster (`official`, `igl`, `sub`), coaches/staff, player real names/countries/avatars/links, and recent tournament `history`.

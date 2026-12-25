@@ -27,5 +27,5 @@ const style = team && !logo ? `background:${team.data.colors.primary};color:${te
   style={style}
   aria-hidden="true"
 >
-  {logo ? <img src={logo} alt="" width={px} height={px} class="size-full object-contain" loading="lazy" decoding="async" /> : tag}
+  {logo ? <img src={logo} alt="" width={px} height={px} class:list={['size-full object-contain', team?.data.logoDark && 'invert']} loading="lazy" decoding="async" /> : tag}
 </span>

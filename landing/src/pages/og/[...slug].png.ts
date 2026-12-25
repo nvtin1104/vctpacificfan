@@ -3,6 +3,7 @@ import path from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import type { APIRoute, GetStaticPaths } from 'astro';
 import satori from 'satori';
+import sharp from 'sharp';
 import { formatDateRange } from '../../i18n';
 import { CURRENT_SEASON, db, refId, resolvedRoster, rosterOf, sideName } from '../../lib/data';
 
@@ -21,10 +22,12 @@ const FONTS = [
 // Site logo, embedded as a data URI (satori cannot fetch files).
 const LOGO = `data:image/jpeg;base64,${readFileSync(path.resolve('src/assets/logo.jpg')).toString('base64')}`;
 
-function teamLogoUri(logoPath?: string) {
+async function teamLogoUri(logoPath?: string, dark = false) {
   if (!logoPath) return LOGO;
   const file = path.resolve('public', logoPath.replace(/^\//, ''));
   if (!existsSync(file)) return LOGO;
+  // All-black logos vanish on the dark card, so embed them inverted to white.
+  if (dark) return `data:image/png;base64,${(await sharp(file).negate({ alpha: false }).png().toBuffer()).toString('base64')}`;
   const ext = path.extname(file).slice(1).toLowerCase();
   const mime = ext === 'jpg' || ext === 'jpeg' ? 'image/jpeg' : ext === 'svg' ? 'image/svg+xml' : `image/${ext || 'png'}`;
   return `data:${mime};base64,${readFileSync(file).toString('base64')}`;
@@ -115,7 +118,7 @@ export const GET: APIRoute = async ({ params }) => {
       subtitle: `${t.data.tag} · ${players.map(p => p.handle).join(' · ') || regionLabel}`,
       meta: r ? `Roster as of ${r.asOf}` : `Region: ${regionLabel}`,
       accent: t.data.colors.primary,
-      logo: teamLogoUri(t.data.logo),
+      logo: await teamLogoUri(t.data.logo, t.data.logoDark),
     });
   } else {
     node = card({ eyebrow: `Season ${CURRENT_SEASON}`, title: ['VCT Pacific', String(CURRENT_SEASON)], subtitle: '8 Partners · 4 Open Qualifiers · 3 tickets to Seoul', meta: 'Schedule · Brackets · Teams · Stats · Format' });

@@ -67,6 +67,8 @@ const teams = defineCollection({
     name: z.string(),
     tag: z.string().max(5),
     logo: z.string().optional(),
+    /** All-black logo: shown inverted (white) because every surface on the site is dark. */
+    logoDark: z.boolean().default(false),
     region: z.string(),
     orgRegion: z.enum(['PAC', 'EMEA', 'AMER', 'CN']).default('PAC'),
     country: z.string().length(2),

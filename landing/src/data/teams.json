@@ -57,6 +57,7 @@
       "vlr": "https://www.vlr.gg/team/624/paper-rex"
     },
     "logo": "/images/teams/paper-rex.png",
+    "logoDark": true,
     "orgRegion": "PAC"
   },
   {
@@ -117,6 +118,7 @@
       "vlr": "https://www.vlr.gg/team/5448/zeta-division"
     },
     "logo": "/images/teams/zeta-division.png",
+    "logoDark": true,
     "orgRegion": "PAC"
   },
   {
@@ -374,7 +376,8 @@
       "website": "https://envy.gg/",
       "vlr": "https://www.vlr.gg/team/427/envy"
     },
-    "logo": "/images/teams/envy.png"
+    "logo": "/images/teams/envy.png",
+    "logoDark": true
   },
   {
     "id": "yfp",
@@ -551,7 +554,8 @@
       "x": "https://x.com/teamsecret",
       "vlr": "https://www.vlr.gg/team/25492/team-secret-x-boom"
     },
-    "logo": "/images/teams/team-secret-x-boom.png"
+    "logo": "/images/teams/team-secret-x-boom.png",
+    "logoDark": true
   },
   {
     "id": "m-m",
@@ -585,7 +589,8 @@
       "x": "https://x.com/MURASHeSports",
       "vlr": "https://www.vlr.gg/team/11490/murash-gaming"
     },
-    "logo": "/images/teams/murash-gaming.png"
+    "logo": "/images/teams/murash-gaming.png",
+    "logoDark": true
   },
   {
     "id": "scarz",
@@ -621,7 +626,8 @@
       "x": "https://x.com/RC_REJECT",
       "vlr": "https://www.vlr.gg/team/104/reject"
     },
-    "logo": "/images/teams/reject.png"
+    "logo": "/images/teams/reject.png",
+    "logoDark": true
   },
   {
     "id": "detonation-focusme",
@@ -657,7 +663,8 @@
       "x": "https://x.com/FENNEL_official",
       "vlr": "https://www.vlr.gg/team/2934/fennel"
     },
-    "logo": "/images/teams/fennel.png"
+    "logo": "/images/teams/fennel.png",
+    "logoDark": true
   },
   {
     "id": "amenochihare",
@@ -758,7 +765,8 @@
       "x": "https://x.com/TOBE_GAMING_",
       "vlr": "https://www.vlr.gg/team/25209/tobe-gaming"
     },
-    "logo": "/images/teams/tobe-gaming.png"
+    "logo": "/images/teams/tobe-gaming.png",
+    "logoDark": true
   },
   {
     "id": "30-attack",
@@ -808,6 +816,7 @@
       "x": "https://x.com/DplusKIAEsports",
       "vlr": "https://www.vlr.gg/team/11348/dplus-esports"
     },
-    "logo": "/images/teams/dplus-esports.png"
+    "logo": "/images/teams/dplus-esports.png",
+    "logoDark": true
   }
 ]
