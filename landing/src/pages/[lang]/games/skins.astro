@@ -1,0 +1,67 @@
+---
+import GamesNav from '../../../components/games/GamesNav.astro';
+import SectionTitle from '../../../components/ui/SectionTitle.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { langPaths, useT, type Lang } from '../../../i18n';
+import { collectionCount, gameData, gamePath, skinCount, skinsAsOf, skinsVersion, uiStrings } from '../../../lib/games';
+import { breadcrumbLd } from '../../../lib/jsonld';
+import { ogImagePath } from '../../../lib/seo';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const path = gamePath('skins');
+const { weapons, tiers } = gameData(lang);
+const fx = ['sound', 'vfx', 'animation', 'finisher', 'banner', 'special'] as const;
+const name = t('games.list.skins.name');
+---
+
+<BaseLayout
+  lang={lang}
+  path={path}
+  title={t('seo.game.skinsTitle')}
+  description={t('seo.game.skinsDescription')}
+  ogImage={ogImagePath('game', 'skins')}
+  ticker={false}
+  jsonLd={[breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path: '/games' }, { name, path }], Astro.site, lang)]}
+>
+  <GamesNav lang={lang} current="skins" />
+  <div class="wrap py-8" id="library" data-src={`/data/skins-${lang}.json`}>
+    <SectionTitle as="h1" title={name} lead={t('games.dataNote', { skins: skinCount, collections: collectionCount, version: skinsVersion, date: skinsAsOf })} />
+    <form class="grid gap-2 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
+      <input
+        type="search"
+        name="q"
+        autocomplete="off"
+        aria-label={t('games.ui.search')}
+        placeholder={t('games.ui.search')}
+        class="min-h-10 rounded border border-line bg-surface-2 px-3 text-sm text-bone placeholder:text-muted"
+      />
+      <select name="weapon" class="select" aria-label={t('games.ui.cols.weapon')}>
+        <option value="">{t('games.ui.allWeapons')}</option>
+        {weapons.map(w => <option value={w.id}>{w.name}</option>)}
+      </select>
+      <select name="tier" class="select" aria-label={t('games.ui.cols.tier')}>
+        <option value="">{t('games.ui.allTiers')}</option>
+        {tiers.map(x => <option value={x.id}>{x.name}</option>)}
+      </select>
+      <select name="fx" class="select" aria-label={t('games.ui.cols.fx')}>
+        <option value="">{t('games.ui.allFx')}</option>
+        {fx.map(x => <option value={x}>{t(`games.ui.fx.${x}`)}</option>)}
+      </select>
+    </form>
+    <noscript><p class="panel mt-4 p-4 text-sm">{t('games.ui.noScript')}</p></noscript>
+    <p class="mt-4 text-sm text-muted" data-slot="loading">{t('games.ui.loading')}</p>
+    <p class="mt-4 text-sm text-muted" data-slot="count" aria-live="polite"></p>
+    <ul class="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4" data-slot="grid"></ul>
+    <p class="py-10 text-center text-muted" data-slot="empty" hidden>{t('games.ui.empty')}</p>
+    <div class="mt-6 text-center">
+      <button type="button" class="btn btn-ghost cursor-pointer" data-slot="more" hidden>{t('games.ui.more')}</button>
+    </div>
+    <p class="mt-8 text-xs text-muted">{t('games.rights')}</p>
+  </div>
+  <script type="application/json" id="games-i18n" is:inline set:html={uiStrings(lang)} />
+  <script>
+    import '../../../scripts/games/library';
+  </script>
+</BaseLayout>

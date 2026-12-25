@@ -6,9 +6,11 @@
   "description": "VCT Pacific 2027 Fan Hub — unofficial multi-page static esports portal (Astro SSG, relational JSON data, Cloudflare Pages)",
   "scripts": {
     "dev": "astro dev --host",
-    "test": "node --test scripts/data.test.mjs scripts/bracket-layout.test.mjs",
+    "test": "node --test scripts/data.test.mjs scripts/bracket-layout.test.mjs scripts/games.test.mjs",
     "test:seo": "node --test scripts/seo.test.mjs",
     "sync:teams": "node scripts/sync-liquipedia-teams.mjs",
+    "sync:skins": "node scripts/sync-skins.mjs",
+    "sync:skin-audio": "node scripts/sync-skin-audio.mjs",
     "db:query": "node scripts/db.mjs",
     "build": "astro check && astro build",
     "preview": "astro preview --host",

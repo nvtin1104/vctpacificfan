@@ -25,7 +25,21 @@
     "teamDescription": "{name} ({tag}) VCT 퍼시픽 {year} 팀 프로필 ({region}). 로스터: {roster}. 코칭 스태프, 대회 여정과 일정을 확인하세요.",
     "tournamentTitle": "{name} - 일정 & 대진표",
     "matchTitle": "{a} vs {b} - {event}",
-    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. 경기 시간, 1v1 스커미시 결과, 맵 밴픽 타임라인 및 선수 스코어보드."
+    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. 경기 시간, 1v1 스커미시 결과, 맵 밴픽 타임라인 및 선수 스코어보드.",
+    "gamesTitle": "매일 즐기는 발로란트 스킨 맞히기 게임",
+    "gamesDescription": "속성 비교, 효과음, 확대 이미지, 아이콘으로 스킨을 맞히는 무료 발로란트 게임 4종. 매일 새로운 문제가 나오고 연습은 무제한입니다.",
+    "game": {
+      "classicTitle": "클래식 발로란트 스킨 맞히기",
+      "classicDescription": "무기, 등급, 컬렉션, 효과, 색상 수와 레벨 수를 비교해 오늘의 발로란트 스킨을 찾아보세요. 횟수 제한 없이 매일 새로운 문제에 도전할 수 있습니다.",
+      "soundTitle": "소리로 발로란트 스킨 맞히기",
+      "soundDescription": "발사음, 피니셔, 애니메이션 소리를 듣고 어떤 발로란트 스킨인지 맞혀 보세요. 기회는 6번이며 틀릴수록 더 길게 들을 수 있습니다.",
+      "imageTitle": "확대 이미지로 발로란트 스킨 맞히기",
+      "imageDescription": "확대된 한 부분만 보고 발로란트 스킨을 맞혀 보세요. 틀릴 때마다 조금씩 축소되며 기회는 6번입니다. 매일 새 문제와 무제한 연습을 제공합니다.",
+      "iconsTitle": "아이콘으로 발로란트 컬렉션 맞히기",
+      "iconsDescription": "총기 장식, 스프레이, 플레이어 카드를 보고 발로란트 스킨 컬렉션을 맞혀 보세요. 기회는 6번, 틀릴 때마다 아이콘이 하나씩 더 공개됩니다.",
+      "skinsTitle": "발로란트 전체 스킨 도감: 무기, 등급별 검색",
+      "skinsDescription": "발로란트의 모든 스킨을 이름, 무기, 등급, 효과로 검색하고 색상별 모습과 업그레이드 레벨 수까지 한눈에 확인해 보세요."
+    }
   },
   "nav": {
     "home": "홈",
@@ -38,7 +52,8 @@
     "close": "닫기",
     "language": "언어",
     "allTournaments": "전체 생태계",
-    "quickLinks": "바로가기"
+    "quickLinks": "바로가기",
+    "games": "게임"
   },
   "ticker": {
     "current": "진행 중",
@@ -346,5 +361,121 @@
     "EMEA": "EMEA",
     "AMER": "Americas",
     "CN": "China"
+  },
+  "games": {
+    "list": {
+      "classic": {
+        "name": "클래식",
+        "desc": "속성을 비교해 스킨 맞히기"
+      },
+      "sound": {
+        "name": "사운드",
+        "desc": "효과음을 듣고 스킨 맞히기"
+      },
+      "image": {
+        "name": "확대 이미지",
+        "desc": "확대된 일부만 보고 스킨 맞히기"
+      },
+      "icons": {
+        "name": "관련 아이콘",
+        "desc": "아이콘으로 컬렉션 맞히기"
+      },
+      "skins": {
+        "name": "스킨 도감",
+        "desc": "모든 스킨과 색상 살펴보기"
+      }
+    },
+    "howTo": {
+      "classic": "아무 스킨이나 입력하세요. 각 칸은 속성이 일치, 일부 일치, 불일치인지 알려 주며 화살표는 정답이 더 높은지 낮은지를 뜻합니다. 횟수 제한은 없습니다.",
+      "sound": "스킨의 소리를 들어 보세요. 틀릴 때마다 몇 초씩 더 공개되고, 이후 무기 종류와 등급 힌트가 나옵니다. 기회는 6번입니다.",
+      "image": "스킨의 일부만 보입니다. 틀릴 때마다 화면이 축소되어 더 많이 보입니다. 기회는 6번입니다.",
+      "icons": "같은 컬렉션의 총기 장식, 스프레이, 플레이어 카드입니다. 틀릴 때마다 아이콘이나 힌트가 하나씩 공개됩니다. 기회는 6번입니다."
+    },
+    "title": "발로란트 스킨 맞히기",
+    "lead": "매일 베트남 시간 0시에 모두에게 같은 새 문제 4개가 나옵니다. 끝낸 뒤에는 마음껏 연습하세요.",
+    "dataNote": "스킨 {skins}개, 컬렉션 {collections}개. {version} 패치 데이터, valorant-api.com에서 {date} 수집.",
+    "rights": "이미지와 소리의 권리는 Riot Games에 있습니다. 팬이 만든 무료 게임입니다.",
+    "today": {
+      "open": "오늘 아직 안 함",
+      "started": "진행 중",
+      "won": "오늘 정답",
+      "lost": "오늘 실패"
+    },
+    "ui": {
+      "daily": "오늘의 문제",
+      "practice": "연습",
+      "streak": "연속 정답",
+      "best": "최고 기록",
+      "winRate": "승률",
+      "skinPlaceholder": "스킨 이름 입력...",
+      "collectionPlaceholder": "컬렉션 이름 입력...",
+      "noMatch": "검색 결과 없음",
+      "triesLeft": "남은 기회 {n}번",
+      "triesUsed": "{n}번 시도",
+      "giveUp": "정답 보기",
+      "next": "다음 문제",
+      "won": "정답입니다!",
+      "lost": "정답은",
+      "share": "결과 공유",
+      "copied": "클립보드에 복사됨",
+      "copyFailed": "브라우저가 복사를 차단했습니다",
+      "nextDaily": "다음 문제까지 {time}",
+      "newDay": "새 문제가 나왔습니다. 새로고침하세요",
+      "play": "재생",
+      "stop": "정지",
+      "unlocked": "{n}초 공개",
+      "audioError": "소리를 재생할 수 없습니다",
+      "imageAlt": "맞혀야 할 스킨의 일부",
+      "iconAlt": "힌트 아이콘 {n}",
+      "hintCategory": "무기 종류: {value}",
+      "hintTier": "등급: {value}",
+      "hintWeapons": "포함된 무기: {value}",
+      "openLibrary": "도감에서 보기",
+      "loading": "스킨 불러오는 중...",
+      "loadError": "데이터를 불러오지 못했습니다. 새로고침하세요",
+      "noScript": "게임을 하려면 JavaScript가 필요합니다.",
+      "guesses": "내 추측",
+      "hit": "일치",
+      "partial": "일부 일치",
+      "miss": "불일치",
+      "up": "정답이 더 높음",
+      "down": "정답이 더 낮음",
+      "none": "없음",
+      "search": "스킨 이름 검색",
+      "allWeapons": "모든 무기",
+      "allTiers": "모든 등급",
+      "allFx": "모든 효과",
+      "count": "스킨 {n}개",
+      "more": "더 보기",
+      "empty": "조건에 맞는 스킨이 없습니다",
+      "levelCount": "레벨 {n}",
+      "variant": "색상 {n}",
+      "cols": {
+        "weapon": "무기",
+        "category": "종류",
+        "tier": "등급",
+        "collection": "컬렉션",
+        "fx": "효과",
+        "variants": "색상 수",
+        "levels": "레벨 수"
+      },
+      "fx": {
+        "sound": "사운드",
+        "vfx": "시각 효과",
+        "animation": "애니메이션",
+        "finisher": "피니셔",
+        "banner": "킬 배너",
+        "special": "특수"
+      },
+      "category": {
+        "heavy": "중화기",
+        "rifle": "소총",
+        "shotgun": "산탄총",
+        "sidearm": "보조 무기",
+        "sniper": "저격총",
+        "smg": "기관단총",
+        "melee": "근접 무기"
+      }
+    }
   }
 }

@@ -25,7 +25,21 @@
     "teamDescription": "{name} ({tag}) VCT Pacific {year} profile ({region}). Roster: {roster}. View coaching staff, season journey and upcoming match schedule.",
     "tournamentTitle": "{name} - Schedule & Bracket",
     "matchTitle": "{a} vs {b} - {event}",
-    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. View local match time, 1v1 Skirmish result, map veto timeline and player scoreboards."
+    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. View local match time, 1v1 Skirmish result, map veto timeline and player scoreboards.",
+    "gamesTitle": "Daily VALORANT Skin Guessing Games",
+    "gamesDescription": "Four free VALORANT skin guessing games: compare attributes, listen to effects, study a zoomed picture and name a collection from its icons. New puzzle every day.",
+    "game": {
+      "classicTitle": "Classic VALORANT Skin Wordle",
+      "classicDescription": "Find the VALORANT skin of the day by comparing weapon, rarity, collection, effects, variants and levels. Unlimited guesses and a new puzzle every day.",
+      "soundTitle": "Guess the VALORANT Skin by Sound",
+      "soundDescription": "Listen to shots, finishers and animations, then name the VALORANT skin. Six guesses, and each miss lets you hear more. New puzzle every day.",
+      "imageTitle": "Guess the VALORANT Skin from a Close-Up",
+      "imageDescription": "Recognise a VALORANT skin from one zoomed-in corner. Each miss zooms out a little, up to 6 guesses. New puzzle every day plus unlimited practice.",
+      "iconsTitle": "Guess the VALORANT Collection by Icons",
+      "iconsDescription": "Look at gun buddies, sprays and player cards to name the VALORANT skin collection. Six guesses, one more icon after each miss. New puzzle every day.",
+      "skinsTitle": "All VALORANT Skins by Weapon and Rarity",
+      "skinsDescription": "Search every VALORANT skin by name, weapon, rarity and effects, and view each colour variant and the number of upgrade levels."
+    }
   },
   "nav": {
     "home": "Home",
@@ -38,7 +52,8 @@
     "close": "Close",
     "language": "Language",
     "allTournaments": "Full ecosystem",
-    "quickLinks": "Quick links"
+    "quickLinks": "Quick links",
+    "games": "Games"
   },
   "ticker": {
     "current": "Now",
@@ -346,5 +361,121 @@
     "EMEA": "EMEA",
     "AMER": "Americas",
     "CN": "China"
+  },
+  "games": {
+    "list": {
+      "classic": {
+        "name": "Classic",
+        "desc": "Work out the skin from its attributes"
+      },
+      "sound": {
+        "name": "Sound",
+        "desc": "Hear the effect, name the skin"
+      },
+      "image": {
+        "name": "Zoomed in",
+        "desc": "Name the skin from a close-up"
+      },
+      "icons": {
+        "name": "Related icons",
+        "desc": "Name the collection from its icons"
+      },
+      "skins": {
+        "name": "Skin library",
+        "desc": "Browse every skin and colour variant"
+      }
+    },
+    "howTo": {
+      "classic": "Enter any skin. Each column shows whether that attribute is right, partly right or wrong; arrows say if the answer is higher or lower. Unlimited guesses.",
+      "sound": "Listen to the skin. Every wrong guess unlocks a few more seconds, then hints for weapon type and rarity. You have 6 guesses.",
+      "image": "Only a corner of the skin is visible. Every wrong guess zooms out to show more. You have 6 guesses.",
+      "icons": "The icons are gun buddies, sprays and player cards from one collection. Every wrong guess reveals another icon or a hint. You have 6 guesses."
+    },
+    "title": "Guess the VALORANT skin",
+    "lead": "Four new puzzles every day at 00:00 Vietnam time, the same for everyone. Then practise as much as you like.",
+    "dataNote": "{skins} skins, {collections} collections. Patch {version} data, fetched {date} from valorant-api.com.",
+    "rights": "Images and sounds belong to Riot Games. This is a free fan-made game.",
+    "today": {
+      "open": "Not played today",
+      "started": "In progress",
+      "won": "Solved today",
+      "lost": "Missed today"
+    },
+    "ui": {
+      "daily": "Daily",
+      "practice": "Practice",
+      "streak": "Streak",
+      "best": "Best",
+      "winRate": "Win rate",
+      "skinPlaceholder": "Type a skin name...",
+      "collectionPlaceholder": "Type a collection name...",
+      "noMatch": "No match",
+      "triesLeft": "{n} guesses left",
+      "triesUsed": "{n} guesses made",
+      "giveUp": "Show answer",
+      "next": "Next one",
+      "won": "Correct!",
+      "lost": "The answer was",
+      "share": "Share result",
+      "copied": "Copied to clipboard",
+      "copyFailed": "Your browser blocked copying",
+      "nextDaily": "Next puzzle in {time}",
+      "newDay": "A new puzzle is ready, reload to play",
+      "play": "Play",
+      "stop": "Stop",
+      "unlocked": "{n} seconds unlocked",
+      "audioError": "The sound could not be played",
+      "imageAlt": "Part of the skin to guess",
+      "iconAlt": "Clue icon {n}",
+      "hintCategory": "Weapon type: {value}",
+      "hintTier": "Rarity: {value}",
+      "hintWeapons": "Weapons in the set: {value}",
+      "openLibrary": "View in the library",
+      "loading": "Loading skins...",
+      "loadError": "Could not load the data, please reload",
+      "noScript": "The games need JavaScript.",
+      "guesses": "Your guesses",
+      "hit": "Correct",
+      "partial": "Partly correct",
+      "miss": "Wrong",
+      "up": "Answer is higher",
+      "down": "Answer is lower",
+      "none": "None",
+      "search": "Search by skin name",
+      "allWeapons": "All weapons",
+      "allTiers": "All rarities",
+      "allFx": "All effects",
+      "count": "{n} skins",
+      "more": "Show more",
+      "empty": "No skin matches these filters",
+      "levelCount": "{n} levels",
+      "variant": "Variant {n}",
+      "cols": {
+        "weapon": "Weapon",
+        "category": "Type",
+        "tier": "Rarity",
+        "collection": "Collection",
+        "fx": "Effects",
+        "variants": "Variants",
+        "levels": "Levels"
+      },
+      "fx": {
+        "sound": "Sound",
+        "vfx": "Visuals",
+        "animation": "Animation",
+        "finisher": "Finisher",
+        "banner": "Kill banner",
+        "special": "Special"
+      },
+      "category": {
+        "heavy": "Heavy",
+        "rifle": "Rifle",
+        "shotgun": "Shotgun",
+        "sidearm": "Sidearm",
+        "sniper": "Sniper",
+        "smg": "SMG",
+        "melee": "Melee"
+      }
+    }
   }
 }

@@ -1,0 +1,13 @@
+---
+import { Crop, Library, Sticker, Table2, Volume2 } from '@lucide/astro';
+import type { GamePage } from '../../lib/games';
+
+interface Props {
+  page: GamePage;
+  class?: string;
+}
+const { page, class: className } = Astro.props;
+const Icon = { classic: Table2, sound: Volume2, image: Crop, icons: Sticker, skins: Library }[page];
+---
+
+<Icon class={className} aria-hidden="true" />

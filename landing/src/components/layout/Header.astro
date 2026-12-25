@@ -2,6 +2,8 @@
 import { ChevronDown, Menu, X } from '@lucide/astro';
 import { localePath, stripLang, useT, type Lang } from '../../i18n';
 import { sectionPath, seasonOfPath, teamsOf, tournamentsOf } from '../../lib/data';
+import { GAME_PAGES, gamePath } from '../../lib/games';
+import GameIcon from '../games/GameIcon.astro';
 import TeamBadge from '../ui/TeamBadge.astro';
 import LangSwitcher from './LangSwitcher.astro';
 import SeasonSwitcher from './SeasonSwitcher.astro';
@@ -34,7 +36,7 @@ const links = [
 const isActive = (section: string) => current.split('/').includes(section);
 // Every header menu opens as a full-width panel, positioned against <header>.
 const megaPanel = 'absolute inset-x-0 top-full z-50 border-b border-line bg-[#1f1f1f]';
-const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125rem] font-bold uppercase text-muted hover:text-white aria-[current=page]:text-white';
+const navItem = 'flex cursor-pointer h-16 items-center gap-1 whitespace-nowrap px-2 xl:px-3 text-[0.8125rem] font-bold uppercase text-muted hover:text-white aria-[current=page]:text-white';
 ---
 
 <header class="relative border-b border-line bg-[#111]">
@@ -149,10 +151,45 @@ const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125re
           </a>
         ))
       }
+
+      <div data-mega>
+        <button
+          type="button"
+          class={navItem}
+          aria-current={isActive('games') ? 'page' : undefined}
+          aria-expanded="false"
+          aria-controls="mega-games"
+          data-mega-trigger
+        >
+          {t('nav.games')}
+          <ChevronDown class="size-3.5" aria-hidden="true" />
+        </button>
+        <div id="mega-games" hidden class={megaPanel}>
+          <div class="wrap py-4">
+            <div class="mb-2 flex items-center justify-between gap-4">
+              <p class="eyebrow">{t('games.title')}</p>
+              <a href={localePath(lang, '/games')} class="link text-sm">{t('common.viewAll')} →</a>
+            </div>
+            <ul class="grid grid-cols-5 gap-3">
+              {
+                GAME_PAGES.map(page => (
+                  <li>
+                    <a href={localePath(lang, gamePath(page))} class="flex h-full flex-col gap-2 rounded-lg border border-line bg-surface-2 p-4 hover:bg-surface-3">
+                      <GameIcon page={page} class="size-6 text-crimson" />
+                      <span class="text-sm font-bold text-white">{t(`games.list.${page}.name`)}</span>
+                      <span class="text-xs text-muted">{t(`games.list.${page}.desc`)}</span>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+      </div>
     </nav>
 
     <div class="ml-auto flex items-center gap-1">
-      <a href={localePath(lang, sectionPath(year, 'schedule'))} class="btn btn-primary hidden !min-h-8 !rounded-xl !px-4 !py-1 sm:inline-flex">{t('nav.schedule')}</a>
+      <a href={localePath(lang, sectionPath(year, 'schedule'))} class="btn btn-primary hidden !min-h-8 !rounded-xl !px-4 !py-1 sm:inline-flex lg:hidden xl:inline-flex">{t('nav.schedule')}</a>
       <SeasonSwitcher lang={lang} year={year} id="season-desktop" />
       <LangSwitcher lang={lang} id="lang-desktop" />
       <button
@@ -178,7 +215,7 @@ const navItem = 'flex cursor-pointer h-16 items-center gap-1 px-3 text-[0.8125re
   <nav class="space-y-6 px-6 pb-10" aria-label="Mobile">
     <ul>
       {
-        [{ href: '/', label: t('nav.home') }, { href: sectionPath(year, 'tournaments'), label: t('nav.tournaments') }, { href: sectionPath(year, 'teams'), label: t('nav.teams') }, ...links].map(link => (
+        [{ href: '/', label: t('nav.home') }, { href: sectionPath(year, 'tournaments'), label: t('nav.tournaments') }, { href: sectionPath(year, 'teams'), label: t('nav.teams') }, ...links, { href: '/games', label: t('nav.games') }].map(link => (
           <li>
             <a href={localePath(lang, link.href)} class="block border-b border-line py-3 text-sm font-bold uppercase hover:text-white" data-drawer-close>
               {link.label}

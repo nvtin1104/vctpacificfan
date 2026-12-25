@@ -25,7 +25,21 @@
     "teamDescription": "{name} ({tag}) VCT Pacific {year} チーム情報（{region}）。ロスター：{roster}。スタッフ、大会実績、試合日程を確認。",
     "tournamentTitle": "{name} - 日程・ブラケット",
     "matchTitle": "{a} vs {b} - {event}",
-    "matchDescription": "{a} vs {b}（{format}）- {stage}、{event}。試合開始時間、1v1スカーミッシュ、マップBAN/PICK、選手スコアボード。"
+    "matchDescription": "{a} vs {b}（{format}）- {stage}、{event}。試合開始時間、1v1スカーミッシュ、マップBAN/PICK、選手スコアボード。",
+    "gamesTitle": "毎日遊べるVALORANTスキン当てゲーム",
+    "gamesDescription": "属性比較、効果音、拡大画像、アイコンからスキンを当てる無料のVALORANTゲーム4種。毎日新しい問題が登場し、練習は無制限で遊べます。",
+    "game": {
+      "classicTitle": "クラシックVALORANTスキン当て",
+      "classicDescription": "武器、レアリティ、コレクション、エフェクト、カラー数、レベル数を比べて今日のVALORANTスキンを当てましょう。回数無制限、毎日新しい問題が登場します。",
+      "soundTitle": "音でVALORANTスキンを当てる",
+      "soundDescription": "発砲音、フィニッシャー、アニメーションの音を聞いてVALORANTのスキンを当てましょう。回答は6回まで、間違えるほど長く聞けます。毎日更新。",
+      "imageTitle": "拡大画像でVALORANTスキンを当てる",
+      "imageDescription": "拡大された一部分だけでVALORANTのスキンを当てましょう。間違えるたびに少しずつ引いて見え、回答は6回まで。毎日更新、練習は無制限です。",
+      "iconsTitle": "アイコンでVALORANTコレクションを当てる",
+      "iconsDescription": "ガンバディー、スプレー、プレイヤーカードを見てVALORANTのスキンコレクションを当てましょう。回答は6回まで、間違えるたびにアイコンが増えます。",
+      "skinsTitle": "VALORANT全スキン図鑑: 武器・レアリティ別検索",
+      "skinsDescription": "VALORANTの全スキンを名前、武器、レアリティ、エフェクトで検索し、カラーごとの見た目やアップグレードのレベル数を確認できます。"
+    }
   },
   "nav": {
     "home": "ホーム",
@@ -38,7 +52,8 @@
     "close": "閉じる",
     "language": "言語",
     "allTournaments": "エコシステム全体",
-    "quickLinks": "クイックリンク"
+    "quickLinks": "クイックリンク",
+    "games": "ゲーム"
   },
   "ticker": {
     "current": "開催中",
@@ -346,5 +361,121 @@
     "EMEA": "EMEA",
     "AMER": "Americas",
     "CN": "China"
+  },
+  "games": {
+    "list": {
+      "classic": {
+        "name": "クラシック",
+        "desc": "属性を手がかりにスキンを当てる"
+      },
+      "sound": {
+        "name": "サウンド",
+        "desc": "効果音を聞いてスキンを当てる"
+      },
+      "image": {
+        "name": "拡大画像",
+        "desc": "一部分だけを見てスキンを当てる"
+      },
+      "icons": {
+        "name": "関連アイコン",
+        "desc": "アイコンからコレクションを当てる"
+      },
+      "skins": {
+        "name": "スキン図鑑",
+        "desc": "全スキンとカラーを調べる"
+      }
+    },
+    "howTo": {
+      "classic": "好きなスキンを入力しましょう。各列は属性が一致、部分一致、不一致のどれかを示し、矢印は正解がより上か下かを表します。回数制限はありません。",
+      "sound": "スキンの音を聞きましょう。間違えるたびに数秒ずつ長く聞けるようになり、その後は武器の種類とレアリティのヒントが出ます。回答は6回までです。",
+      "image": "スキンの一部だけが見えています。間違えるたびにズームアウトして見える範囲が広がります。回答は6回までです。",
+      "icons": "同じコレクションのガンバディー、スプレー、プレイヤーカードです。間違えるたびにアイコンかヒントが1つ増えます。回答は6回までです。"
+    },
+    "title": "VALORANTスキン当て",
+    "lead": "毎日ベトナム時間0時に全員共通の新しい問題が4つ登場。終わったら好きなだけ練習できます。",
+    "dataNote": "スキン{skins}種、コレクション{collections}種。パッチ{version}のデータを{date}にvalorant-api.comから取得。",
+    "rights": "画像と音声の権利はRiot Gamesに帰属します。ファン制作の無料ゲームです。",
+    "today": {
+      "open": "今日は未プレイ",
+      "started": "プレイ中",
+      "won": "今日は正解",
+      "lost": "今日は不正解"
+    },
+    "ui": {
+      "daily": "デイリー",
+      "practice": "練習",
+      "streak": "連続正解",
+      "best": "最高記録",
+      "winRate": "勝率",
+      "skinPlaceholder": "スキン名を入力...",
+      "collectionPlaceholder": "コレクション名を入力...",
+      "noMatch": "見つかりません",
+      "triesLeft": "残り{n}回",
+      "triesUsed": "{n}回回答",
+      "giveUp": "答えを見る",
+      "next": "次の問題",
+      "won": "正解!",
+      "lost": "正解は",
+      "share": "結果をシェア",
+      "copied": "コピーしました",
+      "copyFailed": "コピーできませんでした",
+      "nextDaily": "次の問題まで {time}",
+      "newDay": "新しい問題があります。再読み込みしてください",
+      "play": "再生",
+      "stop": "停止",
+      "unlocked": "{n}秒まで再生可",
+      "audioError": "音声を再生できません",
+      "imageAlt": "当てるスキンの一部",
+      "iconAlt": "ヒントアイコン{n}",
+      "hintCategory": "武器の種類: {value}",
+      "hintTier": "レアリティ: {value}",
+      "hintWeapons": "含まれる武器: {value}",
+      "openLibrary": "図鑑で見る",
+      "loading": "スキンを読み込み中...",
+      "loadError": "データを読み込めません。再読み込みしてください",
+      "noScript": "ゲームにはJavaScriptが必要です。",
+      "guesses": "これまでの回答",
+      "hit": "一致",
+      "partial": "部分一致",
+      "miss": "不一致",
+      "up": "正解はもっと上",
+      "down": "正解はもっと下",
+      "none": "なし",
+      "search": "スキン名で検索",
+      "allWeapons": "すべての武器",
+      "allTiers": "すべてのレアリティ",
+      "allFx": "すべてのエフェクト",
+      "count": "{n}件",
+      "more": "もっと見る",
+      "empty": "条件に合うスキンがありません",
+      "levelCount": "レベル{n}",
+      "variant": "カラー{n}",
+      "cols": {
+        "weapon": "武器",
+        "category": "種類",
+        "tier": "レアリティ",
+        "collection": "コレクション",
+        "fx": "エフェクト",
+        "variants": "カラー数",
+        "levels": "レベル数"
+      },
+      "fx": {
+        "sound": "サウンド",
+        "vfx": "ビジュアル",
+        "animation": "アニメーション",
+        "finisher": "フィニッシャー",
+        "banner": "キルバナー",
+        "special": "スペシャル"
+      },
+      "category": {
+        "heavy": "ヘビー",
+        "rifle": "ライフル",
+        "shotgun": "ショットガン",
+        "sidearm": "サイドアーム",
+        "sniper": "スナイパー",
+        "smg": "SMG",
+        "melee": "近接武器"
+      }
+    }
   }
 }

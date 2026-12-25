@@ -1,0 +1,37 @@
+---
+import { LayoutGrid } from '@lucide/astro';
+import { localePath, useT, type Lang } from '../../i18n';
+import { GAME_PAGES, gamePath, type GamePage } from '../../lib/games';
+import GameIcon from './GameIcon.astro';
+
+interface Props {
+  lang: Lang;
+  current?: GamePage;
+}
+const { lang, current } = Astro.props;
+const t = useT(lang);
+const item = 'flex shrink-0 items-center gap-2 border-b-2 border-transparent px-3 py-3 text-sm font-semibold text-muted hover:text-white aria-[current=page]:border-crimson aria-[current=page]:text-white';
+---
+
+<nav class="border-b border-line bg-carbon" aria-label={t('games.title')}>
+  <div data-games-nav class="wrap relative flex gap-1 overflow-x-auto [scrollbar-width:none]">
+    <a href={localePath(lang, '/games')} class={item} aria-current={current ? undefined : 'page'}>
+      <LayoutGrid class="size-4" aria-hidden="true" />{t('nav.games')}
+    </a>
+    {
+      GAME_PAGES.map(page => (
+        <a href={localePath(lang, gamePath(page))} class={item} aria-current={page === current ? 'page' : undefined}>
+          <GameIcon page={page} class="size-4" />
+          {t(`games.list.${page}.name`)}
+        </a>
+      ))
+    }
+  </div>
+</nav>
+
+<script>
+  // On phones the current game may sit outside the visible part of the bar.
+  const bar = document.querySelector<HTMLElement>('[data-games-nav]');
+  const current = bar?.querySelector<HTMLElement>('[aria-current]');
+  if (bar && current) bar.scrollLeft = current.offsetLeft - (bar.clientWidth - current.offsetWidth) / 2;
+</script>

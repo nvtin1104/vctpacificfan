@@ -127,6 +127,9 @@ test('structured data covers key page types', () => {
       const event = items.find(d => d['@type'] === 'SportsEvent');
       assert.ok(event && event.startDate, `${url}: SportsEvent without startDate`);
       assert.ok(types.includes('BreadcrumbList'), `${url}: missing BreadcrumbList`);
+    } else if (/^\/(vi|en|ko|ja)\/games\/(classic|sound|image|icons)\/$/.test(url)) {
+      assert.ok(items.some(d => [d['@type']].flat().includes('VideoGame')), `${url}: missing VideoGame`);
+      assert.ok(types.includes('BreadcrumbList'), `${url}: missing BreadcrumbList`);
     } else if (url.includes('/rules/')) {
       assert.ok(types.includes('FAQPage'), `${url}: missing FAQPage`);
       assert.ok(types.includes('Article'), `${url}: missing Article`);

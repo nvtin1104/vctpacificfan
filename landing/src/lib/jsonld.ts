@@ -92,6 +92,22 @@ export function collectionPageLd({
   };
 }
 
+export function gameLd({ site, lang, path, name, description }: { site: URL | undefined; lang: Lang; path: string; name: string; description: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': ['VideoGame', 'WebApplication'],
+    name,
+    description,
+    url: absolute(site, localePath(lang, path)),
+    inLanguage: HTML_LANG[lang],
+    applicationCategory: 'GameApplication',
+    gamePlatform: 'Web browser',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+  };
+}
+
 export function faqPageLd(items: { question: string; answer: string }[]) {
   return {
     '@context': 'https://schema.org',

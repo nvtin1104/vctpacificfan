@@ -5,6 +5,8 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import satori from 'satori';
 import sharp from 'sharp';
 import { formatDateRange } from '../../i18n';
+import en from '../../data/i18n/en.json';
+import { GAME_PAGES, collectionCount, skinCount, type GamePage } from '../../lib/games';
 import { CURRENT_SEASON, db, refId, resolvedRoster, rosterOf, sideName } from '../../lib/data';
 
 /**
@@ -77,6 +79,7 @@ export const getStaticPaths = (async () => {
     ...matches.map(m => ({ params: { slug: `match/${m.id}` } })),
     ...tournaments.map(t => ({ params: { slug: `tournament/${t.id}` } })),
     ...teams.map(t => ({ params: { slug: `team/${t.id}` } })),
+    ...['index', ...GAME_PAGES].map(id => ({ params: { slug: `game/${id}` } })),
   ];
 }) satisfies GetStaticPaths;
 
@@ -119,6 +122,14 @@ export const GET: APIRoute = async ({ params }) => {
       meta: r ? `Roster as of ${r.asOf}` : `Region: ${regionLabel}`,
       accent: t.data.colors.primary,
       logo: await teamLogoUri(t.data.logo, t.data.logoDark),
+    });
+  } else if (kind === 'game') {
+    const page = en.games.list[id as GamePage];
+    node = card({
+      eyebrow: 'VALORANT skin games',
+      title: page ? [page.name] : ['Guess the', 'VALORANT skin'],
+      subtitle: page ? page.desc : 'Classic · Sound · Zoomed in · Related icons',
+      meta: `${skinCount} skins · ${collectionCount} collections`,
     });
   } else {
     node = card({ eyebrow: `Season ${CURRENT_SEASON}`, title: ['VCT Pacific', String(CURRENT_SEASON)], subtitle: '8 Partners · 4 Open Qualifiers · 3 tickets to Seoul', meta: 'Schedule · Brackets · Teams · Stats · Format' });

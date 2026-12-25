@@ -34,7 +34,13 @@ All data collections are validated by `src/content.config.ts` and tested by `scr
   - Preserve existing `reported` rostermania entries alongside `official` entries unless explicitly replaced or confirmed.
   - Update `source` and `asOf` (`YYYY-MM-DD`) on modified roster entries.
 
-## 5. Verification
+## 5. Skin Games (`/games/`)
+- **Data:** `src/data/games/{skins,collections,audio}.json` are generated. Never edit them by hand; after a VALORANT patch run `pnpm sync:skins`, then `pnpm sync:skin-audio` (needs `ffmpeg` on PATH; only new skins are processed).
+- **Icon mismatches:** `sync:skins` prints loose icon matches. Fix wrong ones in `icon-overrides.json` (`exclude`: list of icon uuids, `include`: icon uuid to collection uuid), then sync again.
+- **Rules:** `src/scripts/games/engine.ts` stays free of DOM and storage so `scripts/games.test.mjs` can test it. Changing `hash` or `dailyPick` changes everyone's question of the day.
+- **Media:** skin pictures load from `media.valorant-api.com`; clips live in `public/audio/skins/` under hashed names so they do not reveal the answer.
+
+## 6. Verification
 Before finishing any data, schema, or code change, run and ensure all three pass:
 ```powershell
 pnpm test

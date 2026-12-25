@@ -1,0 +1,79 @@
+---
+import { Flame } from '@lucide/astro';
+import GameIcon from '../../../components/games/GameIcon.astro';
+import GamesNav from '../../../components/games/GamesNav.astro';
+import SectionTitle from '../../../components/ui/SectionTitle.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { langPaths, localePath, useT, type Lang } from '../../../i18n';
+import { GAMES, GAME_PAGES, collectionCount, gamePath, skinCount, skinsAsOf, skinsVersion } from '../../../lib/games';
+import { breadcrumbLd, collectionPageLd } from '../../../lib/jsonld';
+import { ogImagePath } from '../../../lib/seo';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const path = '/games';
+const states = { open: t('games.today.open'), started: t('games.today.started'), won: t('games.today.won'), lost: t('games.today.lost') };
+---
+
+<BaseLayout
+  lang={lang}
+  path={path}
+  title={t('seo.gamesTitle')}
+  description={t('seo.gamesDescription')}
+  ogImage={ogImagePath('game', 'index')}
+  ticker={false}
+  jsonLd={[
+    collectionPageLd({
+      site: Astro.site,
+      lang,
+      path,
+      name: t('seo.gamesTitle'),
+      description: t('seo.gamesDescription'),
+      items: GAME_PAGES.map(page => ({ name: t(`games.list.${page}.name`), path: gamePath(page) })),
+    }),
+    breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path }], Astro.site, lang),
+  ]}
+>
+  <GamesNav lang={lang} />
+  <div class="wrap py-10">
+    <SectionTitle as="h1" title={t('games.title')} lead={t('games.lead')} />
+    <ul class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      {
+        GAMES.map(page => (
+          <li>
+            <a href={localePath(lang, gamePath(page))} class="panel flex h-full flex-col gap-4 p-5" data-lobby={page}>
+              <GameIcon page={page} class="size-8 text-crimson" />
+              <span>
+                <span class="heading block text-xl">{t(`games.list.${page}.name`)}</span>
+                <span class="mt-1 block text-sm text-muted">{t(`games.list.${page}.desc`)}</span>
+              </span>
+              <span class="mt-auto flex items-center justify-between gap-2">
+                <span class="chip" data-state data-open={states.open} data-started={states.started} data-won={states.won} data-lost={states.lost}>
+                  {states.open}
+                </span>
+                <span class="flex items-center gap-1 text-sm text-amber" data-streak hidden title={t('games.ui.streak')}>
+                  <Flame class="size-4" aria-hidden="true" />
+                  <span class="sr-only">{t('games.ui.streak')}</span>
+                  <b class="tabular-nums" />
+                </span>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <a href={localePath(lang, gamePath('skins'))} class="panel mt-4 flex items-center gap-4 p-5">
+      <GameIcon page="skins" class="size-8 shrink-0 text-crimson" />
+      <span>
+        <span class="heading block text-xl">{t('games.list.skins.name')}</span>
+        <span class="mt-1 block text-sm text-muted">{t('games.list.skins.desc')}</span>
+      </span>
+    </a>
+    <p class="mt-8 text-xs text-muted">{t('games.dataNote', { skins: skinCount, collections: collectionCount, version: skinsVersion, date: skinsAsOf })}</p>
+    <p class="mt-1 text-xs text-muted">{t('games.rights')}</p>
+  </div>
+  <script>
+    import '../../../scripts/games/lobby';
+  </script>
+</BaseLayout>

@@ -8,7 +8,7 @@ import { CURRENT_SEASON, seasonBanner, seasonOfPath } from '../lib/data';
 import { absolute, alternates, fileOg, generatedOg, ogImagePath, pageTitle, truncateDescription, type OgImage, type PageMeta } from '../lib/seo';
 
 type Props = PageMeta;
-const { lang, path, title, description, ogImage, ogType = 'website', ogImageAlt, modifiedTime, noindex = false, jsonLd = [] } = Astro.props;
+const { lang, path, title, description, ogImage, ogType = 'website', ogImageAlt, modifiedTime, noindex = false, ticker = true, jsonLd = [] } = Astro.props;
 const t = useT(lang);
 const siteName = t('meta.siteName');
 const fullTitle = pageTitle(title, siteName);
@@ -77,7 +77,7 @@ const image = absolute(Astro.site, og.src);
     <div class="vt-header sticky top-0 z-40">
       <Header lang={lang} />
     </div>
-    <MatchTicker lang={lang} />
+    {ticker && <MatchTicker lang={lang} />}
     <main id="main" class="min-h-[60vh]">
       <slot />
     </main>

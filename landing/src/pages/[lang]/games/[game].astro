@@ -1,0 +1,68 @@
+---
+import GamesNav from '../../../components/games/GamesNav.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { LOCALES, localePath, useT, type Lang } from '../../../i18n';
+import { GAMES, gamePath, uiStrings, type GamePage } from '../../../lib/games';
+import { breadcrumbLd, gameLd } from '../../../lib/jsonld';
+import { ogImagePath } from '../../../lib/seo';
+
+export const getStaticPaths = () => LOCALES.flatMap(lang => GAMES.map(game => ({ params: { lang, game } })));
+const lang = Astro.params.lang as Lang;
+const game = Astro.params.game as Exclude<GamePage, 'skins'>;
+const t = useT(lang);
+const path = gamePath(game);
+const name = t(`games.list.${game}.name`);
+const title = t(`seo.game.${game}Title`);
+const description = t(`seo.game.${game}Description`);
+const tab = 'btn cursor-pointer border border-line text-muted hover:text-white aria-pressed:border-white aria-pressed:text-white';
+---
+
+<BaseLayout
+  lang={lang}
+  path={path}
+  title={title}
+  description={description}
+  ogImage={ogImagePath('game', game)}
+  ticker={false}
+  jsonLd={[
+    gameLd({ site: Astro.site, lang, path, name: title, description }),
+    breadcrumbLd([{ name: t('nav.home'), path: '/' }, { name: t('nav.games'), path: '/games' }, { name, path }], Astro.site, lang),
+  ]}
+>
+  <GamesNav lang={lang} current={game} />
+  <div class="wrap py-6">
+    <div class:list={['mx-auto', game === 'classic' ? 'max-w-5xl' : 'max-w-2xl']}>
+      <h1 class="heading text-2xl md:text-3xl">{title}</h1>
+      <p class="mb-5 mt-2 text-sm text-muted">{t(`games.howTo.${game}`)}</p>
+      <noscript><p class="panel p-4 text-sm">{t('games.ui.noScript')}</p></noscript>
+      <div id="game" data-game={game} data-title={title} data-src={`/data/skins-${lang}.json`} data-library={localePath(lang, gamePath('skins'))}>
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex gap-2" role="group">
+            <button type="button" class={tab} data-mode="daily" aria-pressed="true">{t('games.ui.daily')}</button>
+            <button type="button" class={tab} data-mode="practice" aria-pressed="false">{t('games.ui.practice')}</button>
+          </div>
+          <dl class="flex gap-6 text-center" data-slot="stats"></dl>
+        </div>
+        <p class="text-sm text-muted" data-slot="loading">{t('games.ui.loading')}</p>
+        <div class="space-y-5" data-slot="board" hidden>
+          <div data-slot="clue" class="empty:hidden"></div>
+          <div data-slot="result" tabindex="-1" aria-live="polite" class="outline-none" hidden></div>
+          <div data-slot="controls" class="space-y-2">
+            <div data-slot="input"></div>
+            <div class="flex items-center justify-between gap-4 text-sm text-muted">
+              <span data-slot="tries" aria-live="polite"></span>
+              <button type="button" class="cursor-pointer underline hover:text-white" data-slot="giveup">{t('games.ui.giveUp')}</button>
+            </div>
+          </div>
+          <div data-slot="guesses" class="empty:hidden"></div>
+          <p class="text-center text-xs tabular-nums text-muted" data-slot="countdown"></p>
+        </div>
+      </div>
+      <p class="mt-8 text-center text-xs text-muted">{t('games.rights')}</p>
+    </div>
+  </div>
+  <script type="application/json" id="games-i18n" is:inline set:html={uiStrings(lang)} />
+  <script>
+    import '../../../scripts/games/play';
+  </script>
+</BaseLayout>

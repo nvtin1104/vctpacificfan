@@ -31,6 +31,16 @@
   ! Cache-Control
   Cache-Control: public, max-age=3600
 
+# Clip names are derived from the skin, and a re-cut clip keeps its name.
+/audio/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Everyone should get new skin data (and so the same daily question) soon after a deploy.
+/data/*
+  ! Cache-Control
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+
 /images/*
   ! Cache-Control
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000

@@ -12,7 +12,7 @@ export function alternates(site: URL | undefined, path: string) {
   ];
 }
 
-export const ogImagePath = (kind: 'default' | 'match' | 'tournament' | 'team', id?: string) =>
+export const ogImagePath = (kind: 'default' | 'match' | 'tournament' | 'team' | 'game', id?: string) =>
   kind === 'default' ? '/og/default.png' : `/og/${kind}/${id}.png`;
 
 /** What an og:image needs: URL plus the real size and type of the file behind it. */
@@ -58,5 +58,7 @@ export type PageMeta = {
   ogImageAlt?: string;
   modifiedTime?: string;
   noindex?: boolean;
+  /** Set to false to leave out the season strip under the header. */
+  ticker?: boolean;
   jsonLd?: Record<string, unknown>[];
 };

@@ -25,7 +25,21 @@
     "teamDescription": "Hồ sơ {name} ({tag}) tại VCT Pacific {year} ({region}). Đội hình: {roster}. Xem ban huấn luyện, hành trình giải đấu và lịch thi đấu.",
     "tournamentTitle": "{name} - Lịch thi đấu & Nhánh đấu",
     "matchTitle": "{a} vs {b} - {event}",
-    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. Theo dõi giờ thi đấu, kết quả 1v1 Skirmish, cấm/chọn map và bảng thông số tuyển thủ."
+    "matchDescription": "{a} vs {b} ({format}) - {stage}, {event}. Theo dõi giờ thi đấu, kết quả 1v1 Skirmish, cấm/chọn map và bảng thông số tuyển thủ.",
+    "gamesTitle": "Game đoán skin VALORANT mỗi ngày",
+    "gamesDescription": "Bốn game đoán skin VALORANT miễn phí: so thuộc tính, nghe hiệu ứng, nhìn ảnh phóng to và đoán bộ sưu tập từ icon. Câu mới mỗi ngày, luyện tập không giới hạn.",
+    "game": {
+      "classicTitle": "Đoán skin VALORANT kiểu cổ điển",
+      "classicDescription": "Đoán skin VALORANT của ngày bằng cách so vũ khí, độ hiếm, bộ sưu tập, hiệu ứng, số màu và số cấp. Đoán không giới hạn, câu mới lúc 0h giờ Việt Nam.",
+      "soundTitle": "Đoán skin VALORANT qua âm thanh",
+      "soundDescription": "Nghe hiệu ứng bắn, kết liễu và hoạt ảnh rồi đoán đó là skin VALORANT nào. Có 6 lượt, mỗi lượt sai được nghe dài hơn. Câu mới mỗi ngày.",
+      "imageTitle": "Đoán skin VALORANT qua một góc ảnh",
+      "imageDescription": "Đoán skin VALORANT chỉ từ một góc ảnh phóng to. Mỗi lượt sai ảnh thu nhỏ dần, tối đa 6 lượt. Câu mới mỗi ngày, luyện tập không giới hạn.",
+      "iconsTitle": "Đoán bộ skin VALORANT qua icon",
+      "iconsDescription": "Nhìn móc khóa, spray và thẻ người chơi để đoán bộ sưu tập skin VALORANT. Tối đa 6 lượt, mỗi lượt sai mở thêm một icon. Câu mới mỗi ngày.",
+      "skinsTitle": "Toàn bộ skin VALORANT: tra cứu theo vũ khí, độ hiếm",
+      "skinsDescription": "Tra cứu toàn bộ skin VALORANT theo tên, vũ khí, độ hiếm và hiệu ứng, xem từng biến thể màu và số cấp nâng cấp của mỗi skin."
+    }
   },
   "nav": {
     "home": "Trang chủ",
@@ -38,7 +52,8 @@
     "close": "Đóng",
     "language": "Ngôn ngữ",
     "allTournaments": "Toàn bộ hệ sinh thái",
-    "quickLinks": "Lối tắt"
+    "quickLinks": "Lối tắt",
+    "games": "Game"
   },
   "ticker": {
     "current": "Hiện tại",
@@ -346,5 +361,121 @@
     "EMEA": "EMEA",
     "AMER": "Americas",
     "CN": "China"
+  },
+  "games": {
+    "list": {
+      "classic": {
+        "name": "Cổ điển",
+        "desc": "Đoán skin qua từng thuộc tính"
+      },
+      "sound": {
+        "name": "Âm thanh",
+        "desc": "Nghe hiệu ứng, đoán skin"
+      },
+      "image": {
+        "name": "Một góc ảnh",
+        "desc": "Nhìn một góc ảnh, đoán skin"
+      },
+      "icons": {
+        "name": "Icon liên quan",
+        "desc": "Đoán bộ sưu tập từ các icon"
+      },
+      "skins": {
+        "name": "Kho skin",
+        "desc": "Tra cứu mọi skin và biến thể màu"
+      }
+    },
+    "howTo": {
+      "classic": "Nhập một skin bất kỳ. Mỗi cột cho biết thuộc tính đó đúng, đúng một phần hay sai; mũi tên chỉ đáp án cao hơn hay thấp hơn. Không giới hạn lượt.",
+      "sound": "Nghe đoạn âm thanh của skin. Mỗi lượt sai mở thêm vài giây, sau đó có gợi ý loại vũ khí và độ hiếm. Bạn có 6 lượt.",
+      "image": "Ảnh chỉ hiện một góc của skin. Mỗi lượt sai ảnh thu nhỏ lại để thấy nhiều hơn. Bạn có 6 lượt.",
+      "icons": "Các icon là móc khóa, spray và thẻ người chơi của cùng một bộ sưu tập. Mỗi lượt sai mở thêm một icon hoặc gợi ý. Bạn có 6 lượt."
+    },
+    "title": "Đoán skin VALORANT",
+    "lead": "Mỗi ngày bốn câu mới lúc 0h giờ Việt Nam, giống nhau cho mọi người. Chơi xong thì luyện tập thoải mái.",
+    "dataNote": "{skins} skin, {collections} bộ sưu tập. Dữ liệu bản {version}, lấy ngày {date} từ valorant-api.com.",
+    "rights": "Hình ảnh và âm thanh thuộc Riot Games. Đây là game do fan làm, miễn phí.",
+    "today": {
+      "open": "Chưa chơi hôm nay",
+      "started": "Đang chơi dở",
+      "won": "Đã thắng hôm nay",
+      "lost": "Hôm nay chưa đoán ra"
+    },
+    "ui": {
+      "daily": "Hằng ngày",
+      "practice": "Luyện tập",
+      "streak": "Chuỗi ngày",
+      "best": "Kỷ lục",
+      "winRate": "Tỉ lệ thắng",
+      "skinPlaceholder": "Nhập tên skin...",
+      "collectionPlaceholder": "Nhập tên bộ sưu tập...",
+      "noMatch": "Không tìm thấy",
+      "triesLeft": "Còn {n} lượt",
+      "triesUsed": "Đã đoán {n} lượt",
+      "giveUp": "Xem đáp án",
+      "next": "Câu khác",
+      "won": "Chính xác!",
+      "lost": "Đáp án là",
+      "share": "Chia sẻ kết quả",
+      "copied": "Đã chép vào bộ nhớ tạm",
+      "copyFailed": "Trình duyệt không cho chép",
+      "nextDaily": "Câu mới sau {time}",
+      "newDay": "Đã có câu mới, tải lại trang để chơi",
+      "play": "Nghe",
+      "stop": "Dừng",
+      "unlocked": "Nghe được {n} giây",
+      "audioError": "Không phát được âm thanh",
+      "imageAlt": "Một phần hình ảnh của skin cần đoán",
+      "iconAlt": "Icon gợi ý {n}",
+      "hintCategory": "Loại vũ khí: {value}",
+      "hintTier": "Độ hiếm: {value}",
+      "hintWeapons": "Vũ khí trong bộ: {value}",
+      "openLibrary": "Xem trong kho skin",
+      "loading": "Đang tải dữ liệu skin...",
+      "loadError": "Không tải được dữ liệu, hãy thử tải lại trang",
+      "noScript": "Game cần JavaScript để chạy.",
+      "guesses": "Các lượt đã đoán",
+      "hit": "Đúng",
+      "partial": "Đúng một phần",
+      "miss": "Sai",
+      "up": "Đáp án cao hơn",
+      "down": "Đáp án thấp hơn",
+      "none": "Không có",
+      "search": "Tìm theo tên skin",
+      "allWeapons": "Mọi vũ khí",
+      "allTiers": "Mọi độ hiếm",
+      "allFx": "Mọi hiệu ứng",
+      "count": "{n} skin",
+      "more": "Xem thêm",
+      "empty": "Không có skin nào khớp bộ lọc",
+      "levelCount": "{n} cấp",
+      "variant": "Màu {n}",
+      "cols": {
+        "weapon": "Vũ khí",
+        "category": "Loại",
+        "tier": "Độ hiếm",
+        "collection": "Bộ sưu tập",
+        "fx": "Hiệu ứng",
+        "variants": "Số màu",
+        "levels": "Số cấp"
+      },
+      "fx": {
+        "sound": "Âm thanh",
+        "vfx": "Hình ảnh",
+        "animation": "Hoạt ảnh",
+        "finisher": "Kết liễu",
+        "banner": "Biểu ngữ hạ gục",
+        "special": "Đặc biệt"
+      },
+      "category": {
+        "heavy": "Súng máy",
+        "rifle": "Súng trường",
+        "shotgun": "Súng săn",
+        "sidearm": "Súng lục",
+        "sniper": "Súng ngắm",
+        "smg": "Tiểu liên",
+        "melee": "Cận chiến"
+      }
+    }
   }
 }
